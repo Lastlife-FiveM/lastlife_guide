@@ -16,7 +16,6 @@ Where you're standing decides the rules. Safe zones and red zones are marked on 
 ## 🛡️ Safe zones
 
 * **No griefing.** That includes pushing, blocking doors, boxing people in, or running them over.
-* **Don't bring the dead.** Leading a horde to a safe zone, or zombies onto people at its edge, is griefing.
 * **No stealing** from people, vehicles or trades here.
 * **Don't abuse the protection.** No running inside to escape a fight you started, and no shooting out from the edge.
 * **Don't camp the exits.** You have **20 seconds** of protection when you leave. Nobody may wait outside to jump you when it ends.
@@ -28,13 +27,13 @@ Where you're standing decides the rules. Safe zones and red zones are marked on 
 * **No Kill On Sight.** Fights need a story. See [PvP & Robberies](pvp.md).
 * **Rob or kill, never both.** See [PvP & Robberies](pvp.md).
 * **Crews get 10 minutes** with their own bodies. After that anyone can search them.
-* **Chasing?** If a fight starts in a red zone and moves out, it may continue without a break. Once you lose each other, the open world rules are back.
 
 ## 🔴 Red zones
 
 * **Everyone is fair game**, the moment they cross the line. No roleplay needed.
 * **Entering means you accept it.** You can't report being killed there.
-* **Don't snipe across the line.** Shooting from outside into a red zone, or out of it at someone who isn't inside, counts as open world.
+* **No running out of a fight.** If you're in a gunfight in a red zone, don't leave the red zone to avoid dying.
+* **No killing across the line.** While you're in a red zone, you may not kill anyone outside it. Shooting into a red zone from outside counts as open world.
 * **Hate, harassment, cheating and exploits** are still not allowed.
 
 ## 🚇 The subway

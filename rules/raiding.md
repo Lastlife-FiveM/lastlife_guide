@@ -21,8 +21,8 @@ Monday to Friday, every base is safe.
 **Raid hours don't switch off roleplay.** Every rule below still applies during them: you need a reason, you make contact first, and you match their numbers.
 {% endhint %}
 
-* **Offline bases are protected.** A base becomes safe **15 minutes** after the last owner logs off.
-* **Logging off doesn't stop a raid.** Once one has started, the base stays raidable for **45 minutes**.
+* **Only raid crews that are online.** If none of a base's owners are online, leave it alone, even when the game would let you damage it.
+* **If every defender logs off, the raid is over.** Stop and leave. Logging off to escape a raid is combat logging: report it and staff will deal with it.
 * **Check raiding status** on a piece before you start. If the game says it's protected, leave it.
 
 ## Before you raid
@@ -31,7 +31,6 @@ Monday to Friday, every base is safe.
 * **Make contact first.** A demand at the gate, a threat over the radio, a note on their mailbox. Give them a moment to answer, pay up or get ready. Then you can breach.
 * **Match their numbers.** Bring **no more raiders than the defenders have online**. Against a solo player, you may bring **two**.
 * **Use the tools the game gives you**, like explosives. No clipping, boosting vehicles through walls, or reaching through with a camera.
-* **Don't get around offline protection.** Keeping a crew raidable on purpose, or waiting on someone's log-off to finish, counts.
 
 ## During a raid
 

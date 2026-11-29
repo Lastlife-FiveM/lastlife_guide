@@ -111,14 +111,16 @@ The box shows your average cost for 24 hours, can highlight what it covers, and 
 
 | Part | What it does | Unlock |
 | --- | --- | --- |
-| **Small Generator** | 2,500 W, burns gasoline | Comforts |
-| **Medium Generator** | 7,000 W, burns diesel | Comforts |
-| **Big Generator** | 15,000 W, burns diesel | Industrial |
+| **Small Generator** | 2,500 W, burns kerosene | Comforts |
+| **Medium Generator** | 7,000 W, burns kerosene | Comforts |
+| **Big Generator** | 15,000 W, burns kerosene | Industrial |
 | **Solar panel / big solar panel** | Up to 1,500 / 2,500 W. Best around midday in clear weather, nothing at night. | Electricity / Industrial |
-| **Wind turbine** | Up to 1,500 W, depends on the wind | Industrial |
+| **Wind turbine** | About 540 W anywhere, 600 W in rain, storms and blizzards | Industrial |
 | **Battery pack** | Stores 7,800 Wh | Electricity |
 | **Distributor, switch, combiner, power line** | Split, switch, join and carry power | Electricity |
 | **Lights** | 150 W each, the big light 1,000 W | Comforts (big light: Electricity) |
+
+Every generator burns **Kerosene**, made at a refinery (research **Refining**). A generator that still has gasoline or diesel in it keeps running until that runs out.
 
 Wires cost **Cables**: 1 cable is 1 metre, up to **20 metres** per wire. A circuit can stretch 100 metres and hold up to 8 generators, 6 batteries and 50 things that use power. More than one generator needs a combiner, and panels need open sky above them.
 
@@ -180,8 +182,7 @@ Rockets also damage pieces. You can't plant on your own or your crew's base.
 ### When a base can be raided
 
 * **Raid hours only.** Bases can only be raided on **Saturday and Sunday evenings**. See the [raiding rules](https://lastlife-2.gitbook.io/lastlife-docs/rules/raiding) for the exact times.
-* **Protected while everyone is offline.** A base becomes safe **15 minutes** after the last owner logs off.
-* **Logging off doesn't stop a raid.** Once one has started, the base stays raidable for **45 minutes**.
+* **Only while the owners are online.** Raiders may only hit a crew that's online, with no more people than the crew has online. If every defender logs off, the raid is over.
 * **Check raiding status** on a piece tells you whether you can raid it right now.
 * **You get a warning** in game when your base is hit, at most once every 25 minutes.
 * **Crews are locked** during a raid: nobody in, nobody out.
