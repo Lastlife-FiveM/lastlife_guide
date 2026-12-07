@@ -6,6 +6,10 @@ description: Start a crew, hand out ranks and decide who may touch what.
 
 A crew shares a base, vehicles, a chat channel and each other's backs. Everything is on the **Crew** page of the pause menu (**Esc > Crew**).
 
+{% hint style="warning" %}
+**A crew is not an Official Faction.** Crews are a game feature that anyone can start. Official factions are roleplay organisations approved by the Faction Management Team, with their own rules (faction status, character kills, faction wars). Starting a crew never makes you a faction. See the [Faction Rulebook](https://lastlife-2.gitbook.io/lastlife-docs/factions).
+{% endhint %}
+
 ## Start or join one
 
 {% stepper %}

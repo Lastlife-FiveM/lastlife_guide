@@ -4,6 +4,10 @@ description: How a group becomes a recognised faction, and how it keeps that sta
 
 # Forming a Faction
 
+{% hint style="warning" %}
+**A crew is not a faction.** Making a crew in the game (**Esc > Crew**) is not an application and gives no faction status. Only an approved application to the FM Team does.
+{% endhint %}
+
 ## Minimum membership
 
 To be recognised as an official faction, a group must have **at least three active members, including one clearly defined leader**, before it applies.
