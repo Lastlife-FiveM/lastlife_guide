@@ -15,3 +15,9 @@ site:
       path: rules
       content:
         directory: ./rules
+    - type: space
+      key: space-factions
+      title: Faction Rulebook
+      path: factions
+      content:
+        directory: ./factions
