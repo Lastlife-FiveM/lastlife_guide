@@ -56,7 +56,6 @@ Some keys do more than one thing, depending on whether you're on foot, driving o
 | **Y** | Cruise control |
 | **O** | Slide over to the next seat (belt off) |
 | **F6** | Vehicle controls: engine, doors, windows, lights, seats |
-| **F9** | Vehicle radio on or off |
 | **E** | Fuel up, at a pump |
 | **R** | Reload a [vehicle's weapon](vehicle-weapons.md) |
 | **E** | Raise the anchor, on a [boat](boats-helicopters.md) |
@@ -110,7 +109,6 @@ Type these in the chat box. Commands work **without** a radio.
 | **Vehicles** | |
 | `/givekeys` id | Share your keys. No ID gives them to whoever is closest |
 | `/getintrunk` | Climb into a trunk |
-| `/togglevehradio` | Vehicle radio on or off |
 | **Settings** | |
 | `/resethud` | HUD back to default |
 | `/hidecables` | Hide or show the power cables at bases |
