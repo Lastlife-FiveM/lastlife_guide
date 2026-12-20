@@ -63,7 +63,8 @@ A vehicle knows who owns it.
 | --- | --- |
 | 🔑 **You** | Drive, lock and park it |
 | 👥 **Your crew** | Drive and lock it, if their rank allows |
-| 🤝 **Someone you trust** | `/givekeys` gives a key to everyone else in the car, or to the closest player if you're outside next to it |
+| 🤝 **Someone you trust** | `/givetempkeys` gives a temporary key (until they log out) to everyone else in the car, or to the closest player if you're outside next to it |
+| 🔁 **Giving the car away** | `/transfervehicle id` from the driver seat makes that player the owner for good. You confirm, they accept |
 | 🚫 **Everyone else** | Can't drive it |
 
 Someone else's vehicle is fair game. **Third-eye** a locked one with a **lockpick** to open it, then sit inside and use the lockpick for the **Steal Vehicle** menu. It needs a lockpick and cables (a car takes 6, a truck 10). Armoured and armed vehicles also need a **blowtorch**.
@@ -120,6 +121,8 @@ Search the old **fuel pumps**: look at one and press **E**. Cars have some too.
 ### Fill the can
 
 Hold the can and **use** Gasoline from your inventory. Each one fills a **quarter** of the can.
+
+The can remembers what's in it. A can with gasoline won't take diesel (and the other way round) until it's empty.
 {% endstep %}
 
 {% step %}
@@ -128,6 +131,8 @@ Hold the can and **use** Gasoline from your inventory. Each one fills a **quarte
 Can in hand, stand by the fuel cap and press **E**.
 {% endstep %}
 {% endstepper %}
+
+Cars, motorcycles and boats run on **gasoline**. Helicopters and planes run on **diesel**: fill the can with Diesel the same way. The wrong fuel won't go in.
 
 A badly damaged tank **leaks**.
 

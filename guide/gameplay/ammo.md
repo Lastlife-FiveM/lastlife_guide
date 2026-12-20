@@ -36,12 +36,36 @@ At a workbench with **Reloading** research (80 chits, 2 copper, 2 minutes).
 | **.38** | 10 | 1 lead, 1 brass, 1 gunpowder |
 | **.44** | 8 | 2 lead, 1 brass, 2 gunpowder |
 | **12 Gauge** | 6 | 1 lead, 1 brass, 1 plastic, 1 gunpowder |
+| **.50 AE** | 6 | 2 lead, 1 brass, 2 gunpowder |
+| **.50 Ball** | 6 | 2 lead, 1 gunpowder |
+| **Flare** | 2 | 1 plastic, 1 gunpowder |
+| **Harpoon Spear** | 2 | 1 steel, 1 wood (no research) |
+
+With **Rifle Reloading** (250 chits, 4 steel, 5 minutes, after Reloading):
+
+| Ammo | Gives | Cost |
+| --- | --- | --- |
+| **5.56x45** | 12 | 1 lead, 2 brass, 2 gunpowder |
+| **7.62x39** | 10 | 2 lead, 2 brass, 2 gunpowder |
+| **7.62x51** | 5 | 2 lead, 2 brass, 2 gunpowder, 1 steel |
+| **.50 BMG** | 4 | 3 lead, 3 brass, 4 gunpowder, 1 steel |
+
+With **Heavy Ordnance** (450 chits, 10 steel, 4 electronics, 10 minutes, after Rifle Reloading):
+
+| Ammo | Gives | Cost |
+| --- | --- | --- |
+| **40mm** | 1 | 1 steel, 1 brass, 4 gunpowder |
+| **Rocket** | 1 | 2 steel, 1 aluminum, 5 gunpowder, 1 electronics |
+| **EMP round** | 1 | 1 steel, 2 copper, 3 electronics, 1 lithium |
+| **Firework** | 1 | 1 plastic, 1 cloth, 3 gunpowder |
+| **Railgun charge** | 1 | 2 steel, 3 copper, 2 electronics, 1 lithium |
+| **Laser charge** | 20 | 2 electronics, 2 lithium, 1 glass |
 
 Scrap rounds and reloaded rounds are the same 9mm once they're in your bag.
 
-## Finding the rest
+## Finding it
 
-Rifle, sniper and .50 rounds can't be crafted. Look in **ammo cases**, red zones, [airdrops](airdrops.md), [helicopter crashes](helicopter-crashes.md) and [the subway](subway.md). Launcher ammo is subway only.
+You can also find ammo in **ammo cases**, red zones, [airdrops](airdrops.md), [helicopter crashes](helicopter-crashes.md) and [the subway](subway.md).
 
 ## Armor piercing rounds
 

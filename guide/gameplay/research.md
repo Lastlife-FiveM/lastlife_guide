@@ -79,7 +79,7 @@ A **blueprint** is a real item. Put one in a workbench and it unlocks its recipe
 * Wood building pieces
 * Everything at the weapons table (repair kits included) and the recycler, once you have one
 * Car styling parts
-* Level 3 and higher car parts, but only for the [Mechanic class](classes.md)
+* Level 3 and higher car parts, but only with the **Performance Parts** [perk](perks.md)
 
 ## The research tree
 
@@ -155,6 +155,7 @@ Eight rows, six tiers from left to right. The further right, the later it's mean
 | --- | --- | --- | --- | --- | --- |
 | **Electricity** | 1 | Stonework | 200 Chits, 10 Cables | 5 min | Big Light, Power Combiner, Power Distributors, Power Line, Battery Pack, Solar Panel |
 | **Industrial** | 2 | Metalwork, Electricity | 450 Chits, 10 Steel | 10 min | Big Generator, Base Helipad, Upkeep Lv3, Big Solar Panel, Wind Turbine |
+| **Refining** | 3 | Smelting, Metalwork | 350 Chits, 8 Steel, 4 Metal Fittings | 8 min | Settling Tank, Distillation Column, Treating Bench (crude oil into gasoline, kerosene and diesel) |
 | **Comforts** | 4 | Nothing | 60 Chits, 20 Wood Logs | 2 min | Wood Bed, Wood Sofa, Base Garage, wall, ceiling, work and exterior lights, Small and Medium Generators |
 | **Fitness** | 4 | Comforts | 150 Chits, 8 Iron Ingot | 4 min | Weight Bench, Pull-up Bar, Squat Rack, Dumbbell Rack, Treadmill, Punching Bag, Target Dummy, Yoga Mat |
 

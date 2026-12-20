@@ -4,7 +4,7 @@ description: Repairs, performance parts, styling and the car lift.
 
 # Mechanic
 
-Anyone can fix and tune a car out here. The **Mechanic** [class](classes.md) just does it better. There are no shops: you make the parts at a workbench and fit them wherever the car stands.
+Anyone can fix and tune a car out here. The **Mechanics** perks on the [perk tree](perks.md) make you better at it. There are no shops: you make the parts at a workbench and fit them wherever the car stands.
 
 ## The tools
 
@@ -33,19 +33,20 @@ A car is more than an engine and a body. Worn-out oil, axles, spark plugs, batte
 | Tyres | One tyre for each broken wheel |
 
 {% hint style="info" %}
-**Not a Mechanic?** You can bring engine and body up to **60%**. Everything else goes to 100%. A **Repair Kit** on the engine works for anyone.
+**No Grease Monkey perk?** You can bring engine and body up to **60%**. Everything else goes to 100%. A **Repair Kit** on the engine works for anyone.
 {% endhint %}
 
-## The Mechanic class
+## Mechanics perks
 
-Tiers come with your [rank](ranks.md).
+From the Mechanics branch of the [perk tree](perks.md):
 
-| Tier | Rank | What you get |
-| --- | --- | --- |
-| **Grease Monkey** | From the start | Repairs to 100%, work 30% faster, make and fit level 3 parts |
-| **Jury Rig** | 5 | No waiting: repairs and fitting are instant |
-| **Spare Parts** | 10 | Half the repair materials (tyres excepted), tools never wear out, level 4 parts |
-| **Master Mechanic** | 15 | Level 5 parts and the top extras |
+| Perk | What you get |
+| --- | --- |
+| **Grease Monkey** | Repairs to 100%, work 30% faster |
+| **Performance Parts** (3 levels) | Make and fit level 3, then 4, then 5 parts |
+| **Jury Rig** | No waiting: repairs and fitting are instant |
+| **Spare Parts** | Half the repair materials (tyres excepted), tools never wear out |
+| **Master Mechanic** | The top extras: turbo, armour, bulletproof tyres, nitrous, anti-lag |
 
 ## Performance parts
 
@@ -59,16 +60,16 @@ Tiers come with your [rank](ranks.md).
 | Level | Who can make and fit it |
 | --- | --- |
 | **1 and 2** | Everyone, with **Mechanics** research. Level 2 also turns up in red zones. |
-| **3** | Any Mechanic |
-| **4** | Spare Parts |
-| **5** | Master Mechanic |
+| **3** | Performance Parts level 1 |
+| **4** | Performance Parts level 2 |
+| **5** | Performance Parts level 3 |
 
 Anyone may **remove** a part, whatever its level.
 
 ### Extras
 
 * **Everyone** (Mechanics research): manual gearbox, drift tyres, stancer kit.
-* **Master Mechanic only:** turbo, car armour, bulletproof tyres, anti-lag and nitrous. If a crewmate is one, let them fit it for you.
+* **Master Mechanic perk only:** turbo, car armour, bulletproof tyres, anti-lag and nitrous. If a crewmate has it, let them fit it for you.
 
 ### Nitrous keys
 

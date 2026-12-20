@@ -36,6 +36,10 @@ Some details worth knowing:
 **You never lose XP by dying.** Nothing you do in the world takes it away. Your rank only goes up.
 {% endhint %}
 
+## Chits for ranking up
+
+Every new rank pays **10 chits**, once. No room? They wait until your next rank, or the next time you join.
+
 ## The XP table
 
 The early ranks are quick. Each rank after that takes a little more than the one before.
@@ -46,12 +50,12 @@ The early ranks are quick. Each rank after that takes a little more than the one
 | 2 | 800 | 1,040 |
 | 3 | 1,840 | 1,150 |
 | 4 | 2,990 | 1,230 |
-| **5** (class tier 1) | 4,220 | 1,300 |
+| 5 | 4,220 | 1,300 |
 | 6 | 5,520 | 1,350 |
 | 8 | 8,260 | 1,440 |
-| **10** (class tier 2) | 11,170 | 1,510 |
+| 10 | 11,170 | 1,510 |
 | 12 | 14,220 | 1,560 |
-| **15** (class tier 3) | 18,990 | 1,640 |
+| 15 | 18,990 | 1,640 |
 | 20 | 27,390 | 1,740 |
 | 25 | 36,250 | 1,820 |
 | 30 | 45,500 | 1,880 |
@@ -65,16 +69,7 @@ The early ranks are quick. Each rank after that takes a little more than the one
 
 ## What your rank unlocks
 
-Your rank moves your **class** up its tiers:
-
-| Rank | Class tier |
-| --- | --- |
-| 1 | Tier 0 (comes with your class) |
-| 5 | Tier 1 |
-| 10 | Tier 2 |
-| 15 | Tier 3 |
-
-The tier changes the moment you reach the rank. There is nothing to claim. See [Classes](classes.md) for what each tier does.
+Every rank above 1 gives you **1 perk point**, so rank 100 gives 99. Spend them on the [Perk Tree](perks.md): Esc > **Survivor** > **Perks**. A red number shows when you have points waiting.
 
 {% hint style="info" %}
 **Past rank 15 your rank is bragging rights**, for now. It doesn't gate recipes, loot, weapons, zones or traders. Those open up through [Research](research.md), [Skills](skills.md) and what you dare to go and take. See [Progression](progression.md).

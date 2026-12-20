@@ -25,7 +25,7 @@ A bar in trouble turns red and pulses.
 ### Everything else
 
 * **Compass:** which way you're facing, plus the street and area.
-* **Status box:** your ID photo, name, ID, class, voice range, cash and radio channel.
+* **Status box:** your ID photo, name, ID, faction, voice range, cash and radio channel.
 * **Weapon:** name, picture and ammo. The spare count only counts the kind of ammo you have loaded, and a tag shows special ammo. The clip goes red at 5 rounds.
 * **Vehicle:** speed, gear, revs, fuel, engine, body, seatbelt, lights, lock, and mileage on vehicles you own. Aircraft show altitude and heading. Armed vehicles show their rounds.
 * **Driving key hints:** your own keys along the bottom of the screen.
@@ -69,7 +69,7 @@ Press **Esc** or **P**. The game keeps running behind it, so don't read the map 
 | **Settings** | Graphics, audio and controls, plus the menu sound volume |
 | **HUD** | The HUD editor and the crosshair creator |
 | **Crew** | Your [crew](crews.md) |
-| **Survivor** | Your [skills](skills.md) and your [class](classes.md) |
+| **Survivor** | Your [skills](skills.md) and your [perk tree](perks.md) |
 | **Companion** | Your [dog](companions.md) |
 
 ## The big map

@@ -59,7 +59,7 @@ These are everything a trader *can* have. You'll only see part of it on any day.
 | --- | --- | --- | --- |
 | **Rook** | Raw meat of all kinds, hide, empty bottles, and [your catch](fishing.md) | Water, hooks, twine, floats, worms, [diving gear](diving.md), a weapon charm | Hide for cloth. **Old cash for chits** |
 | **Marisol "Salt" Vega**, Tackle & Boats | Raw fish fillets | Bait, hooks, water, fishing rods, fish traps, cast nets, boat anchors | |
-| **Old Toller**, Fence | | The **Fruit Echo** music player. See [Chat, Radio & Voice](communication.md) | Gold chains for electronics, a gold watch for 9mm ammo, a diamond ring for a ceramic plate |
+| **Old Toller**, Fence | | | Gold chains for electronics, a gold watch for 9mm ammo, a diamond ring for a ceramic plate |
 
 ### Altruist Camp
 
@@ -84,7 +84,7 @@ Usual prices, before the day's swing:
 | Car battery | 12 | Gas mask | 270 |
 | Gold chain | 30 | Scuba tank | 120 |
 | Gold watch | 45 | Pistol | 400 |
-| Diamond ring | 60 | Fruit Echo | 120 |
+| Diamond ring | 60 | | |
 
 Rook usually swaps **100 cash** for **3 chits**.
 

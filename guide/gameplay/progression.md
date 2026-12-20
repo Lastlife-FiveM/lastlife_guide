@@ -1,5 +1,5 @@
 ---
-description: How ranks, classes, skills, research, loot and gear fit together, and a path from your first day to the endgame.
+description: How ranks, perks, skills, research, loot and gear fit together, and a path from your first day to the endgame.
 ---
 
 # Progression
@@ -10,8 +10,8 @@ There isn't one level bar in LastLife. You get stronger in several ways at once,
 
 | What | How it grows | What it gives you | More |
 | --- | --- | --- | --- |
-| ⭐ **Rank** (1 to 100) | XP from nearly everything you do | Class tiers at rank 5, 10 and 15 | [Ranks](ranks.md) |
-| 🎖️ **Class tier** (0 to 3) | Rises with your rank | Mechanic perks. Other classes' perks aren't working yet | [Classes](classes.md) |
+| ⭐ **Rank** (1 to 100) | XP from nearly everything you do | 1 perk point every rank | [Ranks](ranks.md) |
+| 🎖️ **Perks** (6 branches) | Spend your rank points | Better aim, healing, repairs, loot, building, toughness | [Perk Tree](perks.md) |
 | 💪 **Skills** (0 to 50 each) | Training and doing | Carry weight, stamina, recoil, farming perks and more | [Skills](skills.md) |
 | 🔬 **Research** (33 nodes) | Chits, materials and time | Recipes for your whole base | [Research](research.md) |
 | 🛠️ **Crafting** | Better benches and recipes | Guns, tools, packs, base pieces | [Crafting](crafting-research.md) |
@@ -19,7 +19,7 @@ There isn't one level bar in LastLife. You get stronger in several ways at once,
 
 ## How they connect
 
-* **Rank never locks your gear.** A rank 1 survivor can use any weapon they can get hold of. Class recipes are the only exception, and only Mechanics have those.
+* **Rank never locks your gear.** A rank 1 survivor can use any weapon they can get hold of. Perk recipes are the only exception: high-level car parts, the Medic Drone, barricades and spike traps.
 * **Research belongs to the base**, not to you. Join a crew and you share everything they've learned.
 * **Research gets you as far as SMGs.** Rifles and up can't be crafted. They come from red zones, airdrops, crashes and the subway.
 * **Chits are the fuel.** Looting, nests, traders and fishing all end up in the research tree.
@@ -48,7 +48,7 @@ These are suggestions, not rules.
 * Place a **Smelter** and a **Campfire**.
 * Research **Smelting**, **Weapon Upkeep** and **Reloading**. Together that's 150 chits.
 * Build your first **Pistol**. It needs no research.
-* At **rank 5** your class reaches tier 1.
+* Spend your first perk points. Cheap tier 1 perks like **Tough**, **Keen Eye** or **Grease Monkey** pay off early.
 {% endstep %}
 
 {% step %}
@@ -58,7 +58,7 @@ These are suggestions, not rules.
 * **Packs** for a Day pack, **Plate Carriers** for your first armour, then plates from a trader.
 * Get a [vehicle](vehicles.md) running. [Find a crew](communication.md) if you don't have one.
 * **Comforts** for a bed and a garage, then **Fitness** for a gym. Start on Strength.
-* At **rank 10** your class reaches tier 2.
+* Keep spending perk points as you rank up. Decide with your crew who covers medical, mechanics and building.
 {% endstep %}
 
 {% step %}
@@ -68,7 +68,7 @@ These are suggestions, not rules.
 * **Metalwork** and **Electricity** for a proper base. See [Power](power.md).
 * **Felling** then **Rock Drilling**: the jackhammer doubles every haul and works in half the time.
 * Short red-zone runs with your crew for rifles and weapon parts. Watch for [airdrops](airdrops.md) and [crashes](helicopter-crashes.md).
-* At **rank 15** your class reaches its last tier. Master Mechanics can now build level 5 parts.
+* Save up for a tier 3 or 4 perk, such as **Master Mechanic** or **Field Surgeon**.
 {% endstep %}
 
 {% step %}
@@ -83,7 +83,7 @@ These are suggestions, not rules.
 {% step %}
 ### Endgame: the subway
 
-* Find a keycard in a red zone, get a gas mask and filters, take a team down.
+* Find a Transit Key in a red zone, get a gas mask and filters, take a team down.
 * Heavy snipers, machine guns, launchers and explosives come from [the subway](subway.md) and nowhere else.
 * Getting out is **150 XP**, plus up to **225** more with your crew.
 * Then keep climbing to **rank 100**, if only so everyone can see it.

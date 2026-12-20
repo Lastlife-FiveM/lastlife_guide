@@ -90,9 +90,15 @@ Some items can be made more than one way. Use the **Change recipe** bar to switc
 
 Crafted items carry a **rarity**: Scrap, Salvaged, Scarce, Hoarded or Relic. See [Loot & Rarity](loot-rarity.md).
 
-### Class recipes
+### Perk recipes
 
-The level 3 and higher car parts, turbo, vehicle armour and the other top extras only show up for a **Mechanic** of the right tier. See [Classes](classes.md).
+Some recipes need a [perk](perks.md). Without it they show as locked:
+
+* Level 3, 4 and 5 car parts: **Performance Parts** level 1, 2 or 3.
+* Turbo, vehicle armour, bulletproof tyres, nitrous and anti-lag: **Master Mechanic**.
+* Medic Drone: **Medic Drone**. Barricade: **Barricade**. Spike Trap: **Trapper**.
+
+**Builder** and **Quick Build** make base pieces cheaper and faster for you, and the bench shows your real cost.
 
 ## Categories at the workbench
 
@@ -138,6 +144,7 @@ Every recycler job takes **6 seconds**.
 | 100 Money | 2 Cloth |
 | 1 Car Tire | 4 Rubber |
 | 1 Motorcycle Tire | 2 Rubber |
+| 1 Tar | 2 Rubber |
 | 1 Small TV | 3 Electronics |
 | 1 Toaster | 1 Electronics, or 3 Metal Scrap |
 | 1 Electronics | 3 to 4 Copper Ingots |

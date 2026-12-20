@@ -13,7 +13,7 @@
 
 * [How You Progress](gameplay/progression.md)
 * [Ranks](gameplay/ranks.md)
-* [Classes & Tiers](gameplay/classes.md)
+* [Perk Tree](gameplay/perks.md)
 * [Skills & Gym](gameplay/skills.md)
 * [Research & Blueprints](gameplay/research.md)
 * [Loot Tiers & Rarity](gameplay/loot-rarity.md)

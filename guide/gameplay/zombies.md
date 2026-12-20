@@ -44,12 +44,14 @@ Most of the dead are ordinary. Some aren't, and those show on your map. They tur
 
 | Type | What it does | What to do |
 | --- | --- | --- |
-| ☣️ **Toxic** | Gives off poison gas close to it. The gas kills engines. | Shoot it from a distance. Don't park near it. |
-| 🔥 **Burning** | A burned fireman that sets you, or your vehicle, alight up close. | Keep a few metres away. |
-| ⚡ **Juggernaut** | Shocks you off your feet and kills engines. Only in the **Prison** red zone. | Stay out of reach and bring plenty of ammo. |
-| 📢 **Screamer** | Screams again and again, and every zombie within about 200 metres hears it. | Kill it first. |
+| ☣️ **Toxic** | Strong poison gas around it, weak hits. The gas kills engines. | Shoot it from a distance. **A headshot drops it.** |
+| 🔥 **Burning** | A burned fireman that sets you, or your vehicle, alight up close. His **helmet** stops headshot kills and fire can't hurt him. | Keep a few metres away and shoot the body. |
+| 💀 **Ripper** | A rotten woman. Doesn't take much, but hits hard. Light poison gas. | Don't let her reach you. **A headshot drops her.** |
+| 🪨 **Brute** | A rotten man. Tough, hard to knock over, and **headshots won't drop him**. Poison gas. | Keep your distance and keep shooting. |
+| ⚡ **Juggernaut** | The toughest and hardest hitting. Shocks you off your feet, kills engines, can't be knocked over, and **headshots won't drop it**. Only in the **Prison** red zone. | Bring a crew and plenty of ammo. |
+| 📢 **Screamer** | Screams again and again, and every zombie within about 200 metres hears it. Easy to kill. | Kill it first. **A headshot drops it.** |
 
-The toxic, burning and electric ones are **bosses**. They have three to four times the health of a normal zombie and hit a lot harder, but headshots still work. In a red zone, all of that goes up again.
+They're all tougher than a normal zombie, and all of it goes up again at night and in red zones.
 
 Bosses carry **better loot**. In a red zone that can mean guns, attachments, an antidote or a subway access card.
 

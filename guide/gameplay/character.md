@@ -101,12 +101,4 @@ Some gear shows on your body on top of your clothes, like a gas mask. Weapons an
 
 ## Survivor ID
 
-Your Survivor ID was made at the checkpoint. **Use** it to look at it: your photo, name, date of birth, sex, blood type, class and ID number. **Esc** closes it.
-
-## Music on the road
-
-The **Fruit Echo** is a small music player. Old Toller on Elysian Island sometimes sells one, and it turns up in houses now and then.
-
-* **Use** it to open it. Add songs with a YouTube link or a direct link to an mp3, ogg, wav or m4a file.
-* It holds **50 songs** and **10 playlists**. Only you hear the music, and it keeps playing when you close it.
-* **The songs are on the Echo itself.** Lose it and they go with it. Find someone else's and you get their taste in music.
+Your Survivor ID was made at the checkpoint. **Use** it to look at it: your photo, name, date of birth, sex, blood type, faction and ID number. **Esc** closes it.

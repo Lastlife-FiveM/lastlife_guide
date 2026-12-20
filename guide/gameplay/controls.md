@@ -88,7 +88,6 @@ Type these in the chat box. Commands work **without** a radio.
 | **Help and info** | |
 | `/report` message | Reach the staff team |
 | `/id` | Shows your player ID |
-| `/class` | Shows your class and tier |
 | `/showrank` | Shows your rank |
 | **Talking** | |
 | `/me` action | Shows what you're doing over your head |
@@ -107,7 +106,8 @@ Type these in the chat box. Commands work **without** a radio.
 | `/w` name | Walk style |
 | `/f` name | Facial expression |
 | **Vehicles** | |
-| `/givekeys` id | Share your keys. No ID gives them to whoever is closest |
+| `/givetempkeys` id | Temporarily share your keys. No ID gives them to whoever is closest |
+| `/transfervehicle` id | Give the car you're driving to that player for good (they must accept) |
 | `/getintrunk` | Climb into a trunk |
 | **Settings** | |
 | `/resethud` | HUD back to default |

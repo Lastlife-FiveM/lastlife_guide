@@ -8,13 +8,13 @@ Nobody is in charge any more, but four places still hold. Each one has its own p
 
 | Safe zone | Who you'll meet | Good for |
 | --- | --- | --- |
-| **Galileo Observatory** | Margo, June | Selling scrap, medical supplies |
-| **Sandy Shores** | Dusty, Hollis, Sgt. Pryce | Vehicle supplies, dogs, ammo |
-| **Elysian Island** | Rook, Salt, Old Toller | Fishing and diving gear, selling your catch, odd swaps |
+| **Galileo Observatory** (The Infirmary) | Margo, June | Selling scrap, medical supplies |
+| **Sandy Shores** (The Airfield Guard) | Dusty, Hollis, Sgt. Pryce | Vehicle supplies, dogs, ammo |
+| **Elysian Island** (The Dock Exchange) | Rook, Salt, Old Toller | Fishing and diving gear, selling your catch, odd swaps |
 | **Altruist Camp** | Brother Amos, Sister Wren, Jessop | Seeds, building supplies, moonshine |
 
 {% hint style="info" %}
-**You don't join them.** There are no sides to pick and no standing to earn with the safe zones. Everyone is welcome at all four, and every survivor gets the same offers.
+**You report to one, but you don't belong to it.** On the intake form you pick The Infirmary, The Airfield Guard or The Dock Exchange: that's where you first wake up. There is no standing to earn: everyone is welcome everywhere, and every survivor gets the same offers.
 {% endhint %}
 
 ## Who does remember you

@@ -1,5 +1,5 @@
 ---
-description: Text chat, radio, voice and a pocket full of music.
+description: Text chat, radio and voice.
 ---
 
 # Chat, Radio & Voice
@@ -74,18 +74,7 @@ New messages on your channel pop up for a moment. Other channels show a count on
 **No signal underground.** In the [subway](subway.md), text chat cuts out. Commands and radio voice still work.
 {% endhint %}
 
-## The Fruit Echo
-
-A music player from before. Only you hear it.
-
-* **Get one** from **Old Toller** on Elysian Island (usually around 120 chits), or find one in a [house](house-robberies.md).
-* **Use** it to open it. Tap **Add** and paste a **YouTube** link, or a link that ends in mp3, ogg, wav or m4a.
-* It holds **50 songs** and **10 playlists**, with shuffle and repeat.
-* Music keeps playing when you put it away. A small plate on screen shows what's on.
-* **The songs live on that Echo.** Drop it, trade it or get looted, and they go with it. Loot someone else's and you get their taste in music.
-
 ## Tips
 
 * **Your radio is your lifeline.** Keep a spare.
 * **Use Crew chat for plans.** Global is read by everyone, including the people you're about to rob.
-* **Headphones in means you don't hear what's behind you.** Pause the music outside the walls.

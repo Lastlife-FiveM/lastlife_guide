@@ -88,7 +88,7 @@ Where you search decides what you can find.
 | --- | --- | --- |
 | **0** | 🛡️ Safe zones | Nothing. Looting is off. |
 | **1** | 🌍 Open world | Materials, food, parts, tires, fuel, basic ammo and, rarely, a basic pistol. |
-| **2** | 🔴 Red zones | Everything from tier 1, **plus** rifles, strong pistols, heavier shotguns, rifle attachments, weapon parts, gas grenades, level 2 car parts, parachutes, bigger packs, antidotes and **subway keycards**. Bosses carry the best of it, and nests drop weapon parts and chits. |
+| **2** | 🔴 Red zones | Everything from tier 1, **plus** rifles, strong pistols, heavier shotguns, rifle attachments, weapon parts, gas grenades, level 2 car parts, parachutes, bigger packs, antidotes and **Transit Keys** (subway entry). Bosses carry the best of it, and nests drop weapon parts and chits. |
 | **3** | 🚇 The subway | The top of everything: heavy snipers, machine guns, launchers, explosives, night and thermal scopes, vehicle ammo. |
 
 The risk goes up with it. See [Zones & PvP](zones.md).

@@ -47,7 +47,7 @@ You hear an emergency broadcast, then you're in the refugee line at the Fort Zan
 {% step %}
 ### Fill in the intake form
 
-Fill in your name, date of birth, height, sex and nationality, and pick your **class**. Your blood type is assigned for you.
+Fill in your name, date of birth, height, sex and nationality, and pick **where you will report**: one of the three factions. Your blood type is assigned for you.
 
 Names have to look real: 2 to 16 letters each, at most two words, and nobody else can have the same full name. Joke names and banned words get sent back.
 {% endstep %}
@@ -73,31 +73,23 @@ The checkpoint is overrun. Alarms, gunfire, the dead pouring in. You run.
 {% step %}
 ### Wake up
 
-You wake up with your starting kit at the camp that fits your trade.
+You wake up with your starting kit at the faction you reported to.
 
-| Class | Where you wake up |
-| --- | --- |
-| Medic, Survivor | Galileo Observatory |
-| Soldier, Mechanic | Sandy Shores |
-| Scavenger | Elysian Island |
-| Engineer | Altruist Camp |
+| Faction | Who they are | Where you wake up |
+| --- | --- | --- |
+| **The Infirmary** | County medics and orderlies on the hill. Medicine, bandages, gas filters | Galileo Observatory |
+| **The Airfield Guard** | National Guard leftovers in the desert. Weapons, ammo, vehicle parts, fuel | Sandy Shores Airfield |
+| **The Dock Exchange** | Dock workers and traders on the port island. Food, fishing, trade goods | Elysian Island |
+
+You can travel anywhere later. The faction only decides where you start.
 {% endstep %}
 {% endstepper %}
 
 ## Your starting kit
 
-Your class is what your survivor did before the fall. It decides where you wake up and what you carry. What else a class does is on [Classes](classes.md).
+Everyone starts with the same kit: a **water**, a **sandwich**, a **BMX**, a **Stone Hatchet** and a **Survivor ID**.
 
-| Class | You start with |
-| --- | --- |
-| 🎯 **Soldier** | An empty pistol, 12 rounds of 9mm, a knife |
-| ⛑️ **Medic** | 4 bandages, painkillers, a First Aid kit |
-| 🔧 **Mechanic** | A wrench, a repair kit, 5 metal scrap |
-| 🔍 **Scavenger** | 2 lockpicks, a flashlight |
-| 🔨 **Engineer** | A hammer |
-| ❤️ **Survivor** | A knife, an extra water and sandwich |
-
-**Everyone** also gets a water, a sandwich, a **BMX**, a **Stone Hatchet** and a **Survivor ID**.
+What you get good at is up to you: every rank gives a point for the [Perk Tree](perks.md).
 
 ## Choosing where you wake up
 

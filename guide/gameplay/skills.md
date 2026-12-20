@@ -129,7 +129,7 @@ Time you're offline counts too. Any training at all starts the 4 days over.
 
 ## The Skills page
 
-Press **Esc** and choose **Skills**. Every skill has a card with its level, what it gives you now, where to train it and whether it's fading. The **Class** tab shows your [class](classes.md) tiers.
+Press **Esc** and choose **Skills**. Every skill has a card with its level, what it gives you now, where to train it and whether it's fading. The **Perks** tab is your [perk tree](perks.md).
 
 ## Tips
 

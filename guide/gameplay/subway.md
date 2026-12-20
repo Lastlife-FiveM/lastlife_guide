@@ -14,7 +14,8 @@ Something is seeping up from under the city. The subway tunnels are flooded with
 
 | Item | Why |
 | --- | --- |
-| 🎫 **Transit Access Card** | One per team. Opens a station door and is used up when the team starts. It only comes from the **red zones**: off the dead, and most often off bosses. |
+| 🔑 **Transit Key** | A USB drive, one per team. Plug it into your **Badgerpad** and scan at the station door. It's used up when the door opens. It only comes from the **red zones**: off the dead, and most often off bosses. |
+| 📟 **Badgerpad** | The leader scans with it, and the team page shows on it. Invites arrive in its Chat, so anyone you want to invite needs one too. |
 | 😷 **Gas Mask** | Every member must **wear one in the Mask slot**. No mask, no entry. |
 | 🧪 **Gas Filters** | Every member needs at least one. It's used as you go in and lasts **10 minutes**, so bring spares. |
 | 💊 **Antidote** | Not needed to get in, but you may want it after. See **Infection** below. |
@@ -27,21 +28,21 @@ Something is seeping up from under the city. The subway tunnels are flooded with
 {% step %}
 ### Find an open entrance
 
-Each restart opens **two** stations as entrances and **two** as exits. Open entrances show on your map. The tunnels show too, as a dark red band under the roads.
+Each restart opens **two** stations. They are both the way in and the way out: you can leave by the door you came in, or the other open one. Open stations show on your map. The tunnels show too, as a dark red band under the roads.
 {% endstep %}
 
 {% step %}
-### Form a team
+### Scan in and form a team
 
-Stand at the **terminal** by the door and press **E**. Create a team or join one, up to **6 people**. The leader can invite anyone nearby; an invite lasts **30 seconds**. Stay within about 10 metres of the terminal or you drop off the team. If the leader walks off, the team ends.
+The leader plugs a Transit Key into their Badgerpad and scans at the **wrist scanner** by the station door. The team page opens on the Badgerpad. Invite players near the door, up to **6 people**. They get an invite card in Badgerpad Chat that lasts **30 seconds**. Stay within about 10 metres of the scanner or you drop off the team. If the leader walks off, the team ends.
 
 Going alone is fine: a team of one works.
 {% endstep %}
 
 {% step %}
-### Put the card in and start
+### Open the door
 
-The leader puts a Transit Access Card in and presses **Start**. Everyone must be wearing a mask and carrying a filter. The card is only taken when you start.
+The team page shows who is ready. Everyone must be **wearing a mask and carrying a filter**. When everyone shows READY, the leader presses **Open the door**. The key is only used up then.
 {% endstep %}
 
 {% step %}
@@ -167,7 +168,7 @@ If you die in the tunnels, everything you carry drops on your body, and **anyone
 ## Tips
 
 * **Count your filters.** Running out halfway back to an exit is how most runs end.
-* **Go with a crew.** One card gets the whole team in, and you get bonus XP for getting out together.
+* **Go with a crew.** One key gets the whole team in, and you get bonus XP for getting out together.
 * **Know your exits before you loot.** Don't wander so deep you can't get back out in time.
 * **Don't get greedy.** A run where you get out with half a bag beats a run where you die with a full one.
 * **Bring an antidote,** or have one waiting at home.

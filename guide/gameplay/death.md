@@ -20,7 +20,7 @@ Take too much damage and you drop. You bleed out in **6 minutes**. A timer shows
 
 Anyone with a **First Aid** kit can help you up by using it next to you. It takes **30 to 60 seconds**, uses up the kit, and they can't fight while they do it.
 
-This works once your timer is at **5 minutes or less**, so there's a short wait at the start.
+It works as soon as you go down.
 {% endstep %}
 
 {% step %}
