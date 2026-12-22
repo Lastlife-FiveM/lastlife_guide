@@ -17,6 +17,7 @@ These rules keep the server fun. If the game lets you do something but a rule he
 | --- | --- | --- |
 | 🤝 | Respect everyone. No hate, harassment or real-life threats. | [Conduct](conduct.md) |
 | 🎭 | Stay in character and value your life. | [Roleplay](roleplay.md) |
+| 🚁 | The AI medic isn't an escape. Don't call it during a scene. | [Roleplay](roleplay.md) |
 | 🛡️ | No griefing in safe zones, with players, vehicles or zombies. | [Zones](zones.md) |
 | 🌍 | Open world fights need roleplay. No killing on sight. | [PvP](pvp.md) |
 | ⚖️ | Rob **or** kill, never both (outside the Kill On Sight zones). | [PvP](pvp.md) |

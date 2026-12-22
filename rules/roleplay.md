@@ -41,6 +41,7 @@ Don't use anything your character couldn't know.
 * **Revived?** You remember what happened, but don't jump straight back into the same fight.
 * **Died and woke up?** You forget who killed you and how. That fight is over: no revenge.
 * **Going back for your body is fine.** Going back to keep fighting isn't. If the people who killed you are still there, stay back until they leave.
+* **The AI medic isn't an escape.** Don't call it to get out of a scene. If you're being robbed, held, carried or transported, or the people who downed you are still with you, wait until the scene is over or they let you go. Revived by the AI medic in the middle of a scene? Stay down and play it out.
 
 ## Leaving the game
 
