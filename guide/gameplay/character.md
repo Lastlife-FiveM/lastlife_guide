@@ -51,7 +51,7 @@ Each outfit can make a **share code**. Give it to a friend and they can add the 
 
 ## The Outfit Bag
 
-Your wardrobe in a duffel. Craft it at the Observatory bench or any workbench: **8 cloth, 2 duct tape**.
+Your wardrobe in a duffel. Craft it at any safe-zone bench or workbench: **8 cloth, 2 duct tape**.
 
 {% stepper %}
 {% step %}
@@ -92,7 +92,7 @@ Take single pieces off and on with a command. Type it again to put it back.
 The same options are in the radial menu under **General > Clothing**.
 
 {% hint style="info" %}
-**Look broken?** `/reloadskin` reloads your look. `/clearstuckprops` removes something stuck to your body.
+**Look broken?** `/reloadskin` reloads your look: your survivor blinks out for a moment and comes back, which also clears stuck props. `/clearstuckprops` removes something stuck to your body.
 {% endhint %}
 
 ## Worn gear

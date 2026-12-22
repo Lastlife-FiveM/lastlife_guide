@@ -23,8 +23,8 @@ You can have **one companion per character**.
 | Westie | 140 | Small, quick nose, no pack | 120 |
 | Retriever | 260 | Best nose: Seek reaches 50 m | 190 |
 | Husky | 260 | Fastest | 210 |
-| German Shepherd | 300 | Strong all-rounder | 240 |
-| Mastiff | 320 | Big and tough | 260 |
+| Border Collie | 300 | Strong all-rounder | 240 |
+| Rottweiler Mix | 320 | Big and tough | 260 |
 | Rottweiler | 340 | Hardest bite, most health | 300 |
 {% endstep %}
 
@@ -45,7 +45,7 @@ The other way to get a pup is to **breed** one (see below).
 
 ## The whistle wheel
 
-**Hold G** (default, change it in the pause menu under **Keybinds**). Move the mouse onto a command and **let go**: you whistle and the dog does it. **Right click** cancels. While the wheel is open your camera stops turning.
+**Hold G** (default, change it in the pause menu under **Settings › Key Bindings**). Move the mouse onto a command and **let go**: you whistle and the dog does it. **Right click** cancels. While the wheel is open your camera stops turning. It can't be opened in a vehicle.
 
 | Command | Level | What it does |
 |---|---|---|

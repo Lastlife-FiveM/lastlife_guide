@@ -60,7 +60,7 @@ It drains by **2 every second**. At **100**, *something heard you* and a horde c
 
 Some houses are empty, but don't count on it.
 
-Find food in the kitchen, medicine in the bathroom, clothes and bags in the wardrobe, electronics on the desk and tools in the toolbox.
+Find food in the kitchen, medicine in the bathroom, clothes and bags in the wardrobe, electronics on the desk and tools in the toolbox. Desks and tool spots are where you find **Screwdriver Sets**, the tool for [hotwiring a car](vehicles.md).
 
 ## Leaving
 

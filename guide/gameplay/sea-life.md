@@ -20,13 +20,15 @@ The dead don't own the sea. Swim, dive or take a boat out and you'll find it ful
 
 Sharks only live out in the deep, but out there they're common.
 
-* A shark goes for **anyone swimming within about 30 metres**. Boats are safe to sit in.
+* A shark goes for **anyone swimming within about 30 metres**. Boats and vehicles are safe to sit in: a shark will only circle you.
 * A bite costs you health, and it **grabs you**. For about **3 seconds** you're in its mouth and can't do anything but look around.
 * Once it lets go, you have about **6 seconds** before one can grab you again. Use them.
 
 {% hint style="danger" %}
 If you've been bitten once, get out of the water. A second grab usually comes before you can heal.
 {% endhint %}
+
+**Fighting back:** a **Harpoon Gun** works under water and **2 spears** kill a shark. Other guns take a lot more hits. See [Diving](diving.md) for where to get one.
 
 ## Cutting them up
 

@@ -33,7 +33,7 @@ Helicopters that fly are military machines, and they only turn up at the most da
 
 * **Aviation Parts:** 4 steel, 2 metal alloy, 2 plastic composite, 8 aluminum, 4 copper, 2 glass, 3 plastic, 2 cables, 3 electronics. No research of their own.
 * Land on a **helipad** to park it.
-* Helicopters run on **diesel**, not gasoline. Fill a jerry can with Diesel and stand next to the helicopter with it. See [Fuel](vehicles.md#fuel).
+* Helicopters run on **diesel**, not gasoline. Fill a jerry can with Diesel, hold it, and pick **Refuel** on the helicopter. See [Fuel](vehicles.md#fuel).
 
 ### Rappelling
 

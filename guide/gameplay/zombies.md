@@ -8,7 +8,7 @@ The dead are slow to notice you and quick to catch you. Learn what they react to
 
 ## Day and night
 
-A full day takes about **96 minutes**. For the dead, night runs from **20:00 to 06:00** on the in-game clock, which is about **40 minutes**.
+A full day takes about **80 minutes**. For the dead, night runs from **20:00 to 06:00** on the in-game clock, which is about **25 minutes**. See [Weather & Night](weather.md).
 
 | | Day | Night |
 | --- | --- | --- |
@@ -30,7 +30,7 @@ Zombies **see** you up to about 26 metres away, and they **hear** you. Once one 
 | Sprinting | 30 metres |
 | An explosion | 200 metres |
 
-Gunfire carries too. The **red circle** around you on the minimap shows how far you can be heard right now. You need a GPS to see the map: [HUD & Map](hud-and-map.md).
+Gunfire carries too. The **red circle** around you on the minimap shows how far you can be heard right now. You need a Badgerpad in its slot to see the map: [HUD & Map](hud-and-map.md).
 
 Other things ring the dinner bell: the **alarm** on a subway exit, a crashed **helicopter**, **dynamite** and a house door being **kicked in**.
 
@@ -40,24 +40,24 @@ Other things ring the dinner bell: the **alarm** on a subway exit, a crashed **h
 
 ## Special infected
 
-Most of the dead are ordinary. Some aren't, and those show on your map. They turn up anywhere now and then, and far more often in [red zones](zones.md).
+Most of the dead are ordinary. Some aren't, and those show on your map. In the open world you'll only meet the **Screamer**. The bosses only walk the [red zones](zones.md) and [the subway](subway.md).
 
 | Type | What it does | What to do |
 | --- | --- | --- |
-| ☣️ **Toxic** | Strong poison gas around it, weak hits. The gas kills engines. | Shoot it from a distance. **A headshot drops it.** |
+| ☣️ **Toxic** | Strong poison gas around it, weak hits. The gas kills engines. **Headshots won't drop it.** | Shoot it from a distance. Don't park near it. |
 | 🔥 **Burning** | A burned fireman that sets you, or your vehicle, alight up close. His **helmet** stops headshot kills and fire can't hurt him. | Keep a few metres away and shoot the body. |
-| 💀 **Ripper** | A rotten woman. Doesn't take much, but hits hard. Light poison gas. | Don't let her reach you. **A headshot drops her.** |
+| 💀 **Ripper** | A rotten woman. Doesn't take much, but hits hard. Light poison gas. **Headshots won't drop her.** | Don't let her reach you. |
 | 🪨 **Brute** | A rotten man. Tough, hard to knock over, and **headshots won't drop him**. Poison gas. | Keep your distance and keep shooting. |
 | ⚡ **Juggernaut** | The toughest and hardest hitting. Shocks you off your feet, kills engines, can't be knocked over, and **headshots won't drop it**. Only in the **Prison** red zone. | Bring a crew and plenty of ammo. |
 | 📢 **Screamer** | Screams again and again, and every zombie within about 200 metres hears it. Easy to kill. | Kill it first. **A headshot drops it.** |
 
-They're all tougher than a normal zombie, and all of it goes up again at night and in red zones.
+They're all tougher than a normal zombie, and all of it goes up again at night and in red zones. The Screamer is the only one a headshot still drops. The subway has its own creatures on top of these. See [The Subway](subway.md).
 
-Bosses carry **better loot**. In a red zone that can mean guns, attachments, an antidote or a subway access card.
+Bosses carry **better loot**. In a red zone that can mean guns, attachments, an antidote or a **Transit Key** for the subway.
 
 ## Nests
 
-A nest keeps sending zombies until someone burns it down with Molotovs. They grow in the red zones, at a few far-off spots and around crashed helicopters. The details are in [Zones & PvP](zones.md).
+A nest keeps sending zombies until someone burns it down with Molotovs. They grow in the red zones, in the subway tunnels, at a few far-off spots and around crashed helicopters. The details are in [Zones & PvP](zones.md).
 
 ## Hordes
 
@@ -70,7 +70,7 @@ No. A zombie can hurt you, but it can't infect you. **Infection** only comes fro
 ## Places they don't spawn
 
 * **Safe zones.**
-* **Around your base.** A totem stops new zombies appearing within **150 metres**. They can still walk in. See [Base Building](base-building.md).
+* **Around your base.** A Build Totem stops new zombies appearing inside its area: **50 metres** at level 1, up to **150 metres** at level 3. They can still walk in, but they can't get through your closed walls and doors. See [Base Building](base-building.md).
 
 ## Searching the dead
 

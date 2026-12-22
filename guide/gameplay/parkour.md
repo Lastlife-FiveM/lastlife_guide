@@ -4,7 +4,7 @@ description: Vaults, wall runs, flips and rolls. Move like the dead can't.
 
 # Parkour
 
-Press **J** (default) to switch parkour on or off. A score plate shows at the top of your screen while it's on.
+Press **J** (default) to switch parkour on or off. You can change the key in the pause menu under **Settings › Key Bindings**.
 
 {% hint style="info" %}
 **Empty hands only.** Draw a weapon and your normal controls come back. Getting in a vehicle or going down switches it off.
@@ -57,7 +57,7 @@ Every move costs stamina, from 4 for a slide to 18 for a big trick. Under 10 you
 
 ## Score and boost
 
-Moves earn score. **500** fills the boost bar: press **G** to run 25% faster for 3.5 seconds. Falling over costs score.
+Moves earn score behind the scenes (there's no score plate on screen). **500** fills the boost: press **G** to run 25% faster for 3.5 seconds. Falling over costs score.
 
 Your score also trains **Agility**: 10 XP for every 1,000 score, up to 20 XP a minute. See [Skills & Gym](skills.md).
 

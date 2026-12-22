@@ -12,7 +12,7 @@ Anyone can fix and tune a car out here. The **Mechanics** perks on the [perk tre
 | --- | --- | --- |
 | **Mechanic Tools** | Check and repair a vehicle | 4 iron, 6 metal scrap, 1 rubber, 2 plastic |
 | **Toolbox** | See and remove performance parts | 6 iron, 8 metal scrap, 1 metal fittings, 2 plastic |
-| **Mechanic Sheet** | Keeps a list of the work you planned | 2 plastic, 1 plank |
+| **Mechanic Sheet** | Keeps a list of the work you planned | Not crafted: you get one when you save a plan with `/preview` |
 | **Duct Tape** | Limp-home fix, up to 45% engine and body | Found |
 
 Use them from your inventory next to the vehicle. Tools wear out with use.
@@ -86,6 +86,8 @@ Anyone may **remove** a part, whatever its level.
 ## Styling
 
 Paint, liveries, rims, bumpers, hoods, spoilers, exhausts, seats, horns, tints, headlights, underglow and more. Cheap to make, no research, free for everyone to fit.
+
+Not sure what you want? Sit in the car and type `/preview` to try looks on it first. Save the plan and you get a **Mechanic Sheet** listing every part it needs.
 
 ## The car lift
 

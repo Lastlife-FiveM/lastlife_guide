@@ -20,7 +20,7 @@ Click a piece of tackle to put it on. Click a slot on the rod to take it off aga
 {% step %}
 ### Take it in your hands
 
-**Use** the rod to take it out. Use it again to put it away.
+**Use** the rod to take it out. Use it again to put it away. Rods sit in your **Tool slot**, so key **0** takes it out too.
 {% endstep %}
 
 {% step %}
@@ -87,7 +87,7 @@ Keep it all in a **Tackle Box** (20 slots, up to 6 kg). It only holds fishing ge
 **Re-rig the same** puts your last setup back on in one click, straight from your tackle box. Handy after a snapped line.
 {% endhint %}
 
-Worms and insects turn up when you [chop trees](gathering.md). Shrimp comes from traps and nets in salt water.
+Worms and insects turn up when you [chop trees](gathering.md), and worms when you dig potting soil with a shovel. Shrimp comes from traps and nets in salt water.
 
 ## Rods
 
@@ -102,7 +102,7 @@ The weaker of your rod and your line decides what you can land. If you want the 
 | Research | Cost | Needs first | Gives you |
 | --- | --- | --- | --- |
 | **Basic Tackle** | 25 chits, 2 cloth | Nothing | Tackle box, cast net |
-| **Angling** | 100 chits, 6 plastic | Comforts | Fishing rod, mono line, large hooks, three lures |
+| **Angling** | 100 chits, 6 plastic | Nothing | Fishing rod, mono line, large hooks, three lures |
 | **Deep-sea Fishing** | 350 chits, 6 steel, 10 raw fish fillets | Angling | Deep-sea rod, braided line, deep jig |
 
 ## Other ways to catch

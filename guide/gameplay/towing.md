@@ -6,9 +6,20 @@ description: Winch it, load it, haul it home. How to use a flatbed tow truck.
 
 Not every wreck is in a good spot to fix. With a flatbed tow truck, you can winch a vehicle onto the bed and haul it somewhere safer, like your base or a garage.
 
-Anyone can tow. You don't need a job or any special items, just a working flatbed-style tow truck. You'll find them the same way as any other vehicle: as wrecks you restore.
+Anyone can tow. With a flatbed you don't need a job or any special items, just a working flatbed-style tow truck. You'll find them the same way as any other vehicle: as wrecks you restore. For short hauls there's also the **Tow Rope** (below).
 
-## Controls
+## No tow truck? Use a Tow Rope
+
+A **Tow Rope** lets any car pull another one. Craft it at a workbench with **Mechanics** research (8 cloth, 2 iron, 2 metal fittings), or find one. It isn't used up.
+
+1. With the rope in your pockets, walk to the **back** of the car that will pull and pick **Attach Rope**. The rope end is in your hand.
+2. Walk to the **front** of the car you want to tow and pick **Attach Rope** again. They're tied together.
+3. Drive the front car. While towing, both cars are held to about **50 mph**.
+4. Pick **Untie tow rope** on either car to let go.
+
+The rope is short, so drive gently. It doesn't work on locked vehicles, bikes, motorcycles, boats or aircraft, and you can only tow one at a time.
+
+## Flatbed controls
 
 The prompts on the right of your screen only show what you can do right now. These are the default keys.
 

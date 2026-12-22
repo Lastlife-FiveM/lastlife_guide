@@ -17,9 +17,10 @@ The world ended and people still want to get high. Weed and coca grow wild. Some
 
 **Every restart he sets up somewhere new**, out of the way.
 
-* **Rumour notes** tell you where. You find them on zombies and in rubbish. Use one to read it: it carries one to three hints about **this restart's** spot. Some notes are about someone else entirely: see [Moonshine & Brewing](moonshine.md).
-* A note from an earlier restart has **gone cold**.
-* Moss sells notes with all three hints. Handy for your friends.
+* **Rumour USB drives** tell you where. You find them on zombies and in rubbish. Wear your **Badgerpad** in its slot and **use** the drive: it goes onto the pad's **USB** tab with its hints, and a **search area** shows on the pad's Map tab. The better the drive, the more hints and the smaller the area: a Scratched drive gives one hint and a huge area, a Clean drive three hints and a tight one. Some drives are about someone else entirely: see [Moonshine & Brewing](moonshine.md).
+* A found drive only works for the restart it was found in. After that the trail **goes cold**.
+* Moss sells an **Underground USB Drive**: three hints, a tight area, and it **never goes cold**. Every restart it points at his new spot. Handy for your friends.
+* Old paper rumour notes are junk now.
 
 Walk up to him and press **E** on **Trade**.
 
@@ -42,7 +43,7 @@ Selling to Moss earns reputation, and better stuff earns more. Buying earns **1 
 | **Cook's Lab**: cook table, chiller, brick press | 900 | Trusted |
 | 10 empty baggies | 3 | Nobody |
 | 20 rolling papers | 4 | Nobody |
-| Rumour note | 6 | Nobody |
+| Underground USB Drive | 20 | Nobody |
 | Chem reagent kit | 25 | Trusted |
 | Brick wrap | 2 | Connected |
 
@@ -81,7 +82,7 @@ Every job is a short **hands-on scene** done with the mouse. Place a **grow fram
 
 * A plant takes about **2 hours**. The frame needs no power, but a **small light** grows it **twice** as fast and a **large** one **four times**, as long as the frame is on and has [base power](power.md).
 * Keep the water in the **green**, the top of the gauge. One spray fills half the fertilizer gauge.
-* With either one empty it stops growing. After about **2 hours** like that it withers.
+* With either one empty it stops growing. After about **24 hours** like that it withers.
 * Good care raises quality. Nothing grows or dies while the server is off.
 
 ### Harvest, dry, pack
@@ -178,4 +179,4 @@ Weed does neither.
 
 * **Start with weed.** It's all Moss buys from strangers.
 * **Cook away from home**, or with someone on the door.
-* **Read your notes fresh.** They're only good until the next restart.
+* **Plug in found drives fresh.** They're only good until the next restart.

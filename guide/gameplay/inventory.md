@@ -4,7 +4,7 @@ description: Pockets, gear slots, backpacks, plates, and what shows on your body
 
 # Inventory & Gear
 
-What you carry decides how long you last. Your inventory is a grid of pockets with gear slots around it: weapons, a bag, armour and the kit that unlocks your radio and your map.
+What you carry decides how long you last. Your inventory is a grid of pockets with gear slots around it: weapons, a tool, a bag, armour and the Badgerpad that runs your map, chat and radio.
 
 ## Opening it
 
@@ -13,7 +13,9 @@ What you carry decides how long you last. Your inventory is a grid of pockets wi
 | **Tab** | Open your inventory. In a vehicle's front seat it opens with the glovebox |
 | **K** | Open the trunk of the vehicle you look at, or the glovebox |
 | **1** / **2** | Draw or holster your Primary / Secondary weapon |
-| **3** to **7** | Use what sits in that hotbar slot |
+| **3** | Use your Badgerpad |
+| **4** to **8** | Use what sits in that hotbar slot |
+| **0** | Draw or use what sits in your Tool slot |
 | **F1** | Show your hotbar |
 | **R** | Reload |
 
@@ -21,10 +23,10 @@ You see up to three columns: **Gear** (what you're wearing), **Survivor** (your 
 
 ## Pockets and hotbar
 
-You have **50 pocket slots**. Scroll to see them all. Under them sit **five hotbar slots** on keys **3** to **7**. Put food, water and meds there.
+You have **50 pocket slots**. Scroll to see them all. Under them sit **five hotbar slots** on keys **4** to **8**. Put food, water and meds there.
 
 {% hint style="warning" %}
-**No weapons on the hotbar.** Guns, knives and grenades only come out of the two weapon slots.
+**No weapons on the hotbar.** Guns, melee weapons and grenades only come out of the two weapon slots. Knives and hand tools come out of the Tool slot.
 {% endhint %}
 
 Right-click an item for its options. Hover over it for its name, rarity, weight and condition. What the rarity colours mean is on [Loot & Rarity](loot-rarity.md).
@@ -38,6 +40,20 @@ Right-click an item for its options. Hover over it for its name, rarity, weight 
 
 Press the key to draw, press it again to holster.
 
+## Tool slot
+
+Your tools get their own slot next to your weapons, on key **0**. Only tools fit in it, and tools don't fit in Primary or Secondary.
+
+* **Knives and hand tools:** knife, switchblade, dagger, crowbar, hammer, wrench, flashlight, hatchet, stone hatchet, pickaxe.
+* **Cans and gadgets:** the jerry can, fire extinguisher and metal detector.
+* **Power tools and gear:** chainsaw, jackhammer, shovel, watering can, fishing rods, torch and binoculars.
+
+Tools that work like weapons are drawn with **0**. The others are used with **0** as if they sat on your hotbar.
+
+{% hint style="info" %}
+Machetes, battle axes, the hubcap hatchet and bats are still **weapons**: they go in Primary or Secondary.
+{% endhint %}
+
 ## Gear slots
 
 Each slot only takes its own kind of item.
@@ -47,16 +63,16 @@ Each slot only takes its own kind of item.
 | 🎒 **Back** | A backpack or a scuba tank | A backpack opens a third box. The tank is for [diving](diving.md) |
 | 🦺 **Carrier** | A plate carrier | Holds armour plates |
 | 🛡️ **Plates** | Armour plates | Your armour |
-| 📻 **Radio** | A radio | Unlocks text chat. See [Chat & Radio](communication.md) |
+| 📟 **Badgerpad** | A Badgerpad | Your map, chat and radio in one. Use it with **3**. See [Chat & Radio](communication.md) |
 | 😷 **Mask** | A gas mask or dive mask | For the [subway](subway.md) or under water |
 | 🔫 **Ammo pouch** | An ammo pouch | Opens extra ammo cells |
-| 🧭 **GPS** | A GPS | Turns on your [minimap](hud-and-map.md) |
 | 🥾 **Shoes** | Flippers | Faster in the water, clumsy on land |
+| 🔧 **Tool** | A tool | See [Tool slot](#tool-slot) above |
 
 There are also slots for a helmet, eyes, top, bottom and gloves. Your normal clothes don't go in there. Those are part of [your look](character.md).
 
 {% hint style="danger" %}
-**A radio or GPS in your pockets does nothing.** It has to sit in its own slot.
+**A Badgerpad in your pockets does nothing.** It has to sit in its own slot, or you have no [minimap](hud-and-map.md) and no chat.
 {% endhint %}
 
 ## Backpacks
@@ -91,13 +107,23 @@ Armour comes from **plates** in a **plate carrier**. A carrier alone gives nothi
 {% step %}
 ### Wear a carrier
 
-Craft a **Light carrier** after the **Plate Carriers** research. It holds **2 plates**.
+| Carrier | Plates | Research |
+| --- | --- | --- |
+| **Light carrier** | 2 | **Plate Carriers** |
+| **Standard carrier** | 3 | **Plate Carriers** |
+| **Heavy carrier** | 4 | **Heavy Gear** |
 {% endstep %}
 
 {% step %}
 ### Fit your plates
 
-Double-click a plate, pick **Fit in carrier**, or drag it onto a plate cell. A fresh **Ceramic plate** gives **20 armour**. Some [traders](traders.md) deal in them.
+Double-click a plate, pick **Fit in carrier**, or drag it onto a plate cell. Some [traders](traders.md) deal in them, or craft your own at the workbench.
+
+| Plate | Armour when new | Research |
+| --- | --- | --- |
+| **Steel plate** | 10 | **Plate Carriers** |
+| **Ceramic plate** | 20 | **Heavy Gear** |
+| **Composite plate** | 25 | **Heavy Gear** |
 {% endstep %}
 
 {% step %}
@@ -153,6 +179,10 @@ Type `/charmposition` with the weapon in your hands.
 
 One charm per weapon. They don't fit throwables.
 
+## Personal stash
+
+Every safe zone has a **stash locker**, marked on your map. Walk up to it to open your **personal stash**: **20 slots, 100 kg**. It's the **same stash at every locker**, so what you drop off at the Observatory is waiting for you at Sandy Shores, Elysian Island or the Altruist Camp. Only you can open it.
+
 ## Exposed items
 
 Anything you pick up in the subway comes out **exposed**, with a yellow edge. Exposed items can't be worn, loaded or stacked with clean ones. Put them in a **decontamination locker** before you leave. See [The Subway](subway.md).
@@ -163,7 +193,7 @@ Anything you pick up in the subway comes out **exposed**, with a yellow edge. Ex
 
 ## Tips
 
-* **Fill your hotbar.** A bandage on 3 can save your life mid-fight.
+* **Fill your hotbar.** A bandage on 4 can save your life mid-fight.
 * **Pistol in Secondary, rifle in Primary.** Then 1 and 2 cover you at any range.
 * **Get a bag early.** It makes every run worth more.
 * **Carry a spare plate.** A broken one is gone.

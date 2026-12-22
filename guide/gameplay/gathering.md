@@ -14,8 +14,8 @@ Before you can build, craft or trade, you need materials. You get them straight 
 
 Each job needs its own tool, and it has to be **in your hands**, not just in your bag.
 
-* **Axes and pickaxes:** draw them like a weapon.
-* **Jackhammer, chainsaw, metal detector:** **use** the item to take it out. Use it again to put it away.
+* **Axes and pickaxes:** draw them like a weapon. The pickaxe and the hatchets sit in the **Tool slot** (key **0**); the Battle Axe and Hubcap Hatchet are weapons and go in a weapon slot.
+* **Jackhammer, chainsaw, metal detector:** **use** the item to take it out (from the Tool slot with **0**, or from your pockets). Use it again to put it away.
 {% endstep %}
 
 {% step %}
@@ -39,7 +39,7 @@ Your survivor gets to work. When the bar fills up, the materials go into your in
 
 | Where | What you'll find |
 | --- | --- |
-| ⛏️ **Rock**: cliffs, boulders, quarries | 2 stone every haul, plus ore now and then. Iron, copper and coal are common. Aluminum, lead and zinc less so. Sulfur and saltpeter are uncommon, silver and gold rare, rough diamonds *very* rare. |
+| ⛏️ **Rock**: cliffs, boulders, quarries | 2 stone every haul, plus ore now and then. Iron, copper and coal are common. Aluminum, lead and zinc less so, and now and then rock salt. Sulfur and saltpeter are uncommon, silver and gold rare, rough diamonds *very* rare. |
 | 🪓 **Trees** | 2 wood logs every haul, plus sticks and tree bark. Sometimes worms or insects for bait. |
 | 🔍 **Sand**: beaches and desert | Scrap, old cash, ammo, weapon parts, and now and then jewellery someone buried and never came back for. Plenty of sweeps turn up nothing. |
 
@@ -60,7 +60,7 @@ The pickaxe, the metal detector and the stone, plain and hubcap hatchets need no
 
 | Research | Cost | Needs first | Gives you |
 | --- | --- | --- | --- |
-| **Felling** | 150 chits, 8 iron ingots | Recycling | Battle Axe |
+| **Felling** | 150 chits, 8 iron ingots | Nothing | Battle Axe |
 | **Rock Drilling** | 300 chits, 8 steel | Felling | Jackhammer |
 | **Power Tools** | 450 chits, 10 steel, 2 engine parts | Rock Drilling | Chainsaw |
 | **Demolition** | 700 chits, 12 steel, 6 electronics, 4 precision parts | Rock Drilling | Dynamite, Remote Detonator |
@@ -103,5 +103,5 @@ Look at the pile: press **E** on one find, or **hold E** on **Take all**. You an
 
 * **Bring a bag.** Ore and logs add up fast. Whatever doesn't fit drops at your feet.
 * **Work in groups.** You can't fight while you're busy, so have someone keep watch.
-* **Smelt your ore.** Raw ore isn't much use until it's been through a smelter.
+* **Smelt your ore.** Raw ore isn't much use until it's been through a furnace or smelter. Rock salt smelts into salt for cooking.
 * **It's worth XP.** Every haul gives 3 [rank](ranks.md) XP, up to 30 a minute.

@@ -8,7 +8,9 @@ All keys here are the **defaults**. If you've changed one, yours wins.
 
 ## Changing a key
 
-Go to **Esc > Keybinds**, click a key and press the new one. Press **Apply changes**, and it saves when you close the menu with **Esc**. Keys that belong to GTA itself are under **Esc > Settings > Controls**.
+Go to **Esc > Settings > Key Bindings**. Our keys are in the **FiveM** section, GTA's own keys are in the others. Pick one and press the new key.
+
+To see the keys you have set right now, open **Esc > Guides > Keys**.
 
 {% hint style="info" %}
 Some keys do more than one thing, depending on whether you're on foot, driving or aiming. If two get in each other's way, move one of them.
@@ -22,33 +24,37 @@ Some keys do more than one thing, depending on whether you're on foot, driving o
 | **E** | Use the prompt in front of you. Some need a **hold** |
 | **Hold Left Alt** | Third eye |
 | **Z** | Radial menu. Also shows your rank, and zooms the minimap out while held |
-| **Left Ctrl** | Crouch, crawl |
+| **Left Ctrl** | Crouch, then prone |
 | **K** | Crouch |
 | **E** while running into someone | Tackle |
 | **X** | Stop an emote, or cancel a progress bar |
 | **H** | Hands up (hold) |
 | **B** | Point |
 | **U** | Ragdoll |
+| **N** | Night vision on or off (needs the gear) |
+| **K** | Zombie sounds on or off |
 | **F5** | Emote menu |
 | **G** | Play an emote's effect |
 | **Backspace** | Put your binoculars away |
 | **J** | [Parkour](parkour.md) on or off. Its moves are on that page |
-| **Hold Shift + E** at a vehicle | Push it. **A** and **D** steer |
+| **Hold Left Shift + E** at a vehicle | Push it. **A** and **D** steer |
 | **Inventory and weapons** | |
 | **Tab** | Inventory |
-| **K** | Trunk or glovebox |
+| **K** | The other inventory: trunk, glovebox, stash, the ground |
 | **F1** | Show the hotbar |
 | **1** / **2** | Primary / secondary weapon |
-| **3** to **7** | Hotbar |
+| **3** | Open your [Badgerpad](badgerpad.md) |
+| **4** to **8** | Hotbar |
+| **0** | Tool slot: knife, crowbar, hatchet, chainsaw, fishing rod and more |
 | **R** | Reload |
 | **Menus and talking** | |
 | **Esc** / **P** | Pause menu |
 | **Home** | Scoreboard |
-| **T** | Chat (you need a [radio](communication.md)) |
+| **T** | Chat (you need a [Badgerpad](communication.md) in its slot) |
 | **L** | How chat shows: when active, show or hide |
 | **`** | Change your voice range |
 | **Left Alt** | Talk on the radio |
-| **=** | Open your radio |
+| **=** | Badgerpad, on the Radio tab |
 | **.** / **,** | Next / previous radio channel |
 | **Vehicles** | |
 | **L** | Lock or unlock |
@@ -56,7 +62,7 @@ Some keys do more than one thing, depending on whether you're on foot, driving o
 | **Y** | Cruise control |
 | **O** | Slide over to the next seat (belt off) |
 | **F6** | Vehicle controls: engine, doors, windows, lights, seats |
-| **E** | Fuel up, at a pump |
+| **E** | Fuel up, at a pump. With a jerry can in your hands, use the **Refuel** prompt on the vehicle |
 | **R** | Reload a [vehicle's weapon](vehicle-weapons.md) |
 | **E** | Raise the anchor, on a [boat](boats-helicopters.md) |
 | **Page Up** / **Page Down** | Nitrous level up / down |
@@ -69,6 +75,11 @@ Some keys do more than one thing, depending on whether you're on foot, driving o
 | **Left Alt** / **Backspace** | Attach / detach the vehicle |
 | **Companion** | |
 | **Hold G** | [Whistle wheel](companions.md) |
+| **Perks** | See [Perk Tree](perks.md) |
+| **U** | Rally |
+| **9** | Sweep (needs a worn Badgerpad) |
+| **-** | Spotter (turned off for now) |
+| **Hold E** in last stand | Second Wind |
 | **Fishing** | |
 | **E** | Cast (hold), strike |
 | **Hold Space** | Reel |
@@ -77,22 +88,26 @@ Some keys do more than one thing, depending on whether you're on foot, driving o
 | **A** / **D** | Switch |
 | **Enter** | Choose |
 
-Engine on and off has **no key** to start with. Use **F6**, or give it one under **Keybinds**. The same goes for your own emote keys.
+Engine on and off has **no key** to start with. Use **F6**, or give it one under **Settings > Key Bindings**. The same goes for your own emote keys.
+
+{% hint style="warning" %}
+**U** is both Ragdoll and Rally, and **K** does three things. If you have those perks, move one of them.
+{% endhint %}
 
 ## Commands
 
-Type these in the chat box. Commands work **without** a radio.
+Type these in the chat box. Commands work **without** a Badgerpad. The same list is in the pause menu under **Guides > Commands**.
 
 | Command | What it does |
 | --- | --- |
 | **Help and info** | |
-| `/report` message | Reach the staff team |
+| `/report` | Opens a small form to reach staff: a question, a bug or a player report. `/report` message works too |
 | `/id` | Shows your player ID |
 | `/showrank` | Shows your rank |
 | **Talking** | |
 | `/me` action | Shows what you're doing over your head |
 | `/ooc` message | Out of character, to players close by |
-| `/radio` | Open your radio |
+| `/radio` | Open your Badgerpad on the Radio tab |
 | `/vol` 1 to 100 | How loud the radio is |
 | **Your look** | |
 | `/hat` `/glasses` `/mask` `/ear` `/neck` `/shirt` `/top` `/vest` `/gloves` `/watch` `/bracelet` `/bag` `/pants` `/shoes` `/hair` `/visor` | Take that piece off or put it back on |
@@ -105,10 +120,20 @@ Type these in the chat box. Commands work **without** a radio.
 | `/em` | Emote menu |
 | `/w` name | Walk style |
 | `/f` name | Facial expression |
+| `/piggyback` | Carry the nearest player on your back (they must say yes). Again to stop |
+| **Training** | |
+| `/pushups` | Push-ups anywhere, for Strength |
+| `/situps` | Sit-ups anywhere, for Agility |
 | **Vehicles** | |
 | `/givetempkeys` id | Temporarily share your keys. No ID gives them to whoever is closest |
 | `/transfervehicle` id | Give the car you're driving to that player for good (they must accept) |
 | `/getintrunk` | Climb into a trunk |
+| `/flipvehicle` | Flip the vehicle next to you back onto its wheels |
+| `/checkdamage` | See what's damaged on the vehicle next to you |
+| `/checkveh` | See the performance parts on the vehicle next to you |
+| `/checkmods` | List the looks parts on the vehicle next to you |
+| `/cleancar` | Clean the vehicle next to you |
+| `/hood`, `/trunk`, `/door` 1 to 4 | Open or close the hood, trunk or one door |
 | **Settings** | |
 | `/resethud` | HUD back to default |
 | `/hidecables` | Hide or show the power cables at bases |

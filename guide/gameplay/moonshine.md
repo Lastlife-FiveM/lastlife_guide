@@ -14,7 +14,7 @@ Out in the hills a man called **Cass Dalton** runs shine. He sells the kit and b
 
 ## Finding Cass
 
-Every restart he sets up somewhere else, and you only see him when you're close. Some **rumour notes** from loot are about him, with one to three hints for where he is *now*. A note from before a restart has gone cold. Walk up to him and press **E** on **Trade**.
+Every restart he sets up somewhere else, and you only see him when you're close. Some **rumour USB drives** from loot are about him: plug one into your worn **Badgerpad** for one to three hints and a search area on the pad's map, for where he is *now*. A drive found before a restart has gone cold. See [The Underground](the-underground.md#finding-moss) for how drives work. Walk up to him and press **E** on **Trade**.
 
 Selling to him and buying from him (1 point per 20 chits) earns his trust:
 

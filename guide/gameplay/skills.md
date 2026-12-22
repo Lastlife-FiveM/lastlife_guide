@@ -1,10 +1,10 @@
 ---
-description: Get stronger, run longer, shoot straighter. Eight skills you train by doing.
+description: Get stronger, run longer, shoot straighter. Nine skills you train by doing.
 ---
 
 # Skills & Gym
 
-The world ended, so nobody is going to hand you anything. But you can make yourself harder to kill. You have eight **skills**. Each gets better the more you train it.
+The world ended, so nobody is going to hand you anything. But you can make yourself harder to kill. You have nine **skills**. Each gets better the more you train it.
 
 Skills are separate from your [rank](ranks.md). Rank is what you've done. Skills are what your body has learned.
 
@@ -18,12 +18,13 @@ Skills are separate from your [rank](ranks.md). Rank is what you've done. Skills
 
 | Skill | Every level | Level 25 | Level 50 |
 | --- | --- | --- | --- |
-| 💪 **Strength** | +0.3 kg carry weight | +7.5 kg | **+15 kg** (on top of the normal 120 kg) |
+| 💪 **Strength** | +1.2 kg carry weight | +30 kg | **+60 kg** (on top of the normal 120 kg) |
 | 🏃 **Condition** | +1% stamina, 0.5% slower sprint drain | +25%, 12.5% | **+50% stamina, 25% slower drain** |
-| 🫁 **Lung capacity** | +1.2 seconds under water | +30 seconds | **+60 seconds** (everyone starts with 15) |
+| 🫁 **Lung capacity** | +6 seconds under water | +2.5 minutes | **+5 minutes** (everyone starts with 15 seconds) |
 | 🎯 **Shooting** | 0.8% less recoil | 20% | **40% less recoil** |
-| 🥊 **Toughness** | +0.5% melee damage, 0.3% less melee damage taken | +12.5%, 7.5% | **+25% dealt, 15% less taken** |
-| 🤸 **Agility** | 0.7% less fall damage | 17.5% | **35% less fall damage** |
+| 🥊 **Toughness** | +0.8% melee damage, 0.6% less melee damage taken | +20%, 15% | **+40% dealt, 30% less taken** |
+| 🤸 **Agility** | 0.9% less fall damage | 22.5% | **45% less fall damage** |
+| 🚗 **Driving** | 1% less damage from zombies to the car you drive | 25% | **50% less zombie damage** |
 | 🎣 **Fishing** | 0.6% quicker bites, 0.8% kinder fights, 1.2% better odds of rare fish, 1% chance to keep each piece of tackle when the line snaps | half of the next column | **30% / 40% / 60% / 50%** |
 | 🌾 **Farming** | A new perk every 5 levels, see below | 6 perks | **All 10 perks** (the last comes at level 45) |
 
@@ -45,11 +46,14 @@ The numbers are the skill XP you actually get.
 | Yoga Mat | Agility | 72 | 4 | 10 |
 | Sit-ups (no gear) | Agility | 36 | 2.5 | 15 |
 
+Push-ups and sit-ups need no gear: type `/pushups` or `/situps` anywhere.
+
 ### Out in the world
 
 | What you do | Trains | XP |
 | --- | --- | --- |
 | Sprint | Condition | 3 a second |
+| Drive a car, bike or truck faster than 30 km/h | Driving | 1.5 a second |
 | Swim under water | Lung capacity | 6 a second |
 | Shoot a Target Dummy | Shooting | 18 a hit |
 | [Parkour](parkour.md) | Agility | 30 for every 1,000 score, up to 60 a minute |
@@ -127,9 +131,9 @@ Skills **fade** if you stop training them.
 
 Time you're offline counts too. Any training at all starts the 4 days over.
 
-## The Skills page
+## The Skills tab
 
-Press **Esc** and choose **Skills**. Every skill has a card with its level, what it gives you now, where to train it and whether it's fading. The **Perks** tab is your [perk tree](perks.md).
+Open your [Badgerpad](badgerpad.md) (**3**) and go to the **Skills** tab. Every skill has a card with its level, what it gives you now, where to train it and whether it's fading. **Perks**, next to it, is your [perk tree](perks.md).
 
 ## Tips
 

@@ -1,5 +1,5 @@
 ---
-description: Suppressors, sights, magazines and weapon charms.
+description: Suppressors, sights, magazines, weapon finishes and charms.
 ---
 
 # Attachments
@@ -8,7 +8,7 @@ Hold the weapon and **use** the attachment. Take it off again from the weapon's 
 
 ## Known from the start
 
-Made at a workbench, no research.
+Made at the **Weapons table** at your base, no research.
 
 | Attachment | Fits | Cost |
 | --- | --- | --- |
@@ -33,6 +33,15 @@ Made at a workbench, no research.
 | **Muzzles** (flat, tactical, fat, precision, heavy, slanted, split) | Mk II guns | 1 precision parts, 2 steel | Heavy SMGs |
 
 An optic lens is 2 glass and 1 electronics.
+
+## Weapon finishes
+
+**Weapon Kits** give a gun a new finish: camo, woodland, skull, leopard, gang colours and more, **38** in all. They fit the Mk II guns and some others. Hold the weapon and use the kit, like any attachment.
+
+* Research **Weapon Finishes** (120 chits, 4 plastic, 2 duct tape, after Weapon Upkeep) and make any of them at the Weapons table: 2 plastic, 1 duct tape, 1 cloth each.
+* Or find one: they're a rare find in loot.
+
+Weapon packs have their own skins and glows, see [Exotics](exotics.md).
 
 ## Found only
 

@@ -6,7 +6,7 @@ description: Rank 1 to 100. What earns XP, how much, and what your rank gets you
 
 Your **rank** is your survivor's overall level. It starts at **1** and goes up to **100**. Nearly everything useful you do out there feeds it.
 
-Press **Z** (default) to show your rank bar at any time. You can change the key in Settings > Key Bindings > FiveM. The bar also pops up by itself whenever you earn XP.
+Press **Z** (default) to show your rank bar at any time. You can change the key in Esc > Settings > Key Bindings > FiveM. The bar also pops up by itself whenever you earn XP.
 
 ## How to earn XP
 
@@ -21,6 +21,7 @@ Press **Z** (default) to show your rank bar at any time. You can change the key 
 | 🌾 Farm work (harvest, eggs, milk, feeding, breeding, hatching, butchering) | **3** each time | 30 XP a minute |
 | 🐕 Your companion kills a zombie | **2** each | 20 XP a minute |
 | 🥃 Moonshine work | **2 to 12** per job | Shares the crafting 40 XP a minute |
+| 🛢️ Refining fuel (draining, treating a canister) | **3** each, **6** per column run | 30 XP a minute |
 | 🚇 Get out of the subway alive | **150** | No limit |
 | 🚇 Crew bonus for getting out | **75** for each crewmate who also got out within 3 minutes | Up to 3 crewmates |
 
@@ -69,7 +70,7 @@ The early ranks are quick. Each rank after that takes a little more than the one
 
 ## What your rank unlocks
 
-Every rank above 1 gives you **1 perk point**, so rank 100 gives 99. Spend them on the [Perk Tree](perks.md): Esc > **Survivor** > **Perks**. A red number shows when you have points waiting.
+Every rank above 1 gives you **1 perk point**, so rank 100 gives 99. Spend them on the [Perk Tree](perks.md): open your [Badgerpad](badgerpad.md) (**3**), go to the **Skills** tab and pick **Perks**.
 
 {% hint style="info" %}
 **Past rank 15 your rank is bragging rights**, for now. It doesn't gate recipes, loot, weapons, zones or traders. Those open up through [Research](research.md), [Skills](skills.md) and what you dare to go and take. See [Progression](progression.md).

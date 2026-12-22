@@ -30,9 +30,9 @@ Take them to a lake or river, or use a **Water Well** at a base.
 {% endstep %}
 
 {% step %}
-### Or make it
+### Or boil it
 
-Turn an empty bottle into Water at the Observatory bench, or at a lit campfire or stove.
+Turn an empty bottle into Water at a lit campfire or hobo stove.
 {% endstep %}
 {% endstepper %}
 
@@ -91,13 +91,13 @@ Hits can do more than take health.
 
 | Item | Ingredients | Where |
 | --- | --- | --- |
-| **Bandage** | 2 cloth | Observatory bench, workbench |
-| **Painkillers** (2) | 1 plastic, 1 glass | Observatory bench, workbench |
-| **Splint** | 2 sticks, 2 cloth | Observatory bench, workbench |
+| **Bandage** | 2 cloth | Safe-zone bench, workbench |
+| **Painkillers** (2) | 1 plastic, 1 glass | Safe-zone bench, workbench |
+| **Splint** | 2 sticks, 2 cloth | Safe-zone bench, workbench |
 | **First Aid** | 3 bandages, 2 plastic | Workbench |
 | **First Aid** (field kit) | 1 bandage, 1 glass, 4 wood | Workbench |
 | **Individual First Aid Kit** | 6 bandages, 6 plastic, 2 steel | Workbench |
-| **Antidote** | Not craftable right now | Loot and traders |
+| **Antidote** | 2 painkillers, 1 glass, 1 plastic | Workbench, after researching **Field Medicine** |
 
 **June** at the Observatory trades in medical supplies. See [Traders](traders.md).
 

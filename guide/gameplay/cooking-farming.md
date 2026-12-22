@@ -24,6 +24,10 @@ Craft it, place it, fill it with **wood** and switch it on.
 ### Cook
 
 Open the **lit** fire like a bench. It knows every cooking recipe from the start.
+
+{% hint style="warning" %}
+**Keep it burning.** If the fire goes out, cooking pauses. Light it again and it carries on where it left off.
+{% endhint %}
 {% endstep %}
 {% endstepper %}
 
@@ -75,7 +79,7 @@ Build these at a workbench.
 | **Hand Mill** | 12 stone, 2 mortar, 4 wood | 3 wheat into flour |
 | **Butter Churn** | 4 planks, 2 metal scrap | A bucket of milk into 2 butter or 1 cheese, or 3 bottles of milk if you bring 3 empty bottles |
 
-Glass jars (2 glass), empty pails (3 metal scrap) and cloth from 4 cotton are workbench recipes. Lard is made from pig fat over the fire.
+Glass jars (2 glass), empty pails (3 metal scrap) and cloth from 4 cotton are workbench recipes. Lard is made from pig fat over the fire. **Coffee** (roasted seeds and water) is made over the fire too.
 
 ## Growing crops
 
@@ -147,11 +151,11 @@ When it's ready, take it. Most crops can give a seed or two back.
 
 The bin turns rotten food, food scraps, tree bark and bones into Compost Fertilizer, **one per 15 minutes**. Manure counts double.
 
-You can also craft compost at the Observatory bench or a workbench: 1 fish fillet or 1 raw game with 2 bark, or 3 worms with 1 bark.
+You can also craft compost at a safe-zone bench or a workbench: 1 fish fillet or 1 raw game with 2 bark, or 3 worms with 1 bark. Digging **potting soil** with a shovel can turn up worms.
 
 ## Keeping animals
 
-Living hens, pigs and cows can be caught. Walk up, **hold E** on **Grab**, and carry it home. **Use** it next to the right pen.
+Hens, pigs and cows roam the countryside: Grapeseed, Sandy Shores, Great Chaparral, Paleto Forest and other rural areas. Walk up to a living one, **hold E** on **Grab**, and carry it home. **Use** it next to the right pen.
 
 | Pen | Holds | Cost | Needs |
 | --- | --- | --- | --- |

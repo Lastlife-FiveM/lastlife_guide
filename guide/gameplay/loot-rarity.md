@@ -48,12 +48,13 @@ A worked-out spot rests for 20 minutes, or 45 if you blew it up. See [Gathering]
 | Stage | Guns | Where from |
 | --- | --- | --- |
 | Start | Melee weapons, basic pistols (Pistol, SNS, Vintage, Ceramic, revolvers), Double Barrel Shotgun | Workbench, no research. Cases, now and then |
-| Early | Combat Pistol, Pistol MK2, SNS MK2 | Sidearms research |
-| Middle | Pump Shotgun, Micro SMG, Mini SMG, Machine Pistol | Long Guns, Machine Pistols research |
+| Early | Combat Pistol, Pistol MK2, SNS MK2, Heavy Pistol, AP Pistol, Pistol .50, revolvers | Sidearms research |
+| Early | Pump Shotgun, Pump Shotgun MK2, Sawn Off, Bullpup Shotgun | Long Guns research |
+| Middle | Micro SMG, Mini SMG, Machine Pistol | Machine Pistols research |
 | Later | SMG, Tactical SMG | Submachine Guns research |
 | Late | SMG Mk2, Assault SMG, Combat PDW, Gusenberg | Heavy SMGs research |
-| Red zone | Rifles, Heavy Pistol, AP Pistol, Pistol .50, big revolvers, heavier shotguns, the first snipers | Red zones, weapons [airdrops](airdrops.md), [helicopter crashes](helicopter-crashes.md). You can't craft these |
-| Endgame | Heavy snipers, machine guns, auto shotguns, launchers, minigun, explosives | [The subway](subway.md) only |
+| Red zone | Rifles, combat shotguns, the first snipers | Red zones, weapons [airdrops](airdrops.md), [helicopter crashes](helicopter-crashes.md). No research: only a rare [blueprint](research.md#blueprints) from the same places lets you craft them |
+| Endgame | Heavy snipers, machine guns, auto shotguns, launchers, minigun, explosives | [The subway](subway.md), as guns or very rare blueprints |
 
 Special guns have their own page: [Exotics](exotics.md). For the guns themselves, see [Weapons](weapons.md).
 
@@ -63,13 +64,17 @@ A plate carrier does nothing by itself. It's the **plates** you slide into it th
 
 | Carrier | Plates it holds | How to get it |
 | --- | --- | --- |
-| Light carrier | 2 | Plate Carriers research |
+| Light carrier | 2 | Plate Carriers research, or loot |
+| Standard carrier | 3 | Plate Carriers research, or loot |
+| Heavy carrier | 4 | Heavy Gear research |
 
 | Plate | Armour each | How to get it |
 | --- | --- | --- |
-| Ceramic plate | 20 | Traders |
+| Steel plate | 10 | Plate Carriers research, or loot |
+| Ceramic plate | 20 | Heavy Gear research, loot or traders |
+| Composite plate | 25 | Heavy Gear research |
 
-So a Light carrier with two fresh Ceramic plates gives you **40 armour**.
+So a Light carrier with two fresh Ceramic plates gives you **40 armour**. Armour tops out at **100**.
 
 ### 🎒 Packs and pouches
 

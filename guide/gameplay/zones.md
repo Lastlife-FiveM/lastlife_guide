@@ -25,18 +25,20 @@ Safe zones are where survivors catch their breath. They're marked in green on yo
 
 | Safe zone | Where | What you'll find |
 | --- | --- | --- |
-| **Galileo Observatory** | The hills above Vinewood | Where Medics and Survivors wake up. **Margo** (requisitions) and **June** (medical), a crafting bench, a garage, and the laptop that shows the [power plant](power.md). A helipad is close by. |
-| **Sandy Shores** | The airfield | **Dusty** (supplies), **Hollis** (dogs) and **Sgt. Dana Pryce** (quartermaster). |
-| **Elysian Island** | The docks, south Los Santos | **Rook** and **Old Toller** to trade with, plus a boat dock. A helipad is close by. |
-| **Altruist Camp** | Up in the hills, north west | **Brother Amos** (seeds), **Sister Wren** (building) and **Jessop** (the still), a crafting bench, a garage and a helipad. |
+| **Galileo Observatory** | The hills above Vinewood | Home of **The Infirmary**. **Margo** (requisitions), **June** (medical) and the card collector, a crafting bench, a recycler, a garage, and the laptop that shows the [power plant](power.md). A helipad is close by. |
+| **Sandy Shores** | The airfield | Home of **The Airfield Guard**. **Dusty** (supplies), **Hollis** (dogs) and **Sgt. Dana Pryce** (quartermaster), a crafting bench, a recycler and a helipad. |
+| **Elysian Island** | The docks, south Los Santos | Home of **The Dock Exchange**. **Rook**, **Salt** and **Old Toller** to trade with, a crafting bench, a recycler and a boat dock. A helipad is close by. |
+| **Altruist Camp** | Up in the hills, north west | Home of **The Altruists**. **Brother Amos** (seeds), **Sister Wren** (building) and **Jessop** (the still), a crafting bench, a recycler, a garage and a helipad. |
 
-See [Traders](traders.md) for what they buy and sell.
+See [Traders](traders.md) for what they buy and sell. On the intake form you pick which of the four you report to: that's where you first wake up. See [Camps & Factions](factions.md).
 
 A message pops up when you walk in or out. Inside a safe zone:
 
 * **No fighting.** You can't shoot or swing at all, and nothing can hurt you.
 * **No zombies.** They don't spawn here, and any that wander in are gone.
 * **No looting.** Nothing inside a safe zone can be searched.
+* **No building.** Not inside, and not within **200 m** of a safe zone either. See [Base Building](base-building.md).
+* **Your stash.** Each one has a locker with your [personal stash](inventory.md#personal-stash), the same one at all four.
 
 {% hint style="info" %}
 **You stay protected for 20 seconds after you leave.** A countdown shows how long is left. You can't attack either until it ends. Use it to get clear of the edge, not to start a fight.
@@ -62,13 +64,18 @@ The dead are everywhere. There are more of them at night, and they're tougher in
 
 Red zones are where the good stuff is, and where people die for it. They're marked in red on your map. Right now that's the **Canal Houses** and the **Prison**.
 
+A message tells you when you walk in and when you walk out.
+
 * **Kill On Sight.** Anyone you see can shoot you, and you can shoot them. No roleplay needed.
+* **It follows you out for 10 seconds.** After you leave, a countdown runs. Until it ends you're still Kill On Sight. Going back in cancels it.
+* **Air raid sirens.** Stay inside for a few seconds and the zone's siren goes off, so everyone nearby knows someone's in there. Want it quiet? Find the siren and hack it with your **Badgerpad**. It stays quiet until the zone has been empty once.
 * **Better loot.** On top of the normal stuff you can find rifles, strong pistols, shotguns, attachments, weapon parts and heavier ammo, and now and then a sniper. Bigger bags and parachutes turn up here too.
 * **Tougher zombies.** They have more than twice the health and hit more than twice as hard.
 * **Bosses** turn up here far more often. The electric **juggernaut** only walks the Prison.
 * **Nests** grow here (see below).
-* **Subway access cards.** The card that opens [the subway](subway.md) comes off the dead in red zones, most often off bosses.
+* **Transit Keys.** The USB drive that opens [the subway](subway.md) comes off the dead in red zones, most often off bosses.
 * **Bodies are fair game at once.** If you die in a red zone, anyone can search your body straight away. See [Dying & Your Body](death.md).
+* **No medics.** You can't call for help from a red zone.
 
 There are no other lawless zones above ground at the moment.
 
@@ -81,7 +88,7 @@ The subway under the city is the most dangerous place in Los Santos, and the mos
 * **The toughest zombies.** They take a lot more hits down here than they do on the surface.
 * **Bodies are fair game at once** here too.
 
-Getting in takes a **Transit Access Card** for the team, and a worn **Gas Mask** and a **Gas Filter** for each person. The air down there will kill you without them. Only a few entrances are open at a time, and they change every restart. See [The Subway](subway.md).
+Getting in takes a **Transit Key** and a **Badgerpad** for the team leader, and a worn **Gas Mask** and a **Gas Filter** for each person. The air down there will kill you without them. Only a few entrances are open at a time, and they change every restart. See [The Subway](subway.md).
 
 {% hint style="danger" %}
 **Bring a crew, bring spare filters, and don't get greedy.** What you find down there is only yours once you make it out.

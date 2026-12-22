@@ -2,7 +2,7 @@
 description: Your HUD, the minimap, the pause menu map and how to make it all your own.
 ---
 
-# HUD, Map & GPS
+# HUD & Map
 
 Your HUD tells you if you're about to starve, bleed out or run dry. The map tells you where the safe ground is. Learn to read both at a glance.
 
@@ -41,11 +41,11 @@ A bar in trouble turns red and pulses.
 
 Press **F6** in a vehicle for the controls panel: seats, engine, lights, hazards, indicators, doors, windows, hood and trunk. Some of it is for the driver only.
 
-## The minimap needs a GPS
+## The minimap needs a Badgerpad
 
-**The minimap only shows when a GPS sits in the GPS slot** of your inventory. In your pockets it does nothing.
+**The minimap only shows when a Badgerpad sits in the Badgerpad slot** of your inventory. In your pockets it does nothing.
 
-Craft one at the Observatory bench or a workbench: 2 electronics, 2 plastic, 1 lithium.
+Craft one at any safe-zone bench or a workbench: 2 plastic, 2 metal scrap. See [Badgerpad](badgerpad.md).
 
 What the minimap shows:
 
@@ -54,6 +54,7 @@ What the minimap shows:
 * **Zones:** safe zones, red zones and nests, as glowing areas.
 * **Your route** to your waypoint.
 * **Your crew**, as dots in your crew colour.
+* **Your own marks** from the big map, unless you switch them off.
 * **Noise:** a faint red circle shows how far zombies can hear you.
 
 It zooms out the faster you go, and much further when you fly. Hold **Z** to look further out.
@@ -65,16 +66,18 @@ Press **Esc** or **P**. The game keeps running behind it, so don't read the map 
 | Page | What's on it |
 | --- | --- |
 | **Map** | The full map |
-| **Keybinds** | Every key you can change. See [Controls](controls.md) |
-| **Settings** | Graphics, audio and controls, plus the menu sound volume |
-| **HUD** | The HUD editor and the crosshair creator |
 | **Crew** | Your [crew](crews.md) |
-| **Survivor** | Your [skills](skills.md) and your [perk tree](perks.md) |
 | **Companion** | Your [dog](companions.md) |
+| **Guides** | Every player command (with a **Copy** button) and the keys **you** have set right now. One search box covers both |
+| **Settings** | Every GTA setting (graphics, display, audio, camera, mouse, controller) with a search box, **Key Bindings**, and the **LastLife** section with the HUD editor and the crosshair studio |
+
+In Settings, change what you want and press **Apply**, or **Revert** to undo.
+
+Your [skills](skills.md) and [perk tree](perks.md) aren't in the pause menu. They're on your [Badgerpad](badgerpad.md), on the **Skills** tab.
 
 ## The big map
 
-The pause menu map works without a GPS.
+The pause menu map works without a Badgerpad. The whole map is open: there's no fog to clear.
 
 * **Drag** to move, **scroll** to zoom. The target button brings you back to yourself.
 * **Double-click** to set a waypoint. **Right-click** to clear it.
@@ -99,13 +102,22 @@ A group only shows when there's something in it.
 **Green is safe. Red is not.** Know which one you're walking into.
 {% endhint %}
 
+### Your own marks
+
+The map has tools to mark it up: **Pin**, **Note**, **Draw** and **Erase**.
+
+* Drop pins in different shapes and colours, write short notes, or draw routes and areas straight on the map.
+* **Undo** takes back your last change.
+* Your marks also show on the minimap. Switch that off with **Show on minimap**.
+* They're **private** and saved on your own PC for that survivor. Your crew doesn't see them. For shared marks, use the map on your [Badgerpad](badgerpad.md).
+
 ### Map settings
 
 Open **Map settings** on the map to change zone edges, icon size, the route line, brightness, the size of your arrow and more. Your choices are saved.
 
 ## Make the HUD yours
 
-Go to **Esc > HUD > Open HUD editor**.
+Go to **Esc > Settings > LastLife > Open HUD editor**.
 
 * **Pick a layout:**
 
@@ -128,11 +140,11 @@ Go to **Esc > HUD > Open HUD editor**.
 
 ### Crosshair
 
-Under **Esc > HUD > Crosshair** you can build your own. Pick a preset, change every part of it, set one per weapon type or draw your own. You can save up to **50**, send one to a player standing close, or share a code. A code lasts **30 days**. Your crosshair only shows while you aim.
+Under **Esc > Settings > LastLife > Open crosshair studio** you can build your own. Pick a preset, change every part of it, set one per weapon type or draw your own. You can save up to **50**, send one to a player standing close, or share a code. A code lasts **30 days**. Your crosshair only shows while you aim.
 
 ## Tips
 
-* **Get a GPS early.** Running without a map is how people end up in a nest.
+* **Get a Badgerpad early.** Running without a map is how people end up in a nest.
 * **Watch the noise circle.** If it's big, everything nearby knows where you are.
 * **Plan before you leave.** Set your waypoint in the safe zone.
 * **Hide what you don't need.** A clean map is easier to read.

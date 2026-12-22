@@ -6,7 +6,8 @@
 
 * [Getting Started](gameplay/getting-started.md)
 * [Your Character](gameplay/character.md)
-* [HUD, Map & GPS](gameplay/hud-and-map.md)
+* [Badgerpad](gameplay/badgerpad.md)
+* [HUD & Map](gameplay/hud-and-map.md)
 * [Controls & Commands](gameplay/controls.md)
 
 ## Progression
@@ -63,6 +64,7 @@
 * [Vehicle Weapons](gameplay/vehicle-weapons.md)
 * [Boats & Helicopters](gameplay/boats-helicopters.md)
 * [Towing](gameplay/towing.md)
+* [Drones](gameplay/drones.md)
 
 ## Events & High Risk
 
@@ -70,6 +72,7 @@
 * [Helicopter Crashes](gameplay/helicopter-crashes.md)
 * [House Robberies](gameplay/house-robberies.md)
 * [The Subway](gameplay/subway.md)
+* [Missions](gameplay/missions.md)
 
 ## Trades
 

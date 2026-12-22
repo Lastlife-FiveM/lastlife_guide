@@ -70,7 +70,11 @@ Your filter only runs down while your mask is on. When it's getting low, **use**
 
 ### Tougher dead
 
-The zombies down here have about **two and a half times** their usual health. Bring more ammo than you think you need.
+The zombies down here have about **two and a half times** their usual health, and there are a lot of them. Bosses roam the tunnels too, and they can't be dropped with a single headshot. Bring more ammo than you think you need.
+
+### Nests
+
+Glowing green egg clutches line the tunnels. Each one keeps sending zombies while a team is down there. **Burn it** to destroy it, then grab what it leaves behind.
 
 ## Infection
 
@@ -91,7 +95,7 @@ Without working air it climbs **12% a minute**: a little over 8 minutes from cle
 
 ## Loot
 
-Search what the army left behind, and the zombies you put down. This is where the heaviest gear turns up:
+Dozens of crates are spread through the tunnels, in new spots each time the tunnels have been empty. Search them, the nests you burn and the zombies you put down. This is where the heaviest gear turns up:
 
 * **Explosives:** grenades, pipe bombs, sticky bombs and mines.
 * **Heavy weapons:** heavy snipers, marksman rifles, machine guns and automatic shotguns.
@@ -112,7 +116,7 @@ To keep marked items, you have to **decontaminate** them on the way out.
 
 ## Getting out
 
-You can only leave through one of the **open exits**. They're on your HUD card and posted in chat when you go in. Normally that's never the station you came in by. Any other station you find is sealed.
+You can only leave through one of the **open exits**: the two stations that are open this restart, so the door you came in by or the other one. They're on your HUD card and posted in chat when you go in. Any other station you find is sealed.
 
 {% stepper %}
 {% step %}

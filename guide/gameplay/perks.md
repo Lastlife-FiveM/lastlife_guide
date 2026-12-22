@@ -6,14 +6,14 @@ description: The perk tree. Earn a point every rank, spend it on perks in six br
 
 Every time you go up a [rank](ranks.md) you get **1 perk point**. Spend it on perks: things your survivor gets better at.
 
-Press **Esc**, open **Survivor** and pick the **Perks** tab. A red number on **Survivor** and on **Perks** shows how many points you have waiting.
+Open your [Badgerpad](badgerpad.md) (**3**), go to the **Skills** tab and pick **Perks**. Pick a branch, click a perk to see what it does, and unlock it right there.
 
 ## How it works
 
 * There are **six branches**: Combat, Medical, Mechanics, Scavenging, Engineering and Survival. Mix them however you like.
 * Perks sit in **tiers 1 to 4**. Higher tiers cost more.
 * Some perks have **levels**. Each level costs points and makes the perk stronger. The small bars under a perk show your level.
-* Some perks **need another perk first**. A line joins them, and "needs ..." under a perk names one from another branch. Perks without a line are open from the start.
+* Some perks **need another perk first**. A line joins perks in the same branch, and a perk that needs one from another branch says so. Perks that need nothing are open from the start.
 * Rank 100 gives 99 points. The whole tree costs 179, so nobody can have everything. Your crew covers what you don't.
 
 {% hint style="info" %}
@@ -31,7 +31,7 @@ Numbers are per level (level 1 / 2 / 3).
 | **Steady Hands** | 1 | 1 / 2 / 3 | | 10% / 20% / 30% less recoil |
 | **Quick Hands** | 1 | 2 / 3 | | Swap weapons 20% / 40% faster |
 | **Adrenaline** | 2 | 4 | Steady Hands | Below 30% health you sprint faster for 10 seconds. Once every 3 minutes |
-| **Rally** | 3 | 5 / 6 | Adrenaline | Press **8**: crew within 20 m / 30 m take 10% / 20% less damage for 30 seconds. Every 3 minutes |
+| **Rally** | 3 | 5 / 6 | Adrenaline | Press **U**: crew within 20 m / 30 m take 10% / 20% less damage for 30 seconds. Every 3 minutes |
 | **Unshakeable** | 4 | 8 | Rally, Tough (Survival) | Nothing knocks you down: zombie attacks, electric shocks, hits, leg injuries, blackouts, stress, tackles, bumps and blasts. You still black out (the screen goes dark) but stay on your feet. Big falls and being run over still knock you down |
 
 ### ⛑️ Medical
@@ -61,8 +61,8 @@ Numbers are per level (level 1 / 2 / 3).
 | **Keen Eye** | 1 | 1 / 2 / 3 | | 10% / 20% / 30% chance of one extra item when you search a fresh spot |
 | **Quick Search** | 1 | 2 / 3 | | Searching takes 20% / 40% less time |
 | **Light Feet** | 2 | 3 / 5 | | You make 15% / 30% less noise (your shots too) |
-| **Sweep** | 2 | 3 / 4 | Keen Eye | Press **9**: unsearched containers within 20 m / 35 m light up for 10 seconds. Every minute |
-| **Spotter** | 3 | 6 | Sweep, Light Feet | Press **0**: you and your crew within 50 m see the infected through walls for 15 seconds. Every 2 minutes |
+| **Sweep** | 2 | 3 / 4 | Keen Eye | Press **9** with a Badgerpad in its slot: a field scan runs out from your wrist and lights up unsearched containers within 20 m / 35 m for 10 seconds. Every minute |
+| **Spotter** | 3 | 6 | Sweep, Light Feet | **Turned off for now** while a crash is fixed. When it's back: press **-** and you and your crew within 50 m see the infected through walls for 15 seconds. Every 2 minutes |
 
 ### 🔨 Engineering
 
@@ -84,9 +84,9 @@ Numbers are per level (level 1 / 2 / 3).
 | **Hardened** | 4 | 8 | Steady Presence | Every Tough bonus is doubled |
 
 {% hint style="info" %}
-The keys **8**, **9**, **0** and **E** (Second Wind) can be changed under **Keybinds** in the pause menu.
+The keys **U**, **9**, **-** and **E** (Second Wind) can be changed under **Esc > Settings > Key Bindings**. **U** is also Ragdoll, so you may want to move one of them.
 {% endhint %}
 
 ## What happened to classes?
 
-Classes are gone. Survivors made before the perk tree keep everything else and get all the points their rank has earned to spend.
+Classes are gone. The perk tree replaced them. Every survivor gets the points their rank has earned to spend.

@@ -95,11 +95,13 @@ Your **crew** sees your search circle too. One of you pings from the boat, the o
 
 | Research | Cost | Needs first | Gives you |
 | --- | --- | --- | --- |
-| **Diving** | 300 chits, 8 rubber, 4 steel | Angling | Tank, mask, flippers, sonar |
+| **Diving** | 300 chits, 8 rubber, 4 steel | Nothing | Tank, mask, flippers, sonar, **Harpoon Gun** and harpoon spears |
 | **Deep Diving** | 600 chits, 8 electronics, 2 precision parts | Diving | Advanced sonar, air compressor |
 
 * **Buy it.** Rook sometimes has a tank, a mask, flippers or a sonar. His stock changes every restart.
 * **Find it.** A mask or a pair of flippers turns up now and then where people kept their weekend gear.
+
+The gear is made at the workbench. The **Harpoon Gun** and its spears are made at the **Weapons table**: one spear per shot, and it works under water. Two spears bring down a shark. See [Sea Life](sea-life.md).
 
 ## Tips
 

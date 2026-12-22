@@ -10,22 +10,24 @@ To load, hold the gun and press **R**, or use the ammo from your inventory.
 
 | Ammo | Guns |
 | --- | --- |
-| **9mm** | Pistol, Pistol MK2, Combat, AP, Vintage, Ceramic, Perico and WM 29 pistols, Machine Pistol, Mini SMG, SMG, SMG Mk2, Combat PDW, Tactical SMG |
+| **9mm** | Pistol, Pistol MK2, Combat, AP, Vintage, Ceramic, Perico and WM 29 pistols, Machine Pistol, Mini SMG, SMG, SMG Mk2, Combat PDW, Tactical SMG, KVR, P5 Pistol |
 | **.45 ACP** | SNS Pistol, SNS MK2, Heavy Pistol, Micro SMG, Gusenberg |
 | **.22** | Marksman Pistol |
 | **.38 LC** | Double Action Revolver |
-| **.44 Magnum** | Navy Revolver, Revolver |
-| **.50 AE** | Pistol .50 |
-| **12 Gauge** | Every shotgun |
-| **5.56x45** | Carbine, Special, Bullpup, Advanced, Military, Tactical and Heavy rifles, Assault SMG, Combat MG, machine gun turrets |
+| **.44 Magnum** | Navy Revolver, Revolver, the MarkoMods Revolver and Revolver Black |
+| **.50 AE** | Pistol .50, Line 13 |
+| **12 Gauge** | Every shotgun, Switchman |
+| **5.56x45** | Carbine, Special, Bullpup, Advanced, Military, Tactical and Heavy rifles, Deadhead, Assault SMG, Combat MG, machine gun turrets |
 | **7.62x39** | Assault, Compact and Battle rifles, Machine Gun, Combat MG MK2, Minigun |
 | **7.62x51** | Sniper, Marksman and Precision rifles |
-| **.50 BMG** | Heavy snipers |
+| **.50 BMG** | Heavy snipers, Bonejaw |
+| **.50 Ball** | Musket |
+| **Harpoon Spear** | Harpoon Gun |
 | **40mm, rockets, EMP rounds** | Launchers |
 
 ## Making it
 
-At a workbench with **Reloading** research (80 chits, 2 copper, 2 minutes).
+At the **Weapons table** with **Reloading** research (80 chits, 2 copper, 2 minutes, after Weapon Upkeep).
 
 | Ammo | Gives | Cost |
 | --- | --- | --- |
@@ -39,7 +41,7 @@ At a workbench with **Reloading** research (80 chits, 2 copper, 2 minutes).
 | **.50 AE** | 6 | 2 lead, 1 brass, 2 gunpowder |
 | **.50 Ball** | 6 | 2 lead, 1 gunpowder |
 | **Flare** | 2 | 1 plastic, 1 gunpowder |
-| **Harpoon Spear** | 2 | 1 steel, 1 wood (no research) |
+| **Harpoon Spear** | 2 | 1 steel, 1 wood (**Diving** research instead) |
 
 With **Rifle Reloading** (250 chits, 4 steel, 5 minutes, after Reloading):
 
@@ -50,7 +52,7 @@ With **Rifle Reloading** (250 chits, 4 steel, 5 minutes, after Reloading):
 | **7.62x51** | 5 | 2 lead, 2 brass, 2 gunpowder, 1 steel |
 | **.50 BMG** | 4 | 3 lead, 3 brass, 4 gunpowder, 1 steel |
 
-With **Heavy Ordnance** (450 chits, 10 steel, 4 electronics, 10 minutes, after Rifle Reloading):
+With **Heavy Ordnance** (450 chits, 10 steel, 4 electronics, 10 minutes, after Rifle Reloading and Vehicle Armament):
 
 | Ammo | Gives | Cost |
 | --- | --- | --- |
@@ -58,10 +60,8 @@ With **Heavy Ordnance** (450 chits, 10 steel, 4 electronics, 10 minutes, after R
 | **Rocket** | 1 | 2 steel, 1 aluminum, 5 gunpowder, 1 electronics |
 | **EMP round** | 1 | 1 steel, 2 copper, 3 electronics, 1 lithium |
 | **Firework** | 1 | 1 plastic, 1 cloth, 3 gunpowder |
-| **Railgun charge** | 1 | 2 steel, 3 copper, 2 electronics, 1 lithium |
-| **Laser charge** | 20 | 2 electronics, 2 lithium, 1 glass |
 
-Scrap rounds and reloaded rounds are the same 9mm once they're in your bag.
+Scrap rounds and reloaded rounds are the same 9mm once they're in your bag. Gunpowder is made at the workbench: 1 coal, 1 sulfur and 2 saltpeter make 8.
 
 ## Finding it
 

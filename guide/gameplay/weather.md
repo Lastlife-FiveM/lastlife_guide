@@ -1,5 +1,5 @@
 ---
-description: Sun, storms, thick fog and pitch black nights. What the sky does to your plans.
+description: Sun, storms, fog and pitch black nights. What the sky does to your plans.
 ---
 
 # Weather
@@ -8,7 +8,7 @@ Weather and time are the same for everyone, so if you're in a storm, so is the s
 
 ## The clock
 
-One in-game hour takes **4 minutes**, so a whole day is about **96 minutes**. The dead are at their worst from **20:00 to 06:00**. See [Zombies](zombies.md).
+By day one in-game hour takes **4 minutes**. Nights go faster: **22:00 to 06:00** takes only about **17 minutes**. A whole day is about **80 minutes**. The dead are at their worst from **20:00 to 06:00**. See [Zombies](zombies.md).
 
 ## What you'll see
 
@@ -16,23 +16,19 @@ One in-game hour takes **4 minutes**, so a whole day is about **96 minutes**. Th
 | --- | --- |
 | **Clear and sunny** | The most common. Long sight lines for you, and for anyone with a scope. |
 | **Clouds, overcast, smog** | Greyer, a bit harder to see far. |
-| **Fog** | Our own thick fog rolls in. See below. |
+| **Fog** | Hard to see far, day or night. |
 | **Rain** | Stays away for about the first hour after a restart, and you usually get a long dry spell between two bouts of it. |
 | **Thunderstorms** | Rain, thunder and strong wind. |
-| **Snow** | Only in December. |
+| **Snow** | Only in December. See below. |
 
 It usually changes every few minutes up to every half hour, and one kind blends into the next.
 
-## Fog
+## December
 
-When the weather turns foggy, dense fog rolls in over a few seconds.
-
-* **By day** it's a light haze.
-* **From 19:00** it starts to thicken, and it's at its heaviest from **21:00 to 05:00**.
-* It clears back to daytime levels by **07:00**.
+In December the normal weather takes a break. For about the first **2 hours** after a restart it switches between **light snow, clouds and clear skies**. After that it's full **Christmas snow** until the next restart.
 
 {% hint style="warning" %}
-A foggy night is the worst time to be lost. You can't see the dead, but they can still hear you.
+A foggy or snowy night is the worst time to be lost. You can't see the dead, but they can still hear you.
 {% endhint %}
 
 ## Dark nights

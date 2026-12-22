@@ -34,7 +34,7 @@ New members start on the lowest rank, **Recruit**. A crew holds up to **10** peo
 
 ## Ranks
 
-Every crew starts with five ranks. The leader can rename them and change what each one may do on the **Ranks** page.
+Every crew starts with five ranks, numbered from **1** (lowest) to **5** (highest). The leader can rename them and change what each one may do on the **Ranks** page.
 
 | Rank | What it starts with |
 | --- | --- |
@@ -78,10 +78,14 @@ You can only promote, demote or remove people ranked **below** you, and never to
 * **Map.** Crewmates show in your crew colour on both maps. Hide one person or everyone, just for you.
 * **Name tags.** `[TAG] Name` over crewmates' heads within 40 metres, when you can see them. Off until you turn it on.
 
+## Official faction crews
+
+An approved Official Faction runs its crew from the same **Crew** page, but with the faction's **own ranks** instead of the five above. If its leader leaves, the highest rank takes over. Deleting a faction's crew takes everyone out of the faction.
+
 ## Leaving, handing over, deleting
 
 * Leave or get removed and you wait **24 hours** before you can join another crew. Starting your own has no wait.
-* The leader can't just leave. Hand the crew over first (you drop to Officer), or delete it.
+* The leader can't just leave. Hand the crew over first (you drop to Officer), or delete it. In an official faction's crew the next in line takes over.
 
 {% hint style="danger" %}
 **No changes during a raid.** While a raid is on, you can't create, delete, leave, invite, promote or remove. You can't kick someone to save the base.
