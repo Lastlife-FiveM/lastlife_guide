@@ -6,10 +6,10 @@ description: Team raids on armed crews holed up in old buildings. How missions w
 
 Not everyone left alive is on your side. Armed crews have dug into a few buildings around the city and they guard what's inside. A **mission** is a run against one of them: get in with your team, fight through, take out their leader and loot the place.
 
-| Mission | Where | Held by | Time |
-| --- | --- | --- | --- |
-| 🏫 **Horror School** | An old school building | The **Crowmen** | **10 minutes** |
-| ✈️ **Cargo Hold** | The airport (LSIA) | **Blackline**, a private military crew guarding cargo | **15 minutes** |
+| Mission | Where | Held by |
+| --- | --- | --- |
+| 🏫 **Horror School** | An old school building | The **Crowmen** |
+| ✈️ **Cargo Hold** | The airport (LSIA) | **Blackline**, a private military crew guarding cargo |
 
 ## What you need
 
@@ -55,13 +55,13 @@ The drive is used up and the doors unlock. Walk in together. Once the whole team
 
 ## Difficulty
 
-| Level | |
-| --- | --- |
-| **Easy** | Where everyone starts |
-| **Normal** | |
-| **Hard** | |
-| **Nightmare** | |
-| **Impossible** | Close to hopeless without a full team |
+| Level | Time | |
+| --- | --- | --- |
+| **Easy** | 45 minutes | Where everyone starts |
+| **Normal** | 40 minutes | |
+| **Hard** | 30 minutes | |
+| **Nightmare** | 25 minutes | |
+| **Impossible** | 20 minutes | Close to hopeless without a full team |
 
 Harder levels unlock **as you win**. Win on your current level enough times and the next one opens for you. You can join a friend's harder run, and a win there counts towards your own next level too.
 

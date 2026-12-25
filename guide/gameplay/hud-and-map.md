@@ -25,7 +25,7 @@ A bar in trouble turns red and pulses.
 ### Everything else
 
 * **Compass:** which way you're facing, plus the street and area.
-* **Status box:** your ID photo, name, ID, faction, voice range, cash and radio channel.
+* **Status box:** your voice range, radio channel, cash and ID.
 * **Weapon:** name, picture and ammo. The spare count only counts the kind of ammo you have loaded, and a tag shows special ammo. The clip goes red at 5 rounds.
 * **Vehicle:** speed, gear, revs, fuel, engine, body, seatbelt, lights, lock, and mileage on vehicles you own. Aircraft show altitude and heading. Armed vehicles show their rounds.
 * **Driving key hints:** your own keys along the bottom of the screen.
@@ -119,19 +119,10 @@ Open **Map settings** on the map to change zone edges, icon size, the route line
 
 Go to **Esc > Settings > LastLife > Open HUD editor**.
 
-* **Pick a layout:**
-
-| Layout | Style |
-| --- | --- |
-| **Field tape** | The default. Flat strips, compass on top |
-| **Rings** | A round map wrapped in health and armour |
-| **Survival watch** | A rugged device with a heartbeat trace |
-| **Ghost** | Almost nothing. A reading shows when it's low or changes |
-| **Skewed** | Panels tilted like a helmet visor |
-| **Street** | Small pills in the corners, a round gauge when driving |
-
-* **Move and resize** anything by dragging. Each reading can show always, only when low, or never.
-* **General:** mph or km/h, how dark the backing is, how the map turns and tilts, the seatbelt chime, update speed and more.
+* **Pieces:** pick a piece (or click it on your screen) and give it its own look, color, size, backing and opacity. Drag it anywhere.
+* **Readings:** set up health, armor, food and the rest one by one: color, icon, number, when it warns you and the order.
+* **Sets:** start from a ready-made one (LastLife, Scrapyard, Field kit, Survival watch, Field tape, Street, Rings, Ghost) or save up to 6 of your own.
+* **General:** mph or km/h, how the map turns and tilts, the seatbelt chime, update speed and more.
 * **Enter** saves, **Esc** cancels.
 
 {% hint style="success" %}

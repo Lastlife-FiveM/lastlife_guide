@@ -68,6 +68,7 @@
 
 ## Events & High Risk
 
+* [Bounty Boards](gameplay/bounties.md)
 * [Airdrops](gameplay/airdrops.md)
 * [Helicopter Crashes](gameplay/helicopter-crashes.md)
 * [House Robberies](gameplay/house-robberies.md)

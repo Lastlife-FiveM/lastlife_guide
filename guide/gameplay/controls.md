@@ -34,6 +34,8 @@ Some keys do more than one thing, depending on whether you're on foot, driving o
 | **N** | Night vision on or off (needs the gear) |
 | **K** | Zombie sounds on or off |
 | **F5** | Emote menu |
+| **Shift + Q** | Your favorite emotes |
+| **V** (hold) | Photo mode |
 | **G** | Play an emote's effect |
 | **Backspace** | Put your binoculars away |
 | **J** | [Parkour](parkour.md) on or off. Its moves are on that page |
@@ -118,9 +120,10 @@ Type these in the chat box. Commands work **without** a Badgerpad. The same list
 | **Emotes** | |
 | `/e` name | Play an emote |
 | `/em` | Emote menu |
+| `/animpos` | Place an emote exactly where you want it |
+| `/photo` | Photo mode |
 | `/w` name | Walk style |
 | `/f` name | Facial expression |
-| `/piggyback` | Carry the nearest player on your back (they must say yes). Again to stop |
 | **Training** | |
 | `/pushups` | Push-ups anywhere, for Strength |
 | `/situps` | Sit-ups anywhere, for Agility |
