@@ -109,7 +109,7 @@ When you come back with a survivor who has already been out in the world, you ge
 | 🛡️ **Safe zones** | Galileo Observatory, Altruist Camp, Elysian Island or Sandy Airfield |
 | 🛏️ **Your bed** | Any bed **you** placed, also at a crewmate's base |
 
-Switch with **A** and **D**, press **Enter** to spawn, or **Esc** to go back to the camp.
+Switch with **W** and **S** or click a place, press **Enter** to spawn, or **Esc** to go back to the camp.
 
 {% hint style="warning" %}
 **Last location means last location.** If you logged out in the middle of a horde, that's where you'll be.

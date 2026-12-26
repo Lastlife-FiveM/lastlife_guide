@@ -103,9 +103,9 @@ Doors and storage are **locked to everyone except you and your crew**. Fit a **C
 
 ## Upkeep
 
-Your base **wears down all the time**. An untouched wood wall lasts about two weeks, stone about three, metal about four. Then it's gone.
+Your base **wears down all the time**. An untouched wood wall lasts about three weeks, stone about a month, metal about six weeks. Then it's gone.
 
-Place an **upkeep box**, stock it with the materials your pieces are made of, and it repairs everything in range **when the server restarts**. Repairs cost materials for the damage done, a bit less than building it did (that goes for repairs by hand too).
+Place an **upkeep box**, stock it with the materials your pieces are made of, and it repairs everything in range **when the server restarts**. Repairs cost materials for the damage done, clearly less than building it did (that goes for repairs by hand too).
 
 | Box | Reach | Unlock |
 | --- | --- | --- |
@@ -115,7 +115,7 @@ Place an **upkeep box**, stock it with the materials your pieces are made of, an
 
 The box shows your average cost for 24 hours, can highlight what it covers, and can repair the base on the spot. **Repair base** lists every item the repair needs and how many your box has (red means not enough). You can also repair a single piece by hand.
 
-Furniture and stations (gym gear, farm pieces, stills, the kennel, game tables and the like) last about **7 to 10 days** before they decay away.
+Furniture and stations (gym gear, farm pieces, stills, the kennel, game tables and the like) last about **10 to 15 days** before they decay away.
 
 {% hint style="danger" %}
 **An empty box does nothing.** Stone and metal need stone and metal, not just wood.

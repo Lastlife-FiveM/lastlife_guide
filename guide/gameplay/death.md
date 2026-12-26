@@ -65,12 +65,14 @@ While you're down, press **G** to call for help. A **flare** goes up that everyo
 
 ## Where you wake up
 
-| | |
-| --- | --- |
-| 🛏️ **You placed a bed** | You choose on the map: one of your own beds, or the closest safe zone |
-| 🛡️ **No bed** | The closest safe zone to where you died |
+You always choose where to wake up. The list shows how far every place is from your body, and marks the closest one.
 
-You can wake up at the **Galileo Observatory**, the **Altruist Camp**, **Elysian Island** or the **Sandy Shores airfield**. Only a **Wood Bed** counts, and it has to be one **you** placed. A sofa won't do.
+| Option | Where it puts you |
+| --- | --- |
+| 🛏️ **Your bed** | Any bed **you** placed |
+| 🛡️ **Safe zones** | Any safe zone, not just the closest one |
+
+The safe zones are the **Galileo Observatory**, the **Altruist Camp**, **Elysian Island** and **Sandy Airfield**. Only a **Wood Bed** counts, and it has to be one **you** placed. A sofa won't do.
 
 ## Your body
 

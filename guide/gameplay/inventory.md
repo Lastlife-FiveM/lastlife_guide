@@ -25,6 +25,10 @@ You see up to three columns: **Gear** (what you're wearing), **Survivor** (your 
 
 You have **50 pocket slots**. Scroll to see them all. Under them sit **five hotbar slots** on keys **4** to **8**. Put food, water and meds there.
 
+**Sort** tidies your pockets, backpack, trunk, glovebox or storage by type, rarity, name, amount or weight. Equal stacks are joined. Your hotbar and worn gear stay put.
+
+**Loot All** takes everything you can carry from loot boxes, bodies, ground drops, dumpsters, trunks and gloveboxes. Your pockets fill up first, then your backpack.
+
 {% hint style="warning" %}
 **No weapons on the hotbar.** Guns, melee weapons and grenades only come out of the two weapon slots. Knives and hand tools come out of the Tool slot.
 {% endhint %}
