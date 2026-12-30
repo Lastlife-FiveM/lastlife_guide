@@ -48,7 +48,7 @@ Most of the dead are ordinary. Some aren't, and those show on your map. In the o
 | 🔥 **Burning** | A burned fireman that sets you, or your vehicle, alight up close. His **helmet** stops headshot kills and fire can't hurt him. | Keep a few metres away and shoot the body. |
 | 💀 **Ripper** | A rotten woman. Doesn't take much, but hits hard. Light poison gas. **Headshots won't drop her.** | Don't let her reach you. |
 | 🪨 **Brute** | A rotten man. Tough, hard to knock over, and **headshots won't drop him**. Poison gas. | Keep your distance and keep shooting. |
-| ⚡ **Juggernaut** | The toughest and hardest hitting. Shocks you off your feet, kills engines, can't be knocked over, and **headshots won't drop it**. Only in the **Prison** red zone. | Bring a crew and plenty of ammo. |
+| ⚡ **Juggernaut** | The toughest and hardest hitting. Shocks you off your feet, kills engines, can't be knocked over, and **headshots won't drop it**. | Bring a crew and plenty of ammo. |
 | 📢 **Screamer** | Screams again and again, and every zombie within about 200 metres hears it. Easy to kill. | Kill it first. **A headshot drops it.** |
 
 They're all tougher than a normal zombie, and all of it goes up again at night and in red zones. The Screamer is the only one a headshot still drops. The subway has its own creatures on top of these. See [The Subway](subway.md).

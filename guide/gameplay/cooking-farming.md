@@ -6,6 +6,10 @@ description: Campfires, crops, animals and the kitchen. How to stop living off b
 
 Scavenged food runs out. A fire, a few garden beds and a couple of hens don't. This is how you feed a crew.
 
+## Planning a harvest
+
+Check the seed, soil and growing time before planting. A mister can deliver water or fertilizer. Use rain catchers to refill bottles and keep water nearby. Check the power supply when cooking at an electric stove. Save unopened ingredients for recipes and keep partly eaten portions for the road.
+
 ## Cooking
 
 {% stepper %}

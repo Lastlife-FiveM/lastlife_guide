@@ -88,12 +88,12 @@ Walk up to it and press **E**, or third-eye it and pick **Search**. It opens lik
 
 | Where you died | Who can search your body |
 | --- | --- |
-| 🌍 **Open world** | Only **you and your crew** for **10 minutes**. After that, **anyone** |
+| 🌍 **Open world** | Only **you and your crew** until the body disappears |
 | 🔴 **Red zone** | **Anyone**, straight away |
 | 🚇 **Subway** | **Anyone**, straight away |
 
 {% hint style="danger" %}
-**Bodies don't last.** After **40 minutes** your body disappears with whatever is still on it. Bodies do survive a server restart, but the 40 minutes keep counting through it.
+**Recover your gear before the hour is up.** Bodies and anything left on them disappear after one hour or at the next server restart, whichever comes first. There is no point when an open-world body becomes public.
 {% endhint %}
 
 ## Tips

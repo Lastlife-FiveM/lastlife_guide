@@ -8,6 +8,8 @@ Zombies aren't the only thing out to get you. Hunger, thirst, blood loss and bro
 
 ## Hunger and thirst
 
+Use food or a drink, then follow the prompt to take a bite or sip. Put it away to save what remains. An opened serving cannot be sold as fresh food or used as a fresh ingredient. Cook raw food before you eat it.
+
 Every **5 minutes** you lose **4.2%** food and **3.8%** water. From full, that's about two hours. A finished gym set takes 2% of each on top.
 
 {% hint style="danger" %}
@@ -67,55 +69,15 @@ Kill an animal, then search it with a **cutting weapon** in hand: a knife, dagge
 
 Cook it first. Recipes, farming and the kitchen are on [Cooking & Farming](cooking-farming.md).
 
-## Getting hurt
+## Injuries and treatment
 
-Hits can do more than take health.
+Check which body part is hurt before using supplies. A splint, head bandage, neck brace, trauma dressing and tourniquet each have different uses. Treatment starts recovery. Check the injury timer and rest in a bed to help it along.
 
-* **Bleeding** drains you and gets worse with time. Moving makes it worse.
-* **Leg injuries** make you limp and can make you fall, mostly when you run.
-* **Arm injuries** get in the way of aiming and shooting.
-* **Head injuries** mess with your sight.
-
-## Medical
-
-| Item | What it does | Takes |
-| --- | --- | --- |
-| 🩹 **Bandage** | Stops bleeding and gives back a little health | 4 s |
-| 💊 **Painkillers** | Hides the effects of your injuries for 1 minute. Stacks up to 3 | 3 s |
-| 🦴 **Splint** | Heals injured arms and legs. Stand still for it | 6 s |
-| 🧰 **Individual First Aid Kit** | Half your health bar, works like a painkiller, and may ease bleeding | 3 s |
-| ⛑️ **First Aid** | Gets a **downed survivor** back up. Use it next to them | 30 to 60 s |
-| 💉 **Antidote** | Clears infection | 3 s |
-
-### Making them
-
-| Item | Ingredients | Where |
-| --- | --- | --- |
-| **Bandage** | 2 cloth | Safe-zone bench, workbench |
-| **Painkillers** (2) | 1 plastic, 1 glass | Safe-zone bench, workbench |
-| **Splint** | 2 sticks, 2 cloth | Safe-zone bench, workbench |
-| **First Aid** | 3 bandages, 2 plastic | Workbench |
-| **First Aid** (field kit) | 1 bandage, 1 glass, 4 wood | Workbench |
-| **Individual First Aid Kit** | 6 bandages, 6 plastic, 2 steel | Workbench |
-| **Antidote** | 2 painkillers, 1 glass, 1 plastic | Workbench, after researching **Field Medicine** |
-
-**June** at the Observatory trades in medical supplies. See [Traders](traders.md).
-
-{% hint style="warning" %}
-**First Aid is for your friends.** It won't help you when you're down. Someone else has to use it on you, so clear the area first.
-{% endhint %}
+**Field Medic** lets you treat another survivor through the third eye. **Field Surgeon** improves revives and slows infection growth after a rescue. A defibrillator can help treated injuries heal faster. See [Dying & Your Body](death.md) for rescue options.
 
 ## Infection
 
-The air in the [subway](subway.md) is poison. Without a working gas mask filter, infection climbs **12% a minute**.
-
-| Infection | What happens |
-| --- | --- |
-| 25% | Coughing and haze |
-| 50% | Heavier haze, and your stamina is capped |
-| 75% | Blurred sight. Inside the tunnels you lose health |
-
-The cough, the haze and the short breath follow you back out. Only an **Antidote** clears it.
+Zombie hits, contaminated air and raw food can cause infection. Watch the infection indicator and take symptoms seriously, even after you leave the danger area. Carry an antidote. In the subway, wear a gas mask and bring replacement filters. A mask without a working filter will not keep you safe.
 
 ## Tips
 

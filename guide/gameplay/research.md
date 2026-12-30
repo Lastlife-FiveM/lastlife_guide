@@ -4,7 +4,7 @@ description: The research tree, node by node. What it costs, how long it takes, 
 
 # Research & Blueprints
 
-You know how to make the basics. Everything better has to be worked out first. That's research: you pay **chits** and materials, wait, and your whole base learns new recipes.
+Start at your base workbench. Choose a subject, collect the materials and start research. Your crew shares the unlocked recipes.
 
 ## How research works
 
@@ -51,7 +51,7 @@ When it's done, the recipes unlock on their own. There is nothing to pick up.
 * **Public safe-zone benches have no research.** They always make the same basics.
 
 {% hint style="success" %}
-**A crew saves a fortune.** The whole tree costs **9,305 chits**, and it only has to be paid once per base. The waiting adds up to about 4 hours.
+**Share the work.** Check the materials and prerequisites below before your crew heads out to scavenge.
 {% endhint %}
 
 ## Blueprints
@@ -73,101 +73,151 @@ A **blueprint** is a real item. Put one in a workbench and it unlocks its recipe
 **Guard your bench.** Research can't be stolen. A blueprint can.
 {% endhint %}
 
-## What needs no research
+## Returning crews
 
-* Most melee weapons, basic pistols and the Double Barrel Shotgun
-* Weapon parts, the basic Suppressor, Tactical Flashlight and Extended Pistol Clip
-* Scrap 9mm, the weakest way to make ammo
-* Nearly all medical items and all cooking
-* Pickaxe, Hatchet, Metal Detector and other hand tools
-* Wood building pieces
-* The Badgerpad
-* Everything at the weapons table (repair kits included) and the recycler, once you have one
-* Car styling parts
-* Level 3 and higher car parts, but only with the **Performance Parts** [perk](perks.md)
+Your workbench shows which research your base kept. A new subject carried over when your old unlocks and bench blueprints covered at least half of its recipes. Recipes that everyone used to know did not earn credit. Previously built pieces stay in place. Weapon finishes no longer have a research branch.
 
 ## The research tree
 
-Eight rows, six tiers from left to right. The further right, the later it's meant for.
+Start with the item you need, then follow the requirements back to a subject you can start. For example, Subway Gear needs rank 20. A found blueprint only works at the table holding it. A weapon blueprint names one weapon and carries a rarity roll.
 
-### ⚔️ Weapons
 
-| Research | Tier | Needs first | Cost | Time | Unlocks |
-| --- | --- | --- | --- | --- | --- |
-| **Weapon Upkeep** | 1 | Nothing | 30 Chits, 1 Plastic | 1 min | Weapon Repair Kit, Weapons Table |
-| **Firebombs** | 1 | Nothing | 50 Chits, 2 Cloth | 1 min 30 s | Molotov |
-| **Reloading** | 2 | Weapon Upkeep | 80 Chits, 2 Copper Ingot | 2 min | 9mm, .45 ACP, .22, .38, .44 Magnum, 12 Gauge, .50 AE, .50 Ball and flare rounds, made from lead, brass and gunpowder |
-| **Sidearms** | 2 | Weapon Upkeep | 100 Chits, 4 Iron Ingot | 3 min | Combat Pistol, Pistol MK2, SNS Pistol MK2, Heavy Pistol, Revolver, Revolver MK2, Pistol .50, AP Pistol, Compensator, Holographic Sight |
-| **Long Guns** | 2 | Weapon Upkeep | 200 Chits, 6 Steel | 5 min | Pump Shotgun, Pump Shotgun MK2, Sawn Off Shotgun, Bullpup Shotgun |
-| **Weapon Finishes** | 2 | Weapon Upkeep | 120 Chits, 4 Plastic, 2 Duct Tape | 5 min | 38 weapon finish kits (skins) |
-| **Rifle Reloading** | 3 | Reloading | 250 Chits, 4 Steel | 5 min | 5.56x45, 7.62x39, 7.62x51 and .50 BMG |
-| **Machine Pistols** | 3 | Sidearms, Long Guns | 150 Chits, 6 Iron Ingot | 4 min | SMG Receiver, Micro SMG, Mini SMG, Machine Pistol, Tactical Suppressor, Extended SMG Clip, SMG Drum, Macro Scope |
-| **Submachine Guns** | 4 | Machine Pistols | 250 Chits, 6 Steel | 6 min | SMG, Tactical SMG |
-| **Heavy SMGs** | 5 | Submachine Guns | 400 Chits, 10 Steel | 10 min | Precision Parts, SMG Mk2, Assault SMG, Combat PDW, Gusenberg, Grip, Small Scope, Extended MG Clip, Heavy Barrel, seven muzzle brakes |
-| **Heavy Ordnance** | 5 | Rifle Reloading, Vehicle Armament | 450 Chits, 10 Steel, 4 Electronics | 10 min | 40mm grenades, rockets, EMP rounds, fireworks |
+### Weapons
 
-### 🎒 Armour & gear
+| Research | Tier | Requires | Materials | Time |
+| --- | --- | --- | --- | --- |
+| Sidearms | 2 | Weapon Upkeep | 10 × Weapon Parts, 10 × Iron Ingot, 2 × Metal Fittings | 5 min |
+| Long Guns | 2 | Weapon Upkeep | 5 × Weapon Parts, 6 × Steel | 5 min |
+| Blades | 2 | Smelting | 9 × Steel, 2 × Leather | 5 min |
+| Heavy Pistols | 3 | Sidearms, Alloys | 20 × Weapon Parts, 10 × Steel, 5 × Metal Alloy | 10 min |
+| Submachine Guns | 3 | Sidearms | 20 × Weapon Parts, 10 × Steel, 5 × SMG Receiver, 4 × Metal Fittings | 10 min |
+| Tactical Grenades | 3 | Reloading | 25 × Gunpowder, 4 × Electronics, 3 × Metal Alloy | 10 min |
+| Shotguns | 3 | Long Guns | 20 × Weapon Parts, 10 × Steel, 5 × Shotgun Receiver, 4 × Metal Fittings | 10 min |
+| Heavy Melee | 3 | Blades, Alloys | 15 × Steel, 4 × Metal Alloy, 1 × Leather | 10 min |
+| Advanced SMGs | 4 | Submachine Guns, Precision Parts | 2 × Military Electronics, 3 × Precision Parts, 12 × Weapon Parts, 19 × Steel | 20 min |
+| Rifles | 4 | Submachine Guns, Precision Parts | 3 × Military Electronics, 3 × Precision Parts, 5 × Weapon Parts, 8 × Steel | 20 min |
+| Throwables | 4 | Tactical Grenades, Precision Parts | 1 × Military Electronics, 2 × Precision Parts, 45 × Gunpowder | 20 min |
+| Combat Shotguns | 4 | Shotguns, Precision Parts | 2 × Military Electronics, 3 × Precision Parts, 12 × Weapon Parts, 19 × Steel | 20 min |
+| Graveyard Blades | 4 | Heavy Melee, Precision Parts | 4 × Titanium, 8 × Bones, 1 × Precision Parts | 20 min |
+| Transit Weapons | 5 | Advanced SMGs, Subway Gear | 2 × Prototype Weapon Core, 2 × Military Electronics, 2 × Precision Parts, 1 × Titanium, 4 × Steel | 30 min |
+| Battle Rifles | 5 | Rifles | 1 × Prototype Weapon Core, 3 × Military Electronics, 3 × Precision Parts, 3 × Titanium, 9 × Steel | 30 min |
+| Sniper Rifles | 5 | Rifles | 1 × Prototype Weapon Core, 3 × Military Electronics, 2 × Precision Parts, 7 × Optic Lens, 5 × Steel | 30 min |
+| Machine Guns | 5 | Rifles | 1 × Prototype Weapon Core, 3 × Military Electronics, 4 × Precision Parts, 2 × Titanium, 3 × Steel | 30 min |
+| Launchers | 5 | Throwables | 1 × Prototype Weapon Core, 4 × Military Electronics, 2 × Precision Parts, 2 × Titanium, 6 × Steel | 30 min |
+| Automatic Shotguns | 5 | Combat Shotguns | 1 × Prototype Weapon Core, 1 × Military Electronics, 1 × Precision Parts, 6 × Steel | 30 min |
+| Graveyard Weapons | 5 | Graveyard Blades | 2 × Prototype Weapon Core, 1 × Military Electronics, 2 × Precision Parts, 4 × Titanium, 2 × Bones | 30 min |
 
-| Research | Tier | Needs first | Cost | Time | Unlocks |
-| --- | --- | --- | --- | --- | --- |
-| **Pouches** | 1 | Nothing | 30 Chits, 2 Cloth | 1 min | Small Ammo Pouch |
-| **Packs** | 1 | Nothing | 50 Chits, 4 Cloth | 2 min | Day pack |
-| **Plate Carriers** | 2 | Pouches | 80 Chits, 3 Rubber | 3 min | Light carrier, Standard carrier, Steel plate |
-| **Expedition Packs** | 3 | Packs | 220 Chits, 4 Hide | 6 min | Hiking pack, Medium Ammo Pouch |
-| **Heavy Gear** | 4 | Plate Carriers | 500 Chits, 6 Steel, 4 Electronics | 15 min | Heavy carrier, Ceramic plate, Composite plate, Night Vision Helmet |
-| **Diving** | 5 | Nothing | 300 Chits, 8 Rubber, 4 Steel | 7 min | Scuba Tank, Dive Mask, Flippers, Sonar, Harpoon Gun, Harpoon Spear |
-| **Deep Diving** | 6 | Diving | 600 Chits, 8 Electronics, 2 Precision Parts | 12 min | Advanced Sonar, Air Compressor |
+### Weapon parts and ammo
 
-### 🪓 Tools
+| Research | Tier | Requires | Materials | Time |
+| --- | --- | --- | --- | --- |
+| Weapon Attachments | 2 | Sidearms | 5 × Weapon Parts, 2 × Electronics, 2 × Metal Fittings, 8 × Plastic | 5 min |
+| Weapon Upkeep | 2 | None | 15 × Metal Scrap, 3 × Weapon Parts, 2 × Cloth | 5 min |
+| Reloading | 2 | Weapon Upkeep | 15 × Lead Ingot, 25 × Gunpowder, 5 × Weapon Parts, 2 × Metal Fittings | 5 min |
+| SMG Attachments | 3 | Weapon Attachments, Submachine Guns | 2 × Optic Lens, 7 × Weapon Parts, 3 × Metal Alloy | 10 min |
+| Heavy Pistol Reloading | 3 | Reloading, Heavy Pistols | 15 × Brass, 25 × Gunpowder, 6 × Steel | 10 min |
+| Rifle Attachments | 4 | SMG Attachments, Rifles | 1 × Military Electronics, 2 × Precision Parts, 2 × Optic Lens, 3 × Weapon Parts | 20 min |
+| Precision Attachments | 5 | Rifle Attachments | 5 × Military Electronics, 3 × Precision Parts, 7 × Optic Lens | 30 min |
+| Rifle Attachments II | 5 | Rifle Attachments, Battle Rifles | 2 × Military Electronics, 3 × Precision Parts, 4 × Weapon Parts, 5 × Steel | 30 min |
+| Heavy Ordnance | 5 | Launchers | 2 × Military Electronics, 2 × Precision Parts, 70 × Gunpowder | 30 min |
 
-| Research | Tier | Needs first | Cost | Time | Unlocks |
-| --- | --- | --- | --- | --- | --- |
-| **Felling** | 1 | Nothing | 150 Chits, 8 Iron Ingot | 5 min | Battle Axe |
-| **Drones** | 2 | Nothing | 300 Chits, 6 Electronics, 6 Plastic | 10 min | Scout Drone, Home Plate, Drone Remote, Drone Battery |
-| **Rock Drilling** | 3 | Felling | 300 Chits, 8 Steel | 8 min | Jackhammer |
-| **Advanced Drones** | 4 | Drones | 650 Chits, 10 Electronics, 4 Precision Parts | 20 min | Scavenger Drone, Combat Drone, and the Medic Drone if you have the **Medic Drone** [perk](perks.md) |
-| **Power Tools** | 5 | Rock Drilling | 450 Chits, 10 Steel, 2 Engine Parts | 10 min | Chainsaw |
-| **Demolition** | 6 | Rock Drilling | 700 Chits, 12 Steel, 6 Electronics, 4 Precision Parts | 15 min | Dynamite, Remote Detonator |
+### Armor and gear
 
-### 🚗 Vehicles
+| Research | Tier | Requires | Materials | Time |
+| --- | --- | --- | --- | --- |
+| Light Armor | 2 | None | 8 × Leather, 2 × Rubber | 5 min |
+| Packs | 2 | None | 10 × Cloth, 1 × Leather, 2 × Rubber | 5 min |
+| Body Armor | 3 | Light Armor, Smelting | 5 × Ballistic Fabric, 10 × Steel, 4 × Leather, 1 × Cloth | 10 min |
+| Diving | 3 | Alloys | 12 × Rubber, 6 × Electronics, 15 × Steel, 8 × Glass, 3 × Metal Alloy | 10 min |
+| Subway Gear | 3 | Rank 20 | 10 × Rubber, 3 × Electronics, 8 × Plastic, 8 × Glass | 10 min |
+| Expedition Packs | 3 | Packs | 6 × Leather, 2 × Ballistic Fabric | 10 min |
+| Heavy Armor | 4 | Body Armor, Precision Parts | 6 × Ballistic Fabric, 5 × Titanium, 1 × Military Electronics, 2 × Leather, 3 × Cloth | 20 min |
+| Composite Armor | 5 | Heavy Armor | 7 × Ballistic Fabric, 8 × Titanium, 3 × Military Electronics | 30 min |
 
-| Research | Tier | Needs first | Cost | Time | Unlocks |
-| --- | --- | --- | --- | --- | --- |
-| **Mechanics** | 2 | Nothing | 90 Chits, 4 Iron Ingot | 3 min | Lockpick, Repair Kit, Blowtorch, Vehicle Parts, Engine Oil, Cables, Chain, Tow Rope, tires, vehicle batteries, BMX, Cruiser, Fixter, all **level 1 and 2** performance parts, Manual Transmission, Drift Tires, Stancer Kit |
-| **Marine Engines** | 3 | Mechanics | 250 Chits, 10 Iron Ingot | 5 min | Marine Engine |
-| **Vehicle Armament** | 5 | Marine Engines | 350 Chits, 8 Steel, 4 Electronics | 8 min | Vehicle MG Rounds, Cannon Shell, Vehicle Rocket, Vehicle Bomb |
+### Medical
 
-### ⛏️ Materials
+| Research | Tier | Requires | Materials | Time |
+| --- | --- | --- | --- | --- |
+| Field Medicine | 2 | None | 5 × Painkillers, 5 × Bandage, 5 × Plastic, 5 × Glass | 5 min |
+| Advanced Trauma | 3 | Field Medicine | 10 × Painkillers, 10 × Bandage, 5 × Duct Tape, 10 × Plastic, 10 × Glass | 10 min |
 
-| Research | Tier | Needs first | Cost | Time | Unlocks |
-| --- | --- | --- | --- | --- | --- |
-| **Smelting** | 1 | Nothing | 40 Chits, 8 Metal Scrap | 1 min | Steel (at the smelter) |
-| **Recycling** | 1 | Nothing | 60 Chits, 10 Metal Scrap | 2 min | Recycler |
+### Farming and fishing
 
-### 🎣 Fishing
+| Research | Tier | Requires | Materials | Time |
+| --- | --- | --- | --- | --- |
+| Homesteading | 2 | None | 60 × Wood Logs, 4 × Metal Fittings | 5 min |
+| Angling | 2 | None | 6 × Plastic, 10 × Raw Fish Fillet, 2 × Metal Fittings | 5 min |
+| Livestock | 3 | Homesteading | 100 × Wood Logs, 40 × Wood Planks, 4 × Leather, 5 × Metal Fittings, 2 × Cables | 10 min |
+| Deep-sea Fishing | 3 | Angling, Alloys | 20 × Raw Fish Fillet, 4 × Metal Alloy, 10 × Steel | 10 min |
 
-| Research | Tier | Needs first | Cost | Time | Unlocks |
-| --- | --- | --- | --- | --- | --- |
-| **Basic Tackle** | 1 | Nothing | 25 Chits, 2 Cloth | 1 min | Tackle Box, Cast Net |
-| **Angling** | 1 | Nothing | 100 Chits, 6 Plastic | 3 min | Fishing Rod, Mono Line, Large Hook, Spinner, Spoon, Shrimp Lure |
-| **Deep-sea Fishing** | 5 | Angling | 350 Chits, 6 Steel, 10 Raw Fish Fillet | 8 min | Deep-sea Rod, Braided Line, Deep Jig |
+### Tools
 
-### 🧱 Base building
+| Research | Tier | Requires | Materials | Time |
+| --- | --- | --- | --- | --- |
+| Hotwiring | 2 | Workshop Tools | 3 × Electronics, 5 × Cables, 8 × Iron Ingot, 4 × Plastic | 5 min |
+| Scouting | 2 | None | 2 × Electronics, 4 × Glass, 3 × Plastic | 5 min |
+| Heavy Tools | 3 | Workshop Tools, Alloys | 20 × Steel, 3 × Engine Parts, 5 × Metal Alloy | 10 min |
+| Drones | 3 | Electricity, Alloys | 10 × Electronics, 3 × Lithium, 10 × Plastic, 3 × Cables | 10 min |
+| Advanced Theft Tools | 4 | Hotwiring, Precision Parts | 3 × Military Electronics, 3 × Precision Parts, 4 × Electronics | 20 min |
+| Power Tools | 4 | Heavy Tools, Precision Parts | 3 × Engine Parts, 2 × Precision Parts, 1 × Metal Alloy, 7 × Steel | 20 min |
+| Demolition | 5 | Throwables, Heavy Tools | 5 × Military Electronics, 4 × Precision Parts, 75 × Gunpowder | 30 min |
 
-| Research | Tier | Needs first | Cost | Time | Unlocks |
-| --- | --- | --- | --- | --- | --- |
-| **Stonework** | 1 | Nothing | 120 Chits | 4 min | Stone building pieces, Mortar, Metal Storage Lv2, Upkeep Lv2, Car Lift |
-| **Metalwork** | 2 | Stonework | 300 Chits | 7 min | Metal building pieces, Metal Fittings, Metal Alloy (at the smelter), Metal Storage |
+### Vehicles
 
-### 🏠 Base gear
+| Research | Tier | Requires | Materials | Time |
+| --- | --- | --- | --- | --- |
+| Workshop Tools | 2 | None | 20 × Metal Scrap, 4 × Metal Fittings, 5 × Rubber, 5 × Iron Ingot | 5 min |
+| Body Shop | 2 | Workshop Tools | 1 × Body Panel, 4 × Plastic, 4 × Glass | 5 min |
+| Lifts | 3 | Workshop Tools, Stonework | 10 × Sheet Metal, 20 × Concrete, 10 × Steel, 2 × Engine Parts, 4 × Metal Fittings | 10 min |
+| Engines | 3 | Workshop Tools, Alloys | 4 × Engine Parts, 4 × Metal Alloy, 15 × Steel | 10 min |
+| Aviation | 4 | Engines, Lifts | 4 × Engine Parts, 5 × Titanium, 2 × Military Electronics, 5 × Steel | 20 min |
+| Armored Vehicles | 4 | Engines | 5 × Titanium, 3 × Body Panel, 2 × Military Electronics, 4 × Metal Alloy, 4 × Steel | 20 min |
+| Vehicle Armament | 5 | Armored Vehicles | 1 × Prototype Weapon Core, 3 × Military Electronics, 4 × Titanium, 3 × Engine Parts, 13 × Steel | 30 min |
 
-| Research | Tier | Needs first | Cost | Time | Unlocks |
-| --- | --- | --- | --- | --- | --- |
-| **Electricity** | 1 | Nothing | 200 Chits, 10 Cables | 5 min | Big Light, Power Combiner, Power Distributors, Power Line, Battery Pack, Solar Panel, Electric Furnace, Electric Stove |
-| **Comforts** | 1 | Nothing | 60 Chits, 20 Wood Logs | 2 min | Wood Bed, Wood Sofa, Base Garage, wall, ceiling, work and exterior lights, Small and Medium Generators |
-| **Industrial** | 2 | Electricity | 450 Chits, 10 Steel | 10 min | Big Generator, Base Helipad, Upkeep Lv3, Big Solar Panel, Wind Turbine, Grid Junction Box |
-| **Fitness** | 2 | Comforts | 150 Chits, 8 Iron Ingot | 4 min | Weight Bench, Pull-up Bar, Squat Rack, Dumbbell Rack, Treadmill, Punching Bag, Target Dummy, Yoga Mat |
-| **Refining** | 3 | Industrial | 350 Chits, 8 Steel, 4 Metal Fittings | 8 min | Settling Tank, Distillation Column, Treating Bench (crude oil into gasoline, kerosene and diesel) |
+### Materials
+
+| Research | Tier | Requires | Materials | Time |
+| --- | --- | --- | --- | --- |
+| Smelting | 2 | None | 100 × Stone, 40 × Coal, 2 × Metal Scrap | 5 min |
+| Recycling | 2 | None | 20 × Metal Scrap, 1 × Metal Fittings, 3 × Rubber | 5 min |
+| Alloys | 3 | Smelting | 20 × Steel, 40 × Aluminium Ingot, 40 × Copper Ingot, 15 × Zinc Ingot, 8 × Coal | 10 min |
+| Precision Parts | 4 | Alloys | 12 × Metal Alloy, 35 × Steel, 10 × Electronics | 20 min |
+
+### Base building
+
+| Research | Tier | Requires | Materials | Time |
+| --- | --- | --- | --- | --- |
+| Stonework | 2 | None | 200 × Stone, 50 × Mortar | 5 min |
+| Metalwork | 3 | Stonework, Smelting | 20 × Sheet Metal, 10 × Metal Fittings, 10 × Steel | 10 min |
+| Gun Turrets | 4 | Metalwork, Submachine Guns, Precision Parts | 2 × Military Electronics, 3 × Precision Parts, 12 × Weapon Parts, 20 × Steel | 20 min |
+| Fortress | 5 | Gun Turrets | 1 × Prototype Weapon Core, 3 × Military Electronics, 3 × Precision Parts, 4 × Titanium | 30 min |
+
+### Base gear
+
+| Research | Tier | Requires | Materials | Time |
+| --- | --- | --- | --- | --- |
+| Electricity | 2 | Smelting | 10 × Cables, 2 × Electronics, 4 × Iron Ingot | 5 min |
+| Comforts | 2 | None | 10 × Cloth, 40 × Wood Logs, 1 × Metal Fittings | 5 min |
+| Solar and Wind | 3 | Electricity | 8 × Electronics, 10 × Cables, 15 × Glass, 2 × Battery | 10 min |
+| Refining | 3 | Electricity, Alloys | 15 × Sheet Metal, 10 × Metal Fittings, 5 × Metal Alloy | 10 min |
+| Fitness | 3 | Comforts | 10 × Steel, 10 × Cloth, 10 × Rubber, 2 × Leather, 1 × Metal Fittings | 10 min |
+| Industrial Power | 4 | Solar and Wind, Refining | 4 × Engine Parts, 4 × Lithium, 2 × Military Electronics, 5 × Electronics | 20 min |
+| Big Power | 5 | Industrial Power | 4 × Engine Parts, 2 × Military Electronics, 1 × Precision Parts | 30 min |
+
+### Blueprints only
+
+| Research | Tier | Requires | Materials | Time |
+| --- | --- | --- | --- | --- |
+| Bonewall Shield | 3 | Found blueprint only | — | — |
+| Custom Revolver Parts | 3 | Found blueprint only | — | — |
+| Coil Tether | 4 | Found blueprint only | — | — |
+| Custom KVR Parts | 4 | Found blueprint only | — | — |
+| Advanced Sonar and Air Compressor | 4 | Found blueprint only | — | — |
+| Medic Drone | 4 | Found blueprint only | — | — |
+| Bunny Bomb | 4 | Found blueprint only | — | — |
+| Night Vision and Thermal Scope | 5 | Found blueprint only | — | — |
+| Military Pack | 5 | Found blueprint only | — | — |
+| Terrorbyte Kits | 5 | Found blueprint only | — | — |
 
 ## Getting chits
 
@@ -176,14 +226,3 @@ Eight rows, six tiers from left to right. The further right, the later it's mean
 * Sell to [traders](traders.md).
 * Sweep sand with a metal detector.
 * Fish, and sell the catch. See [Fishing](fishing.md).
-
-## A good order to start with
-
-1. **Smelting** (40 chits, 1 min). Steel is needed for a lot later.
-2. **Weapon Upkeep** (30 chits, 1 min) so your gear doesn't die on you. It opens the whole weapons row.
-3. **Reloading** (80 chits, 2 min) for real ammo.
-4. **Stonework** (120 chits, 4 min) before someone tests your wooden walls.
-5. **Mechanics** (90 chits, 3 min) for lockpicks, repair kits and car parts.
-6. **Pouches**, **Plate Carriers** and **Packs**, then **Metalwork** and up the gun line.
-
-You don't have to do it tier by tier. **Comforts**, **Packs** and **Recycling** need nothing first and are cheap, so take them early.

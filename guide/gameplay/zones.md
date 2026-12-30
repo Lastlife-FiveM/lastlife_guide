@@ -62,17 +62,17 @@ The dead are everywhere. There are more of them at night, and they're tougher in
 
 ## 🔴 Red zones
 
-Red zones are where the good stuff is, and where people die for it. They're marked in red on your map. Right now that's the **Canal Houses** and the **Prison**.
+**Cayo Perico, Fort Zancudo and NOOSE HQ** have marked red zones. Watch the map and the boundary notice. [Zone rules](https://lastlife-2.gitbook.io/lastlife-docs/rules/zones) apply at the boundary.
 
 A message tells you when you walk in and when you walk out.
 
 * **Kill On Sight.** Anyone you see can shoot you, and you can shoot them. No roleplay needed.
-* **It follows you out for 10 seconds.** After you leave, a countdown runs. Until it ends you're still Kill On Sight. Going back in cancels it.
+* **Respect the boundary.** Never shoot out of a red zone at someone outside it. Do not cross the boundary to escape a fight.
 * **Air raid sirens.** Stay inside for a few seconds and the zone's siren goes off, so everyone nearby knows someone's in there. Want it quiet? Find the siren and hack it with your **Badgerpad**. It stays quiet until the zone has been empty once.
 * **Better loot.** On top of the normal stuff you can find rifles, strong pistols, shotguns, attachments, weapon parts and heavier ammo, and now and then a sniper. Bigger bags and parachutes turn up here too.
-* **Tougher zombies.** They have more than twice the health and hit more than twice as hard.
-* **Bosses** turn up here far more often. The electric **juggernaut** only walks the Prison.
-* **Nests** grow here (see below).
+* **Tougher zombies.** Expect harder hits and longer fights.
+* Expect zombie bosses at NOOSE HQ. Pack enough ammunition to get out again.
+
 * **Transit Keys.** The USB drive that opens [the subway](subway.md) comes off the dead in red zones, most often off bosses.
 * **Bodies are fair game at once.** If you die in a red zone, anyone can search your body straight away. See [Dying & Your Body](death.md).
 * **No medics.** You can't call for help from a red zone.
@@ -99,7 +99,7 @@ Getting in takes a **Transit Key** and a **Badgerpad** for the team leader, and 
 A **nest** keeps sending zombies at you while it stands, and it shows on your map.
 
 * **Zombie nests** grow in the **red zones**. They also hold a few far-off spots: **NOOSE HQ**, the **aircraft carrier** and **Cayo Perico**. A [helicopter crash](helicopter-crashes.md) can grow nests too.
-* **Military Outposts** at **Fort Zancudo** are held by armed soldiers instead of the dead. They carry rifles.
+* Expect armed soldiers guarding nests at Fort Zancudo and Cayo Perico.
 
 How to clear one:
 

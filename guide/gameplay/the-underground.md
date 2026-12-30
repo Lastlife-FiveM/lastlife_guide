@@ -9,9 +9,15 @@ The world ended and people still want to get high. Weed and coca grow wild. Some
 | Product | Starts with | Stations | Moss buys it from |
 | --- | --- | --- | --- |
 | 🌿 **Weed** | Wild seeds | Grow frame, drying rack, packing table | **Nobody** |
-| ❄️ **Coke** | Wild coca seeds | Grow frame, cauldron, drying cabinet, packing table | **Known** |
-| 💎 **Meth** | Scavenged ingredients and Moss's kit | Cook table, chiller, packing table | **Trusted** |
+| ❄️ **Coke** | Wild coca seeds | Grow frame, cauldron, Lab Cabinet, packing table | **Known** |
+| 💎 **Meth** | Scavenged ingredients and Moss's kit | Cook table, Lab Cabinet, packing table | **Trusted** |
 | 🧱 **Bricks** | Raw product and brick wrap | Brick press | **Connected** |
+
+## Mushrooms and processing
+
+Gather mushrooms or grow them with the appropriate supplies. Check the strain, process the harvest and compare buyer demand before selling. Different varieties have different effects.
+
+One **Lab Cabinet** now handles both processing jobs. Existing Lab Cabinets have been converted. Check the station and its power before starting a batch.
 
 ## Finding Moss
 
@@ -39,8 +45,8 @@ Selling to Moss earns reputation, and better stuff earns more. Buying earns **1 
 | Moss sells | Price | Rank |
 | --- | --- | --- |
 | **Grower's Kit**: grow frame, planter, small grow light, drying rack, packing table | 150 chits | Nobody |
-| **Coca Works**: cauldron, drying cabinet, mixer, large grow light | 400 | Known |
-| **Cook's Lab**: cook table, chiller, brick press | 900 | Trusted |
+| **Coca Works**: cauldron, Lab Cabinet, mixer, large grow light | 400 | Known |
+| **Cook's Lab**: cook table, Lab Cabinet, brick press | 900 | Trusted |
 | 10 empty baggies | 3 | Nobody |
 | 20 rolling papers | 4 | Nobody |
 | Underground USB Drive | 20 | Nobody |
@@ -99,11 +105,11 @@ Wild coca grows in a few small patches, in wet, hidden places, and takes about a
 | --- | --- | --- | --- | --- |
 | Grow | Grow frame and planter | 1 seed | 10 to 16 leaves | About 15 minutes |
 | Cook | Cauldron | 12 leaves, 1 gasoline | 4 wet paste | 10 minutes |
-| Dry | Drying cabinet (base power) | 4 wet paste | 4 raw cocaine | 8 minutes |
+| Dry | Lab Cabinet (base power) | 4 wet paste | 4 raw cocaine | 8 minutes |
 | Pack | Packing table | 1 raw, 1 baggie | 1 coke baggie | |
 
 * **Cauldron:** stop the pour with the gauge in the green, then close the lid when the mix is in the green. Worth up to **10 quality** either way.
-* **Drying cabinet:** 6 trays. Spread the paste and let go in the green, worth up to **10 quality** either way. A dry tray forgotten for **30 minutes** loses **20%** of its quality.
+* **Lab Cabinet:** 6 trays. Spread the paste and let go in the green, worth up to **10 quality** either way. A dry tray forgotten for **30 minutes** loses **20%** of its quality.
 
 {% hint style="danger" %}
 **Fumes draw zombies.** A cooking cauldron calls everything within about **40 metres**, a meth cook about **60**. Don't cook where you sleep, or guard it.
@@ -123,7 +129,7 @@ At the **cook table**, add the containers in the order the scene asks, then play
 **It can blow up.** Off the green, the danger meter fills, much faster when it's too hot. Past halfway it can explode at any second, and over **300** degrees it goes at once. **The blast kills the cook**, and the bang draws zombies from far away.
 {% endhint %}
 
-The **chiller** (base power, switched on) sets a tray in **5 minutes** and holds 12. Click a ready one and break it with a **hammer** from your pockets: 6 hits, **6 shards**. Pack 1 shard and 1 baggie into a **meth baggie**.
+The **Lab Cabinet** (base power, switched on) sets a tray in **5 minutes** and holds 12. Click a ready one and break it with a **hammer** from your pockets: 6 hits, **6 shards**. Pack 1 shard and 1 baggie into a **meth baggie**.
 
 ## The mixer: your own strains
 

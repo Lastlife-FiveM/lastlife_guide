@@ -8,6 +8,8 @@ What you carry decides how long you last. Your inventory is a grid of pockets wi
 
 ## Opening it
 
+**Use** appears when an item has a usable action. For a gear item, check the matching equipment slot. You can open your inventory on your wrist or switch to a close-up view.
+
 | Key (default) | What it does |
 | --- | --- |
 | **Tab** | Open your inventory. In a vehicle's front seat it opens with the glovebox |
@@ -85,8 +87,9 @@ Wear a backpack and a third box opens next to your pockets. Take it off and ever
 
 | Backpack | Slots | Holds | How to get it |
 | --- | --- | --- | --- |
-| **Day pack** | 10 | 10 kg | **Packs** research, then 6 cloth, 1 hide, 2 duct tape |
-| **Hiking pack** | 20 | 25 kg | **Expedition Packs** research, then 10 cloth, 3 hide, 2 duct tape, 2 aluminium |
+| **Day pack** | 10 | 10 kg | Check the crafting table for materials |
+| **Hiking pack** | 20 | 25 kg | Complete Settled or craft one |
+| **Military pack** | 30 | 40 kg | Find the Military Pack blueprint |
 
 * What's inside has its **own weight limit** and doesn't weigh down your pockets.
 * You can't put a backpack inside a backpack.

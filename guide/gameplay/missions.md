@@ -11,6 +11,10 @@ Not everyone left alive is on your side. Armed crews have dug into a few buildin
 | 🏫 **Horror School** | An old school building | The **Crowmen** |
 | ✈️ **Cargo Hold** | The airport (LSIA) | **Blackline**, a private military crew guarding cargo |
 
+## Before using a drive
+
+Finishing Settled earns a mission access drive. Check the group's eligibility in the mission menu before choosing a difficulty. Higher difficulties change the crates and XP. A successful run pays 100 XP on Easy, 150 on Normal, 250 on Hard, 350 on Nightmare or 500 on Impossible. Watch for dogs inside the mission.
+
 ## What you need
 
 | Item | Why |

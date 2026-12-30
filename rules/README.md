@@ -23,7 +23,7 @@ These rules keep the server fun. If the game lets you do something but a rule he
 | ⚖️ | Rob **or** kill, never both (outside the Kill On Sight zones). | [PvP](pvp.md) |
 | 🔴 | Red zones and the subway are Kill On Sight. | [Zones](zones.md) |
 | 🧱 | Don't block the world with your base. | [Building](building.md) |
-| 💣 | Raids only on weekend evenings, with a reason and a warning, and take at most half. | [Raiding](raiding.md) |
+| 💣 | Active bases require online defenders and weekend hours. Inactivity changes raid limits after 14, 21 and 28 days. | [Raiding](raiding.md) |
 | 🎨 | Decals need a roleplay reason. Up to 3 personal images each. | [Decals](decals.md) |
 | 🔧 | No cheats, no exploits, no duping. | [Cheating](cheating.md) |
 | 🎫 | Problem? Report it. Don't take revenge. | [Reports](reports.md) |

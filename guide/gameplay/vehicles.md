@@ -10,7 +10,7 @@ Nobody hands you a car out here. Every working vehicle on the road was a wreck o
 
 You start with a **BMX**. **Use** it to put it down. To take it back, look at it and press **E** on **Get this Bicycle**.
 
-For an engine, craft a **50cc Engine** at a safe-zone bench (8 metal scrap, 3 iron, 2 aluminum, 3 rubber, 2 plastic, 1 engine oil) and combine it with your BMX into a **Motorized Bike**. No keys, and it works just like the BMX.
+Check the crafting menu for the BMX and 50cc engine. An owned vehicle can also be used for the Survivor driving task.
 
 {% hint style="warning" %}
 **Pick your bike up.** A bike left lying around isn't kept. Put it in your bag before you log off.
@@ -40,26 +40,11 @@ The parts are used up and **the vehicle is yours**, ready to drive.
 {% endstep %}
 {% endstepper %}
 
-| Kind | Always needs |
-| --- | --- |
-| Bike, quad | 6V battery |
-| Car | 12V battery, 2 engine oil |
-| Truck | 24V battery, 5 engine oil |
-| Boat | 12V battery, marine engine |
-| Jetski | 6V battery, marine engine |
-| Helicopter | 24V battery, 2 aviation parts |
-
-On top of that come tyres, vehicle parts, engine parts and body panels. **Faster and heavier means more.** Armoured vehicles need vehicle armor, armed ones gun mounts too.
-
-### High-tier vehicles
-
-Military vehicles and the worst of the armed ones only turn up at a few of the most dangerous places on the map. Armoured road cars are a rare find elsewhere. Go in with a crew. For their guns, see [Vehicle Weapons](vehicle-weapons.md). For boats and helicopters, see [Boats & Helicopters](boats-helicopters.md).
-
-### Odd finds
-
-Keep your eyes open: a few strange rides turn up around the map now and then, like an electric **couch** that seats two.
+Restoration costs vary by model and tier. Use the parts list on that particular wreck before gathering tires, batteries and engine parts.
 
 ## Barn finds
+
+Bring a **blowtorch** to unlock the barn.
 
 Ten old barns around the map hide classic cars you won't see on the road. Nobody marks them: you have to stumble on one.
 
@@ -81,41 +66,16 @@ A vehicle knows who owns it.
 | 🔑 **You** | Drive, lock and park it |
 | 👥 **Your crew** | Drive and lock it, if their rank allows |
 | 🤝 **Someone you trust** | `/givetempkeys` gives a temporary key (until they log out) to everyone else in the car, or to the closest player if you're outside next to it |
-| 🔁 **Giving the car away** | `/transfervehicle id` from the driver seat makes that player the owner for good. You confirm, they accept |
+| 🔁 **Giving the car away** | Park it first. Use the garage transfer option to give it to a crew member. Confirm the recipient carefully. |
 | 🚫 **Everyone else** | Can't drive it |
 
-Someone else's vehicle is fair game. Stealing one is done **by hand**, and it takes two tools:
+## Locks and theft
 
-| Tool | What it's for |
-| --- | --- |
-| 🔓 **Lockpick** | Opening a **locked** door. An **Advanced Lockpick** makes the same lock easier |
-| 🪛 **Screwdriver Set** | Hotwiring the car once you're in the driver's seat |
+Stealing a vehicle still requires roleplay where the rules call for it. A locked door and the ignition are separate challenges. Check your **Car Thief** perk, the vehicle difficulty and your tools before attempting either.
 
-No cables or other parts needed. Screwdriver Sets turn up in [house robberies](house-robberies.md), in desks and tool spots.
+The four difficulties are Easy, Medium, Hard and Expert. A screwdriver set works on the first two for hotwiring. Harder vehicles require a Hotwire Kit. Fitted security can add obstacles.
 
-{% stepper %}
-{% step %}
-### Pick the door
-
-**Third-eye** the locked car and pick **Lockpick vehicle**, or use the lockpick from your inventory at the driver's door. Hold **right mouse** for light tension, then hold **left mouse** and push the mouse up to lift a wafer. Find the stiff one and lift it slowly until it **clicks**, then find the next.
-
-Push a wafer too far and it jams: let go of the tension and start over. Push too hard too often and the pick **bends**, then **snaps** and sets off the **alarm**. A snapped tip stays stuck in the lock for a short while, so nobody can pick it until it's cleared.
-{% endstep %}
-
-{% step %}
-### Hotwire it
-
-Sit in the driver's seat and use the **Screwdriver Set**. Unscrew the steering column cover, find the wires with the **test light**, strip them, twist **battery** and **ignition** together, then touch the **starter** to the twist and let go at the right moment. Botch the wiring and the alarm goes off. A screwdriver set can break.
-{% endstep %}
-{% endstepper %}
-
-{% hint style="warning" %}
-**No more pressing H.** Hotwiring is only done with a Screwdriver Set.
-{% endhint %}
-
-{% hint style="danger" %}
-**Once stolen, it's theirs.** Park in a garage when you're not driving. Stealing someone's car is still bound by the [vehicle rules](https://lastlife-2.gitbook.io/lastlife-docs/rules/vehicles), so check them first.
-{% endhint %}
+Owners can fit one steering lock, alarm or immobilizer using the Mechanic Tablet. Watch the Badgerpad for theft alerts.
 
 ### Vehicle Tracker
 
@@ -155,6 +115,8 @@ If a driver crashes or logs off, their vehicle stays **warm** for **15 minutes**
 Crashes hurt vehicles about half as much as you'd expect, but the engine stalls when it drops below 15% and the car won't go until you fix it. **Duct tape** gets it limping again.
 
 ## Fuel
+
+For an electric vehicle, use a home EV charger or bring a portable battery. The gasoline instructions below are for fuel-burning vehicles.
 
 Gas stations don't sell fuel any more. You have to scavenge it.
 

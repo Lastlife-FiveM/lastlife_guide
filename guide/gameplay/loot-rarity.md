@@ -15,75 +15,21 @@ From most common to rarest:
 | Everyday stuff, or no label | Made with some know-how | Hard to come by | Late-game gear | The very best |
 
 {% hint style="info" %}
-**Rarity is a label, not a stat.** It shows how hard something is to get. A Scarce pistol you crafted shoots exactly like the same pistol found in a wreck with no label on it. What matters is **which item** it is.
+**Rarity affects weapon performance and wear.** Compare two copies of the same weapon before selling one. Ordinary weapons keep their existing rolls. Holiday and event weapons and First Survivors cards have a separate **Infamous** rarity.
 {% endhint %}
 
 A few things to know:
 
-* Items you **craft** get their recipe's rarity. Plain Scrap adds no label, so crafted Scrap stacks with looted items.
+* Check the recipe and any weapon blueprint before crafting. Two weapons of the same model can have different rolls.
 * The same item with and without a label **won't stack** together.
 * **Fish** use the same five names, and there it does matter: rarer fish bite less often and sell for more. See [Fishing](fishing.md).
 * **Weapon charms** have a rarity too. It's only for looks.
 
 ## Gear tiers
 
-### ⛏️ Tools
+Compare the item itself as well as the colour. A plate only helps when fitted to the right carrier. A larger bag gives you more room but still has a weight limit. See [Inventory & Gear](inventory.md) for the three pack sizes.
 
-| Tool | Seconds per bar | Bars per spot | Haul | How to get it |
-| --- | --- | --- | --- | --- |
-| Stone Hatchet (wood) | 10 | 3 | Normal | You start with one |
-| Hatchet (wood) | 8 | 3 | Normal | Craft it, or buy it from a trader |
-| Battle Axe (wood) | 8 | 3 | Normal | [Felling](research.md) research |
-| Hubcap Hatchet (wood) | 8 | 3 | Normal | Craft it |
-| **Chainsaw** (wood) | **4** | **4** | **Double** | Power Tools research |
-| Pickaxe (rock) | 8 | 3 | Normal | Craft it, or buy it from a trader |
-| **Jackhammer** (rock) | **4** | **4** | **Double** | Rock Drilling research |
-| **Dynamite** (rock) | | | A big pile of rubble | Demolition research |
-| Metal Detector (sand) | 6 | 3 | Finds, not ore | Craft it |
-
-A worked-out spot rests for 20 minutes, or 45 if you blew it up. See [Gathering](gathering.md).
-
-### 🔫 Weapons
-
-| Stage | Guns | Where from |
-| --- | --- | --- |
-| Start | Melee weapons, basic pistols (Pistol, SNS, Vintage, Ceramic, revolvers), Double Barrel Shotgun | Workbench, no research. Cases, now and then |
-| Early | Combat Pistol, Pistol MK2, SNS MK2, Heavy Pistol, AP Pistol, Pistol .50, revolvers | Sidearms research |
-| Early | Pump Shotgun, Pump Shotgun MK2, Sawn Off, Bullpup Shotgun | Long Guns research |
-| Middle | Micro SMG, Mini SMG, Machine Pistol | Machine Pistols research |
-| Later | SMG, Tactical SMG | Submachine Guns research |
-| Late | SMG Mk2, Assault SMG, Combat PDW, Gusenberg | Heavy SMGs research |
-| Red zone | Rifles, combat shotguns, the first snipers | Red zones, weapons [airdrops](airdrops.md), [helicopter crashes](helicopter-crashes.md). No research: only a rare [blueprint](research.md#blueprints) from the same places lets you craft them |
-| Endgame | Heavy snipers, machine guns, auto shotguns, launchers, minigun, explosives | [The subway](subway.md), as guns or very rare blueprints |
-
-Special guns have their own page: [Exotics](exotics.md). For the guns themselves, see [Weapons](weapons.md).
-
-### 🦺 Armour
-
-A plate carrier does nothing by itself. It's the **plates** you slide into it that give armour, and they wear down as you get hit.
-
-| Carrier | Plates it holds | How to get it |
-| --- | --- | --- |
-| Light carrier | 2 | Plate Carriers research, or loot |
-| Standard carrier | 3 | Plate Carriers research, or loot |
-| Heavy carrier | 4 | Heavy Gear research |
-
-| Plate | Armour each | How to get it |
-| --- | --- | --- |
-| Steel plate | 10 | Plate Carriers research, or loot |
-| Ceramic plate | 20 | Heavy Gear research, loot or traders |
-| Composite plate | 25 | Heavy Gear research |
-
-So a Light carrier with two fresh Ceramic plates gives you **40 armour**. Armour tops out at **100**.
-
-### 🎒 Packs and pouches
-
-| Item | What you get | How to get it |
-| --- | --- | --- |
-| Day pack | 10 slots, 10 kg | Packs research, or loot |
-| Hiking pack | 20 slots, 25 kg | Expedition Packs research, or red zones |
-| Small Ammo Pouch | 1 extra ammo slot | Pouches research, or loot |
-| Medium Ammo Pouch | 2 extra ammo slots | Expedition Packs research, or red zones |
+Weapon rarity, weapon type and your skills all matter. Compare wear and handling before replacing a weapon that suits you. See [Weapons](weapons.md) for research and blueprint options.
 
 ## Zone tiers
 

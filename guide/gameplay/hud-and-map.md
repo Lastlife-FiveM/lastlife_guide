@@ -25,7 +25,7 @@ A bar in trouble turns red and pulses.
 ### Everything else
 
 * **Compass:** which way you're facing, plus the street and area.
-* **Status box:** your voice range, radio channel, cash and ID.
+* **Status box:** your voice range, radio channel and ID.
 * **Weapon:** name, picture and ammo. The spare count only counts the kind of ammo you have loaded, and a tag shows special ammo. The clip goes red at 5 rounds.
 * **Vehicle:** speed, gear, revs, fuel, engine, body, seatbelt, lights, lock, and mileage on vehicles you own. Aircraft show altitude and heading. Armed vehicles show their rounds.
 * **Driving key hints:** your own keys along the bottom of the screen.
@@ -117,7 +117,7 @@ Open **Map settings** on the map to change zone edges, icon size, the route line
 
 ## Make the HUD yours
 
-Go to **Esc > Settings > LastLife > Open HUD editor**.
+Go to **Esc > Settings > LastLife > Open HUD editor**. Choose from six themes, pick styles for individual sections, move or hide them and adjust your warnings. Pin a quest before you finish arranging the screen so you can check the space it needs.
 
 * **Pieces:** pick a piece (or click it on your screen) and give it its own look, color, size, backing and opacity. Drag it anywhere.
 * **Readings:** set up health, armor, food and the rest one by one: color, icon, number, when it warns you and the order.

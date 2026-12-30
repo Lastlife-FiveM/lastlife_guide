@@ -40,6 +40,8 @@ Water isn't made at a bench any more: fill empty bottles at a water well.
 
 ## How crafting works
 
+Cancelling a queued craft returns its materials. A powered station pauses when power is unavailable. Check the power supply before cancelling. For a complex recipe, make the intermediate materials first, such as sheet metal, concrete or resin.
+
 {% stepper %}
 {% step %}
 ### Pick a recipe
@@ -191,35 +193,7 @@ The recycler lists the junk you put in. Pick an item to see everything you get b
 
 ## Making a gun
 
-Guns are built from parts at the **Weapons table**. Each part is its own craft.
-
-{% stepper %}
-{% step %}
-### Weapon Parts
-
-3 Metal Scrap and 1 Iron Ingot make 2. You'll need a lot of these.
-{% endstep %}
-
-{% step %}
-### The main pieces
-
-A **Gun Barrel** and a **Trigger Assembly** for every gun. Then a **Pistol Frame**, **Shotgun Receiver** or **SMG Receiver**, and for long guns a **Gun Stock**.
-{% endstep %}
-
-{% step %}
-### Put it together
-
-| Gun | What goes in |
-| --- | --- |
-| Pistol | Pistol Frame, Gun Barrel, Trigger Assembly, 4 Weapon Parts |
-| Combat Pistol | Pistol Frame, Gun Barrel, Trigger Assembly, 6 Weapon Parts |
-| Pump Shotgun | Shotgun Receiver, Gun Barrel, Trigger Assembly, Gun Stock, 6 Weapon Parts |
-| SMG | SMG Receiver, Gun Barrel, Trigger Assembly, Gun Stock, 8 Weapon Parts |
-| SMG Mk2 | SMG Receiver, Gun Barrel, Trigger Assembly, Gun Stock, 2 Precision Parts, 10 Weapon Parts |
-{% endstep %}
-{% endstepper %}
-
-**Ammo:** scrap 9mm needs only 5 Metal Scrap for 6 rounds. With **Reloading** you get 12 rounds for 1 Lead Ingot, 1 Brass and 1 Gunpowder. Gunpowder is 1 Coal, 1 Sulfur and 2 Saltpeter for 8. See [Ammo](ammo.md).
+Start with a weapon family or a print for one weapon. Check the [weapon guide](weapons.md) for parts and the [research tree](research.md) for requirements. At the Weapons Table, check compatible attachments and ammo before spending materials.
 
 ## Research and blueprints
 

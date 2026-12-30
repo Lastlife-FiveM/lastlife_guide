@@ -6,6 +6,10 @@ description: How ranks, perks, skills, research, loot and gear fit together, and
 
 There isn't one level bar in LastLife. You get stronger in several ways at once, and each opens different doors. This page shows how they connect. The details are one click away.
 
+## Where to start
+
+Search ten different places for supplies, then open **Quests** on your Badgerpad. Follow the [five-stage campaign](badgerpad.md#your-first-seven-quests) to get your crew, base and first ride set up.
+
 ## The big picture
 
 | What | How it grows | What it gives you | More |
@@ -28,81 +32,17 @@ There isn't one level bar in LastLife. You get stronger in several ways at once,
 
 ## A path from day one to endgame
 
-These are suggestions, not rules.
+1. Follow **Survivor** on the [Badgerpad](badgerpad.md). Search containers, join a crew and set up a base.
+2. Finish **Settled** for a hiking pack and a mission access drive. Prepare a team before using the drive.
+3. Finish **Established** for a transit drive. Study Subway Gear at rank 20 and bring filters.
+4. In **Veteran**, collect your field kit and repair a weapon. Use the journal to track boss kills and escapes.
+5. In **Elite**, read the material cost before funding the masterwork project. The project gives quest credit only.
 
-{% stepper %}
-{% step %}
-### Day one: get on your feet (rank 1 to 3)
-
-* Take your Stone Hatchet to some trees, and your starting kit with you.
-* Make a **Pickaxe**, some Nails and Planks at a safe-zone bench.
-* Make a **Badgerpad** and wear it, so you can see the map and use chat.
-* Search cupboards, cars and bins. Every fresh spot is XP.
-* Stay out of red zones.
-{% endstep %}
-
-{% step %}
-### First base (rank 3 to 5)
-
-* Craft a **Totem** and a **Crafting Table**, pick a quiet spot and build in wood. See [Base Building](base-building.md).
-* Place a **Smelter** and a **Campfire**.
-* Research **Smelting**, **Weapon Upkeep** and **Reloading**. Together that's 150 chits.
-* Build your first **Pistol**. It needs no research.
-* Spend your first perk points. Cheap tier 1 perks like **Tough**, **Keen Eye** or **Grease Monkey** pay off early.
-{% endstep %}
-
-{% step %}
-### Settling in (rank 5 to 10)
-
-* **Stonework** for walls that hold, **Mechanics** for lockpicks, repair kits and vehicle parts.
-* **Packs** for a Day pack, **Plate Carriers** for your first armour and steel plates.
-* Get a [vehicle](vehicles.md) running. [Find a crew](communication.md) if you don't have one.
-* **Comforts** for a bed and a garage, then **Fitness** for a gym. Start on Strength.
-* Keep spending perk points as you rank up. Decide with your crew who covers medical, mechanics and building.
-{% endstep %}
-
-{% step %}
-### Getting serious (rank 10 to 15)
-
-* **Sidearms** and **Long Guns**, then **Machine Pistols**.
-* **Metalwork** and **Electricity** for a proper base. See [Power](power.md).
-* **Felling** then **Rock Drilling**: the jackhammer doubles every haul and works in half the time.
-* Short red-zone runs with your crew for rifles and weapon parts. Watch for [airdrops](airdrops.md) and [crashes](helicopter-crashes.md).
-* Save up for a tier 3 or 4 perk, such as **Master Mechanic** or **Field Surgeon**.
-{% endstep %}
-
-{% step %}
-### Late game (rank 15 and up)
-
-* **Submachine Guns**, **Heavy SMGs**, **Heavy Gear** and **Vehicle Armament**.
-* **Industrial**, **Power Tools**, **Demolition**, **Advanced Drones**, **Deep Diving**. This is where the chits go.
-* Armed [vehicles](vehicle-weapons.md), [boats and helicopters](boats-helicopters.md).
-* Other ways to make a living: [moonshine](moonshine.md), [the underground](the-underground.md), [deep-sea fishing](fishing.md).
-{% endstep %}
-
-{% step %}
-### Endgame: the subway
-
-* Find a Transit Key on red-zone zombies, get a gas mask and filters, take a team down.
-* Heavy snipers, machine guns, launchers and explosives come from [the subway](subway.md), as guns or as very rare blueprints.
-* Getting out is **150 XP**, plus up to **225** more with your crew.
-* Then keep climbing to **rank 100**, if only so everyone can see it.
-{% endstep %}
-{% endstepper %}
-
-## Gear at a glance
-
-| Stage | Weapons | Wood and rock | Armour and bags | Base | Car parts |
-| --- | --- | --- | --- | --- | --- |
-| **Start** | Melee, basic pistols, double barrel | Stone Hatchet, Pickaxe | Pockets | Wood | None |
-| **Early** | Better pistols, shotguns | Hatchet | Light or Standard carrier, steel plates, Day pack, small pouch | Stone | Level 1 and 2 |
-| **Middle** | Machine pistols, SMG | Hatchet | Heavy carrier, ceramic and composite plates | Metal, power | Level 3 (Performance Parts) |
-| **Late** | Heavy SMGs, red-zone rifles | Jackhammer, Chainsaw | Hiking pack, medium pouch | Industrial | Level 4 (Performance Parts 2) |
-| **Endgame** | Snipers, machine guns, launchers | Dynamite | The same | The same | Level 5 (Performance Parts 3), turbo, nitrous (Master Mechanic) |
+A successful subway exit pays 250 XP. Up to two eligible crewmates add 75 XP each, for a maximum of 400 XP.
 
 ## Tips
 
 * **Do a bit of everything.** Each activity has its own XP cap per minute, so variety pays.
-* **Share the research bill.** 9,305 chits is a lot alone, and not much for a crew of five.
+* **Share the research bill.** Split the materials between crew members. The person starting the research needs them in hand.
 * **Save steel.** The whole tree takes 108, and everything good wants it.
 * **One mechanic per crew** (the Mechanics perks) saves everyone a lot of materials.

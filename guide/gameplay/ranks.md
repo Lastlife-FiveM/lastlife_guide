@@ -10,32 +10,20 @@ Press **Z** (default) to show your rank bar at any time. You can change the key 
 
 ## How to earn XP
 
-| What you do | XP | Most you can earn |
-| --- | --- | --- |
-| 🧟 Kill a zombie | **10** each | 40 kills a minute (zombies and animals together) |
-| 🦌 Kill an animal | **20** each | Counts toward the same 40 |
-| 🔎 Search a fresh loot spot | **4** each | 40 XP a minute |
-| 🛠️ Claim crafted items | **2** per item | 40 XP a minute |
-| ⛏️ Gather (one finished bar of mining, chopping or sweeping) | **3** each | 30 XP a minute |
-| 🎣 Land a fish | **10** each | 40 XP a minute |
-| 🌾 Farm work (harvest, eggs, milk, feeding, breeding, hatching, butchering) | **3** each time | 30 XP a minute |
-| 🐕 Your companion kills a zombie | **2** each | 20 XP a minute |
-| 🥃 Moonshine work | **2 to 12** per job | Shares the crafting 40 XP a minute |
-| 🛢️ Refining fuel (draining, treating a canister) | **3** each, **6** per column run | 30 XP a minute |
-| 🚇 Get out of the subway alive | **150** | No limit |
-| 🚇 Crew bonus for getting out | **75** for each crewmate who also got out within 3 minutes | Up to 3 crewmates |
+| Activity | XP |
+| --- | --- |
+| Search a fresh loot spot | 4 |
+| Gather materials | 3 |
+| Fish | 10 |
+| Kill a zombie, soldier or animal | 10, 15 or 20 respectively |
+| Defeat a boss | 50 for the killer and eligible nearby crewmates |
+| Claim an Easy, Medium or Hard daily bounty | 15, 30 or 60 |
+| Claim a weekly or Global bounty | 150 |
+| Complete a mission from Easy through Impossible | 100, 150, 250, 350 or 500 |
+| Escape the subway | 250 plus up to 150 in crew bonuses |
+| Complete the full [quest campaign](badgerpad.md) | 8,450 across all five stages |
 
-Some details worth knowing:
-
-* **You have to make the kill.** Running one over while you drive counts too. Each body pays once, and bosses pay the same as any other zombie.
-* **Bodies count as loot spots.** So do cupboards, cars, bins and the spots inside houses. Once a spot has been searched it has to fill up again before it pays.
-* **Crafting pays when you claim**, not when you queue. A big claim stops paying at the 40 XP cap.
-* **Every activity has its own cap**, so mixing things earns more than doing one thing flat out.
-* **The cast net counts as fishing**, as long as it catches something. Fish traps give no XP.
-
-{% hint style="success" %}
-**You never lose XP by dying.** Nothing you do in the world takes it away. Your rank only goes up.
-{% endhint %}
+Crafting XP depends on rarity. Some activities have a limit per minute. If you are working toward a new recipe, check both your rank and the [research requirements](research.md).
 
 ## Chits for ranking up
 

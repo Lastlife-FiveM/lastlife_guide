@@ -9,7 +9,7 @@ Where you're standing decides the rules. Safe zones and red zones are marked on 
 | Zone | Fighting | Robbing | Looting bodies |
 | --- | --- | --- | --- |
 | 🛡️ **Safe zones** | Never | Never | Never |
-| 🌍 **Open world** | With roleplay | With roleplay (rob **or** kill) | Yes, see below |
+| 🌍 **Open world** | With roleplay | With roleplay (rob **or** kill) | Owner and crew only |
 | 🔴 **Red zones** | **Kill On Sight** | Anything goes | Yes |
 | 🚇 **The subway** | **Kill On Sight** | Anything goes | Yes |
 
@@ -26,9 +26,11 @@ Where you're standing decides the rules. Safe zones and red zones are marked on 
 * **Roleplay rules apply.** This is a roleplay server everywhere outside the red zones and the subway.
 * **No Kill On Sight.** Fights need a story. See [PvP & Robberies](pvp.md).
 * **Rob or kill, never both.** See [PvP & Robberies](pvp.md).
-* **Crews get 10 minutes** with their own bodies. After that anyone can search them.
+* **Only the owner and their crew** may search an open-world body for its entire lifetime. It disappears after one hour or at restart, whichever comes first. There is no public looting window.
 
 ## 🔴 Red zones
+
+The marked areas at **Cayo Perico, Fort Zancudo and NOOSE HQ** are red zones. Check your map and the boundary notice before acting.
 
 * **Everyone is fair game**, the moment they cross the line. No roleplay needed.
 * **Entering means you accept it.** You can't report being killed there.

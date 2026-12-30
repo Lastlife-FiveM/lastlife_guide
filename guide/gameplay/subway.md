@@ -7,7 +7,7 @@ description: Toxic tunnels, the best loot in the city, and no guarantee you'll g
 Something is seeping up from under the city. The subway tunnels are flooded with toxic gas, packed with the dead, and stashed with gear you won't find anywhere else. Go in, grab what you can, and find a way out before the gas or the other survivors get you.
 
 {% hint style="danger" %}
-**The subway is Kill On Sight.** No rules, no roleplay protection. Anyone you meet down there may shoot you for your bag.
+**The subway is Kill On Sight.** Normal conduct rules still apply. Anyone you meet down there may shoot you for your bag.
 {% endhint %}
 
 ## What you need
@@ -20,7 +20,7 @@ Something is seeping up from under the city. The subway tunnels are flooded with
 | 🧪 **Gas Filters** | Every member needs at least one. It's used as you go in and lasts **10 minutes**, so bring spares. |
 | 💊 **Antidote** | Not needed to get in, but you may want it after. See **Infection** below. |
 
-**June** at the Galileo Observatory sometimes sells masks, filters and antidotes. See [Traders](traders.md).
+At **rank 20**, look for **Subway Gear** research to craft masks and filters. Completing Established also earns a Transit Key. Plan around a **60-minute cooldown** after you leave or die.
 
 ## Getting in
 
@@ -140,7 +140,7 @@ An alarm goes off for **30 seconds** while the door opens, and **every zombie wi
 {% step %}
 ### Step outside
 
-The door opens for only a few seconds. Walk out, and you've made it. You earn **150 XP** for getting out alive, plus **75 XP** for each crewmate (up to 3) who got out within 3 minutes of you.
+Step through while the door is open. A successful exit earns **250 XP**, plus **75 XP** for each of up to two eligible crewmates who get out within three minutes of you. That makes **400 XP** with both bonuses.
 {% endstep %}
 
 {% step %}

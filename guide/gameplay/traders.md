@@ -35,61 +35,13 @@ Traders always show **everything** they deal in, but every server restart the pr
 **Make room first.** If you can't carry what you're getting, the trade won't go through. You won't lose anything: a failed trade hands everything back.
 {% endhint %}
 
-## Who deals in what
+## Shopping and selling
 
-These are everything a trader *can* have. You'll only see part of it on any day.
+Check the counter before making a long supply run. Stock, buy prices and barter offers vary by trader. Compare the amount offered for what you have with the cost of replacing it. Fish rarity, product quality and buyer demand can change the value of a trip.
 
-### Galileo Observatory
+Keep sealed food separate from leftovers. A partly used portion cannot be sold as a fresh item. Inspect individual weapon prints before trading. Check the weapon model as well as the rarity.
 
-| Trader | Buys | Sells | Swaps |
-| --- | --- | --- | --- |
-| **Margo**, Requisitions | Cloth, metal scrap, electronics, cables, plastic, glass, empty bottles, small TVs, toasters, gold chains, gold watches, diamond rings, **silver bars, gold bars, diamonds**, and household junk (kettles, tin cans, books, toys, desk fans...) | 9mm ammo, repair kits, weapon charms | Metal scrap and duct tape for lockpicks. Electronics and cables for an old radio (only good for recycling now) |
-| **June**, Medical Supplies | Cloth, bandages, painkillers, first aid, antidote, hide | Bandages, painkillers, first aid, vet kits, gas filters, antidote, gas masks, detox meds, adrenaline shots | Hide or cloth for bandages |
-
-### Sandy Shores
-
-| Trader | Buys | Sells | Swaps |
-| --- | --- | --- | --- |
-| **Dusty**, Supply Runner | Engine oil, tires, batteries, vehicle parts, gasoline, diesel, cables, and car junk (hubcaps, headlights, alternators, jumper cables...) | Jerry cans, repair kits, weapon charms | Metal scrap for vehicle parts |
-| **Hollis**, K9 Handler | Raw meat, fish scraps | Pups, dog food, vet kits, a weapon charm. See [Companions](companions.md) | Fish scraps for dog food |
-| **Sgt. Dana Pryce**, Quartermaster | Metal scrap, weapon parts | 9mm and 5.56 ammo, a pistol, ceramic plates, duct tape, batteries | |
-
-### Elysian Island
-
-| Trader | Buys | Sells | Swaps |
-| --- | --- | --- | --- |
-| **Rook** | Raw meat of all kinds, hide, empty bottles, and [your catch](fishing.md) | Water, hooks, twine, floats, worms, [diving gear](diving.md) and a sonar, a weapon charm | Hide for cloth. **Old cash for chits** |
-| **Marisol "Salt" Vega**, Tackle & Boats | Raw fish fillets | Bait, hooks, water, fishing rods, deep-sea rods, fish traps, cast nets, boat anchors | |
-| **Old Toller**, Fence | Valuable junk: cracked phones, dead laptops, copper pipe, broken watches, coin jars, dashcams, spare keys, catalytic converters | | Gold chains for electronics, a gold watch for 9mm ammo, a diamond ring for a ceramic plate |
-
-### Altruist Camp
-
-| Trader | Buys | Sells | Swaps |
-| --- | --- | --- | --- |
-| **Brother Amos**, Seed Keeper | Corn | Corn, sunflower and tomato seeds, hop rhizomes, compost fertilizer | |
-| **Sister Wren**, Builder | Wood logs, and hardware junk (frying pans, wrenches, padlocks, light bulbs, bolts...) | Wood planks, nails, hatchets, pickaxes | |
-| **Jessop**, Still-Keeper | | Yeast, sugar, moonshine | Corn for moonshine |
-
-**The Conductor** at the Altruist Camp runs the **VIP Armoury**: only VIP members can trade with him.
-
-Two more deal in the wild and never stay put: one in [The Underground](the-underground.md), one in [Moonshine](moonshine.md). Those two do remember you.
-
-## What to expect to pay
-
-Usual prices, before the day's swing:
-
-| Selling | Usual pay | Buying | Usual price |
-| --- | --- | --- | --- |
-| Metal scrap | 1 chit | 24 9mm rounds | 25 to 28 chits |
-| Cloth | 4 (Margo), 5 (June) | Repair kit | 35 to 40 |
-| Electronics | 4 | First aid | 30 |
-| Weapon parts | 6 | Gas filter | 40 |
-| Car battery | 12 | Gas mask | 180 |
-| Gold chain | 30 | Scuba tank | 120 |
-| Gold watch | 45 | Pistol | 320 |
-| Diamond ring | 60 | | |
-
-Rook usually swaps **100 cash** for **3 chits**.
+For subway gear, research **Subway Gear** at rank 20. Plan to make the mask and spare filters before heading to the station.
 
 ## Tips
 

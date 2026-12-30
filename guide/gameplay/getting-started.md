@@ -6,6 +6,10 @@ description: From the loading screen to your first night. How to join, make a su
 
 Everyone starts the same way: a refugee in a queue, a form on a clipboard, and then everything goes wrong. This page walks you through your first hour, from joining the server to putting down your first base.
 
+## Where to start
+
+Search ten different places for supplies, then open **Quests** on your Badgerpad. Follow the [five-stage campaign](badgerpad.md#your-first-seven-quests) to get your crew, base and first ride set up.
+
 ## Joining the server
 
 While the game loads, you'll see the LastLife loading screen. It's worth a look:
@@ -59,9 +63,9 @@ Now you make your character's look. Take your time: changing your face later mea
 {% endstep %}
 
 {% step %}
-### Your photo and Survivor ID
+### Your introduction
 
-Look at the camera. You get a **Survivor ID** card with your photo and details. It goes in your inventory.
+Follow the introduction at the checkpoint. You no longer carry a physical Survivor ID.
 {% endstep %}
 
 {% step %}
@@ -88,16 +92,7 @@ You can travel anywhere later. The faction decides where you start and adds a li
 
 ## Your starting kit
 
-Everyone gets a **water**, a **sandwich**, a **BMX**, a **Stone Hatchet** and a **Survivor ID**. Your faction adds a little extra:
-
-| Faction | Extra |
-| --- | --- |
-| **The Infirmary** | 2 bandages, painkillers |
-| **The Altruists** | A lighter, 3 blueberries |
-| **The Airfield Guard** | A lockpick, duct tape |
-| **The Dock Exchange** | A makeshift fishing rod, 5 worms |
-
-What you get good at is up to you: every rank gives a point for the [Perk Tree](perks.md).
+Open your inventory before leaving camp. Check your supplies, equip your gear and start the Survivor tasks. Keep plastic and scrap for a Badgerpad.
 
 ## Choosing where you wake up
 

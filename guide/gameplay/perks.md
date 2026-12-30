@@ -30,7 +30,7 @@ Numbers are per level (level 1 / 2 / 3).
 | --- | --- | --- | --- | --- |
 | **Steady Hands** | 1 | 1 / 2 / 3 | | 10% / 20% / 30% less recoil |
 | **Quick Hands** | 1 | 2 / 3 | | Swap weapons 20% / 40% faster |
-| **Adrenaline** | 2 | 4 | Steady Hands | Below 30% health you sprint faster for 10 seconds. Once every 3 minutes |
+| **Adrenaline** | 2 | 4 | Steady Hands | Below 30% health, sprint faster and ignore injury slowdown for 10 seconds. Once every three minutes. |
 | **Rally** | 3 | 5 / 6 | Adrenaline | Press **U**: crew within 20 m / 30 m take 10% / 20% less damage for 30 seconds. Every 3 minutes |
 | **Unshakeable** | 4 | 8 | Rally, Tough (Survival) | Nothing knocks you down: zombie attacks, electric shocks, hits, leg injuries, blackouts, stress, tackles, bumps and blasts. You still black out (the screen goes dark) but stay on your feet. Big falls and being run over still knock you down |
 
@@ -42,9 +42,12 @@ Numbers are per level (level 1 / 2 / 3).
 | **Quick Care** | 2 | 2 / 3 | Field Training | Treating someone else (First Aid, defib) is 25% / 50% quicker |
 | **Second Wind** | 2 | 5 | Tough (Survival) | In last stand, hold **E** for 5 seconds to get yourself up. Once every 30 minutes |
 | **Medic Drone** | 3 | 6 | Quick Care | You can craft the Medic Drone |
-| **Field Surgeon** | 4 | 8 | Quick Care, Second Wind | People you bring back get up with full health and no bleeding, and their infection grows 50% slower for 10 minutes |
+| **Field Medic** | 3 | 5 | Quick Care | Treat another survivor with the third eye and the right medical supplies. |
+| **Field Surgeon** | 4 | 8 | Quick Care, Second Wind | Revive with full health and treated injuries. Defibrillator revives double recovery speed. Infection grows more slowly for a while. |
 
 ### 🔧 Mechanics
+
+**Car Thief** unlocks Easy, Medium, Hard and Expert vehicles in order. See [Locks and theft](vehicles.md#locks-and-theft).
 
 | Perk | Tier | Points | Needs | What it does |
 | --- | --- | --- | --- | --- |

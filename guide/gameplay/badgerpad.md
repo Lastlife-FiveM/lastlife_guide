@@ -6,6 +6,26 @@ description: The Badgerpad, your wrist device. Map, radio, chat, friends, notes,
 
 The phones died with the grid. What's left is the **Badgerpad**: a rugged pad strapped to your left forearm. It runs your map, your radio, your chat and a lot more. Every survivor should have one.
 
+## Your first seven quests
+
+Every character starts the 39-quest campaign at **Survivor**, including returning characters. You keep your existing rank. Each character earns their own rewards.
+
+1. Search ten different bodies, vehicles or containers.
+2. Make a Badgerpad at a table with two plastic and two scrap, or use one you own.
+3. Open **Quests** and pin the crew objective to your HUD.
+4. Create a crew, join one or confirm your existing crew access. A solo crew works.
+5. Set up a totem and a crafting table, then collect a craft at your base.
+6. Build a motorized bike or start the driving task in Quests and drive an owned vehicle for 100 metres.
+7. Complete research or make and collect a recipe your crew has unlocked.
+
+## What comes next
+
+After Survivor come **Settled**, **Established**, **Veteran** and **Elite**. Settled awards a hiking pack and mission drive. Established awards a transit drive. Boss kills and successful subway escapes earlier in this campaign count toward later goals.
+
+For Veteran, craft a field refurbishment kit at the Weapons Table, then repair a weapon. For the Elite masterwork project, read the confirmation carefully. It consumes the listed materials for quest credit only. You do not receive a Relic weapon.
+
+The full campaign pays **8,450 XP and 1,500 chits** plus stage prizes. Check the journal for optional lessons and unclaimed rewards. Clear space in your inventory before claiming items.
+
 ## Getting one
 
 Craft it at any safe-zone bench or workbench: **2 plastic, 2 metal scrap**. No research needed.

@@ -44,7 +44,7 @@ Your totem's area is where you can build, where zombies don't spawn, and where b
 | **2** Outpost Marker | 100 m | A big haul of stone, mortar and iron |
 | **3** Stronghold Beacon | 150 m | Steel and rare parts |
 
-Upgrade it from the totem's own menu. Take an upgraded totem down at full health and you get a **Build Totem II** or **III** back, level and all.
+Upgrade from the totem menu. Your base needs **Metalwork** for level 2 and **Fortress** for level 3. Check the research tree before collecting upgrade materials.
 
 You and your crew see the area as a **blue circle** on the map and minimap (**My base area**). If you and a crewmate both have a totem, you can build in both if your rank lets you build.
 
@@ -80,10 +80,10 @@ Face a piece and a white dot appears. Step closer and press **E**, and scroll fo
 | Tier | Wall health | Made from | Unlock |
 | --- | --- | --- | --- |
 | 🪵 **Wood** | 10,000 | Wood and planks, with nails | Known from the start |
-| 🪨 **Stone** | 15,000 | Stone and mortar | **Stonework** research |
-| 🔩 **Metal** | 20,000 | Iron, steel and metal fittings | **Metalwork** research |
+| 🪨 **Stone** | 20,000 | Stone and mortar | **Stonework** research |
+| 🔩 **Metal** | 30,000 | Iron, steel and metal fittings | **Metalwork** research |
 
-Stonework and Metalwork don't need each other. Every tier has foundations, walls, pillars, floors, roofs, stairs, ladders, windows, doors, gates and their frames. Wood also has **big walls and big gates** (30,000 health).
+Large wooden walls and gates have **15,000 HP**, including pieces built before the update. Existing pieces above the cap drop to it. Damaged pieces below the cap keep their current health.
 
 Upgrade a piece in place instead of tearing it down: you pay the cost of the new one. The **upkeep box** can upgrade a whole base at once.
 
@@ -103,7 +103,7 @@ Doors and storage are **locked to everyone except you and your crew**. Fit a **C
 
 ## Upkeep
 
-Your base **wears down all the time**. An untouched wood wall lasts about three weeks, stone about a month, metal about six weeks. Then it's gone.
+Without repairs, a full-health wood structure lasts about **40 days**, stone **50** and metal **60**. Most equipment lasts about **50 days**. Comfort pieces such as lights wear out in about **20 days**. Damage shortens that time.
 
 Place an **upkeep box**, stock it with the materials your pieces are made of, and it repairs everything in range **when the server restarts**. Repairs cost materials for the damage done, clearly less than building it did (that goes for repairs by hand too).
 
@@ -111,11 +111,11 @@ Place an **upkeep box**, stock it with the materials your pieces are made of, an
 | --- | --- | --- |
 | **Lv1** | 50 m | Known from the start |
 | **Lv2** | 100 m | Stonework |
-| **Lv3** | 150 m | Industrial |
+| **Lv3** | 150 m | Metalwork |
 
 The box shows your average cost for 24 hours, can highlight what it covers, and can repair the base on the spot. **Repair base** lists every item the repair needs and how many your box has (red means not enough). You can also repair a single piece by hand.
 
-Furniture and stations (gym gear, farm pieces, stills, the kennel, game tables and the like) last about **10 to 15 days** before they decay away.
+Repairs use the materials for that piece. Small fractions round differently on individual pieces. Use **Repair base** to check the whole bill. [My base](https://lastlife.bamalab.com/base/) shows an estimate for your crew.
 
 {% hint style="danger" %}
 **An empty box does nothing.** Stone and metal need stone and metal, not just wood.
@@ -198,15 +198,24 @@ Walls come down with **explosives**. Hold one, walk up to the piece and choose *
 | Explosive | Damage when planted |
 | --- | --- |
 | **Sticky bomb** | 7,500 |
-| **Grenade** | 4,000 |
+| **Grenade** | 2,500 |
 
 Rockets also damage pieces. You can't plant on your own or your crew's base.
 
 ### When a base can be raided
 
-* **Raid hours only.** Bases can only be raided on **Saturday and Sunday evenings**. See the [raiding rules](https://lastlife-2.gitbook.io/lastlife-docs/rules/raiding) for the exact times.
-* **Only while the owners are online.** Raiders may only hit a crew that's online, with no more people than the crew has online. If every defender logs off, the raid is over.
-* **Check raiding status** on a piece tells you whether you can raid it right now. The scoreboard (**HOME**) shows whether raiding is open or closed.
+The clock starts at zero for everyone at launch. When a crew member plays for at least **five minutes**, the normal timer resets. Your totem warns you from day 8. Stocking the upkeep box does not reset the timer.
+
+| Days away | Raid window |
+| --- | --- |
+| 0–13 | Online defenders required. Saturday and Sunday, 6–11 pm US Central. |
+| 14–20 | Same hours. Offline raids allowed. |
+| 21–27 | Any time, even offline. Take at most half. |
+| 28+ | The base can be emptied and dismantled. Bystanders are still protected. |
+
+Through day 27, leave the base standing and take at most half. A permitted offline raid has a **two-person maximum** and requires a warning if possible. Read the [full raid rules](https://lastlife-2.gitbook.io/lastlife-docs/rules/raiding) before attacking.
+
+* Use **Check raiding status** on a piece. If you cannot tell whether an offline raid is allowed, ask staff first.
 * **You get a warning** in game when your base is hit, at most once every 25 minutes.
 * **Crews are locked** during a raid: nobody in, nobody out.
 * You can still repair and build while you're being raided.

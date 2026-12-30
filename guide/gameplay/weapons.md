@@ -6,61 +6,19 @@ description: Finding, building, carrying and looking after your weapons.
 
 ## Where guns come from
 
-| Source | What to expect |
-| --- | --- |
-| **Weapons table** (at your base) | Pistols, SMGs, shotguns, melee, Molotovs. With a rare blueprint, rifles and more (see below) |
-| **Out in the world** | Now and then a simple pistol in a gun case. Mostly parts. |
-| **Houses** | Small arms and tools, see [House Robberies](house-robberies.md) |
-| **Red zones** | Rifles, the strong pistols, better shotguns, a rare marksman or sniper rifle |
-| **Airdrops** | Red-zone guns. See [Airdrops](airdrops.md). |
-| **The subway** | Machine guns, heavy snipers, launchers and explosives. See [The Subway](subway.md). |
-| **Traders** | Little, and not always in stock. See [Traders](traders.md). |
-| **Holiday Gift Boxes** (December only) | Extremely rarely, one of the 10 Christmas guns. They can't be crafted and stop dropping after December. |
-
-**Rifles and the heavy stuff can't be researched.** You take them from a red zone or a crate, or you find their **blueprint** there and build them yourself (see [Rare weapon blueprints](#rare-weapon-blueprints)).
+Search for weapons, study a family in the [research tree](research.md) or bring an individual blueprint to a bench. Rarity affects performance and wear. A found weapon blueprint rolls a particular model and rarity. Look at both before trading it.
 
 ## Building a gun
 
-All weapon crafting happens at the **Weapons table**, a base piece you unlock with **Weapon Upkeep** research. Make the parts there, then put them together.
-
-| Part | Cost |
-| --- | --- |
-| Gun parts (2) | 3 metal scrap, 1 iron |
-| Gun barrel | 3 iron |
-| Trigger assembly | 1 iron, 2 gun parts |
-| Pistol frame | 3 plastic, 1 iron |
-| Shotgun receiver | 5 iron |
-| Stock | 3 planks, or 4 plastic |
-| SMG receiver (Machine Pistols) | 3 iron, 2 aluminum |
-| Precision parts (Heavy SMGs) | 1 metal alloy, 2 steel |
-| Optic lens | 2 glass, 1 electronics |
-
-| Guns | Extra parts | Research |
-| --- | --- | --- |
-| Pistol, SNS, Vintage, Ceramic, Perico, WM 29, Marksman Pistol, Double Action, Navy Revolver | Pistol frame, barrel, trigger, 4 gun parts | None |
-| Combat Pistol, Pistol MK2, SNS MK2, Heavy Pistol, Revolver | Pistol frame, barrel, trigger, 6 gun parts | **Sidearms** |
-| Pistol .50, Revolver MK2, AP Pistol | Pistol frame, barrel, trigger, 1 precision parts, 8 gun parts | **Sidearms** |
-| Micro SMG, Mini SMG, Machine Pistol | SMG receiver, barrel, trigger, 6 gun parts | **Machine Pistols** |
-| SMG, Tactical SMG | SMG receiver, barrel, trigger, stock, 8 gun parts | **Submachine Guns** |
-| SMG Mk2, Assault SMG, Combat PDW, Gusenberg | SMG receiver, barrel, trigger, stock, 2 precision parts, 10 gun parts | **Heavy SMGs** |
-| Double Barrel | Shotgun receiver, 2 barrels, trigger, stock | None |
-| Pump Shotgun | Shotgun receiver, barrel, trigger, stock, 6 gun parts | **Long Guns** |
-| Sawed-Off | Shotgun receiver, barrel, trigger, 4 gun parts | **Long Guns** |
-| Pump Shotgun MK2, Bullpup Shotgun | Shotgun receiver, barrel, trigger, stock, 1 precision parts, 8 gun parts | **Long Guns** |
-| Harpoon Gun | Barrel, trigger, 4 steel, 2 rubber, 4 gun parts | **Diving** |
+Check the Weapons Table for the frame or receiver, barrel and other components required for your chosen model. Check its ammunition and compatible attachments before leaving base. Some early weapons are also available at the Crafting Table.
 
 ### Rare weapon blueprints
 
-Guns that only drop in red zones or the subway have **blueprints** that drop in those same places (never in the open world). There's no research for them. Put one in your Weapons table's blueprint stash and that table can build the whole family. Their recipes show **locked** at the table so you know what to hunt for. They cost a lot: precision parts, steel, metal alloy and plenty of gun parts.
+A found print applies to the table holding it. Inspect the weapon and rarity on the print before deciding where it belongs. Event and holiday weapons use **Infamous** rarity.
 
-| Found in | Blueprints |
-| --- | --- |
-| **Red zones** | Service Rifles, Battle Rifles, Combat Shotguns, Marksman Rifles, Grappling Hook, Tactical Grenades (smoke + flashbang) |
-| **The subway** | Automatic Shotguns, Heavy Snipers, Machine Guns, Heavy Weapons (launchers, minigun), Explosives (grenade, pipe bomb, sticky bomb, proximity mine) |
+### Field kits
 
-Themed weapon packs have their own blueprints too, see [Exotics](exotics.md).
-
-For ammo and add-ons, see [Ammo](ammo.md) and [Attachments](attachments.md).
+At a Weapons Table, select the field recipe for the basic refurbishment kit. For the Veteran objective, collect the craft and then repair a weapon.
 
 ## Melee
 

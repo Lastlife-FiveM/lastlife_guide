@@ -129,7 +129,7 @@ Type these in the chat box. Commands work **without** a Badgerpad. The same list
 | `/situps` | Sit-ups anywhere, for Agility |
 | **Vehicles** | |
 | `/givetempkeys` id | Temporarily share your keys. No ID gives them to whoever is closest |
-| `/transfervehicle` id | Give the car you're driving to that player for good (they must accept) |
+| Garage transfer | Give a parked vehicle to a crew member from the garage menu |
 | `/getintrunk` | Climb into a trunk |
 | `/flipvehicle` | Flip the vehicle next to you back onto its wheels |
 | `/checkdamage` | See what's damaged on the vehicle next to you |

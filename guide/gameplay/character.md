@@ -1,5 +1,5 @@
 ---
-description: Your look, your clothes, your outfits and your Survivor ID.
+description: Your look, your clothes, your outfits and headgear.
 ---
 
 # Your Character
@@ -98,7 +98,3 @@ The same options are in the radial menu under **General > Clothing**.
 ## Worn gear
 
 Some gear shows on your body on top of your clothes, like a gas mask. Weapons and tools you carry show too. See [Inventory & Gear](inventory.md).
-
-## Survivor ID
-
-Your Survivor ID was made at the checkpoint. **Use** it to look at it: your photo, name, date of birth, sex, blood type, faction and ID number. **Esc** closes it.

@@ -44,11 +44,11 @@ You get a message when it's done. Go back to **any** bounty board and press **CL
 
 One target for everybody, like thousands of metal scrap or zombies killed. You don't have to start it. Everything everyone does counts toward the same number.
 
-* When the target is met, **every player can claim the reward once**, at any board.
+* Contribute to the Global target, check your eligibility at the board and claim before the board resets.
 * The prize is chits and a **weapon you can't get any other way**. You can't craft it, find it or buy it.
 * There's a different weapon each week.
 * Meet the target and the next one can be higher. Miss it and it can be lower.
 
 ## What it pays
 
-Dailies pay chits, and the medium and hard ones add supplies. The weekly pays a lot more chits plus something better.
+Check the board for current chits, gear and claim requirements. Easy, Medium and Hard daily claims pay 15, 30 and 60 XP. Weekly and Global claims each pay 150 XP. Contribute to the Global objective and claim your reward. For the Elite quest you can instead claim two weeklies during Elite.

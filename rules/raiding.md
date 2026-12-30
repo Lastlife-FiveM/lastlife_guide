@@ -1,53 +1,52 @@
 ---
-description: Breaking into other people's bases, the roleplay way.
+description: Check the base, the raid window and how many people you can bring.
 ---
 
 # Raiding
 
-LastLife is a roleplay server, not a wipe-everything raid game. People have lives outside the city, and nobody should log in to an empty base. Raids are allowed, but they need a story, they happen at set times, and they leave the other side something to come back from.
+**Check raiding status** on a piece before you start. Leave protected bases alone. A house that looks empty can belong to someone who played this morning.
 
-## When raids can happen
+## When can I raid?
 
-Raids only happen on **weekend evenings**. The game won't let you damage a base at any other time (US Central time):
+The clock counts full days since anyone in the owning crew played. For a solo base, it follows the owner. All crews start on **day 0** when the rebalance launches. Earlier absences do not count.
 
-| Day | Raid hours |
-| --- | --- |
-| Saturday | 6 pm – 11 pm |
-| Sunday | 6 pm – 11 pm |
+| Time away | When you can raid | What you can take |
+| --- | --- | --- |
+| 0–13 days | Saturday or Sunday, 6–11 pm US Central, with a defender online | At most half. Leave the base standing. |
+| 14–20 days | Same weekend hours. Offline raids allowed. | At most half. Leave the base standing. |
+| 21–27 days | Any day, any time, even offline | At most half. Leave the base standing. |
+| 28 days or more | Any day, any time, even offline | You may empty and dismantle the base. |
 
-Monday to Friday, every base is safe.
+The totem warns the crew from **day 8**. Any one member playing for **five minutes** resets the crew's normal timer. The condition of a wall and the supplies in an upkeep box do not tell you when the owners last played.
 
-{% hint style="info" %}
-**Raid hours don't switch off roleplay.** Every rule below still applies during them: you need a reason, you make contact first, and you match their numbers.
+{% hint style="warning" %}
+The game can allow damage before you have permission under these rules. If nobody is online and you cannot confirm that offline raids are allowed, check with staff before you breach. Recheck if a defender returns. Stop if protection returns.
 {% endhint %}
 
-* **Only raid crews that are online.** If none of a base's owners are online, leave it alone, even when the game would let you damage it.
-* **If every defender logs off, the raid is over.** Stop and leave. Logging off to escape a raid is combat logging: report it and staff will deal with it.
-* **Check raiding status** on a piece before you start. If the game says it's protected, leave it.
+## Before day 28
 
-## Before you raid
+* **Have a roleplay reason.** A debt, a theft or a feud both sides know about counts. Wanting their loot alone does not.
+* **Make contact first.** Call out at the gate, radio a demand or leave a note. Give online defenders a chance to answer, pay up or prepare. If the crew is offline and the base qualifies, leave a warning if possible.
+* **Match online defenders.** Bring no more raiders than defenders online. Against a solo player, you may bring two. For a permitted offline raid, the limit is **two raiders total**, including you.
+* **If the last defender leaves**, stop and leave unless the base qualifies for an offline raid. The two-person limit applies immediately to any permitted offline raid. Report suspected combat logging to staff.
+* **Take at most half of what's in storage.** Breach only what you need. Leave the base standing. Don't block owners from getting back in or take over a base they use.
+* **Wait 48 hours** before raiding the same crew again unless they raid you first.
 
-* **You need a reason.** A war, a grudge, a debt, something they stole: a story both sides could know about. "They have loot" isn't one.
-* **Make contact first.** A demand at the gate, a threat over the radio, a note on their mailbox. Give them a moment to answer, pay up or get ready. Then you can breach.
-* **Match their numbers.** Bring **no more raiders than the defenders have online**. Against a solo player, you may bring **two**.
-* **Use the tools the game gives you**, like explosives. No clipping, boosting vehicles through walls, or reaching through with a camera.
+For example, after 16 days away, two people with a reason can raid an offline crew at 7 pm Saturday. They still have to leave at least half. At 7 pm Tuesday they must wait. Once the crew reaches day 21, the weekend restriction lifts.
 
-## During a raid
+## Day 28 onward
 
-* **Inside the base and right around it**, raiders and defenders may shoot each other without talking first.
-* **People who aren't part of it** still have open world rules. Don't shoot passers-by.
-* **No combat logging**, on either side.
-* **Died in the raid? You're out** until it's over. You can come back for your body afterwards.
+When the game confirms the four-week stage, the limits above on raiding that base end. You may take everything and dismantle it. This does **not** turn the area into a Kill On Sight zone.
 
-## What you take
+## During any raid
 
-* **Take at most about half.** Take what you came for, up to roughly half of what's in their storage. Never clean someone out.
-* **Leave the base standing.** Breach what you need to get in, nothing more. Don't level it.
-* **Don't wall people out** of their own base, or take it over while they still use it.
-* **Once is enough.** Don't raid the same crew again within **48 hours**, unless they raid you first.
+* Use legitimate tools such as explosives. No clipping, boosting vehicles through walls or reaching through walls with a camera.
+* Raiders and defenders taking part in the raid may fight inside and immediately around the base. Normal area rules still protect bystanders. Never shoot a passer-by just because they are near the base.
+* No combat logging on either side.
+* If you die, you are out of the raid until it ends. Come back for your body afterwards.
 
 ## Insiders
 
-* Stealing from your own crew is allowed **if it's a story**, not a way to grief or to move items between your own characters.
-* Joining a crew only to empty its base the same day is griefing.
-* Crews choose who gets access. **Staff won't give back** what someone you trusted took.
+* Stealing from your crew is allowed as part of a story. Griefing and moving items between your own characters are forbidden.
+* Joining a crew just to empty its base the same day is griefing.
+* Crews choose who gets access. Staff won't replace what someone you trusted took.
