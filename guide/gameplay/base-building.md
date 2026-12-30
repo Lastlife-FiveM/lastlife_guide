@@ -213,7 +213,9 @@ The **Base Integrity** clock starts at zero for everyone at launch. When a crew 
 | 21–27 | No raid RP or warning required. Any time, even offline. Take at most half. |
 | 28+ | No raid RP required. The base can be emptied and dismantled. Bystanders are still protected. |
 
-Through day 27, leave the base standing and take at most half. A permitted offline raid has a **two-person maximum**. Read the [full raid rules](https://lastlife-2.gitbook.io/lastlife-docs/rules/raiding) before attacking.
+Through day 27, leave the base standing and take at most half. Offline raids have no two-person cap on days 14–20. From day 21 onward, including day 28+, offline raids are limited to two raiders total.
+
+After any raid, the entire attacking crew must wait 48 hours before raiding any base, even the same one. This includes members who stayed home. Read the [full raid rules](https://lastlife-2.gitbook.io/lastlife-docs/rules/raiding) before attacking.
 
 * Use **Check raiding status** on a piece. If you cannot tell whether an offline raid is allowed, ask staff first.
 * **You get a warning** in game when your base is hit, at most once every 25 minutes.

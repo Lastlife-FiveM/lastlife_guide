@@ -4,44 +4,53 @@ description: Check the base, the raid window and how many people you can bring.
 
 # Raiding
 
-**Check raiding status** on a piece before you start. Leave protected bases alone. A house that looks empty can belong to someone who played this morning.
+## First, check your crew’s 48-hour wait
 
-## When can I raid?
+**One raid starts a 48-hour wait for your entire attacking crew.** Count from the end of the raid. Nobody in your crew can raid any base during that time, even members who stayed home. This includes the same base, a different base and abandoned bases. Being raided back does not cancel the wait.
 
-**Base Integrity** counts full days since anyone in the owning crew played. For a solo base, it follows the owner. All crews start on **day 0** when the rebalance launches. Earlier absences do not count.
+For example, if two crew members finish a raid on Saturday at 7 pm, the earliest anyone in that crew can raid again is Monday at 7 pm. The next base must also be open for raiding.
 
-| Time away | When you can raid | What you can take |
-| --- | --- | --- |
-| 0–13 days | Full RP rules apply. Saturday or Sunday, 6–11 pm US Central, with a defender online | At most half. Leave the base standing. |
-| 14–20 days | RP reason required. Same weekend hours. Offline raids allowed. | At most half. Leave the base standing. |
-| 21–27 days | No raid RP required. Any day, any time, even offline | At most half. Leave the base standing. |
-| 28 days or more | No raid RP required. Any day, any time, even offline | You may empty and dismantle the base. |
+## Check the base
 
-The totem warns the crew from **day 8**. Any one member playing for **five minutes** resets the crew's normal timer. The condition of a wall and the supplies in an upkeep box do not tell you when the owners last played.
+Use **Check raiding status** on a building piece. **Offline** means no defender is logged in. A base can look empty while its owners are playing elsewhere. If you’re unsure which rules apply, ask staff before attacking.
 
-{% hint style="warning" %}
-The game can allow damage before you have permission under these rules. If nobody is online and you cannot confirm that offline raids are allowed, check with staff before you breach. Recheck if a defender returns. Stop if protection returns.
-{% endhint %}
+**Base Integrity** counts how many full days the entire defending crew has been away. For solo bases, it follows the owner. Everyone starts at day 0 with the update. The totem warns the crew from day 8. Any member playing for five minutes resets the whole crew to day 0. Wall health and upkeep are separate.
 
-## Roleplay through day 20
+### Days 0–13 · Full RP rules
 
-* **Have a roleplay reason.** A debt, a theft or a feud both sides know about counts. Wanting their loot alone does not.
-* **Make contact first.** Call out at the gate, radio a demand or leave a note. Give online defenders a chance to answer, pay up or prepare. If the crew is offline and the base qualifies, leave a warning if possible.
+* Raid only on Saturday or Sunday, **6–11 pm US Central**.
+* At least one defender must be online. Have an RP reason and contact them first.
+* Take at most half of what’s in storage. Leave the base standing.
 
-From **day 21**, raid RP rules no longer apply. You can raid without a reason, contact or warning.
+### Days 14–20 · RP reason required
 
-## Raid limits through day 27
+* Raid only on Saturday or Sunday, **6–11 pm US Central**.
+* Contact online defenders first. If all defenders are offline, you may raid without a two-raider limit. Leave a warning if possible.
+* Take at most half of what’s in storage. Leave the base standing.
 
-* **Match online defenders.** Bring no more raiders than defenders online. Against a solo player, you may bring two. For a permitted offline raid, the limit is **two raiders total**, including you.
-* **If the last defender leaves**, stop and leave unless the base qualifies for an offline raid. The two-person limit applies immediately to any permitted offline raid. Report suspected combat logging to staff.
-* **Take at most half of what's in storage.** Breach only what you need. Leave the base standing. Don't block owners from getting back in or take over a base they use.
-* **Wait 48 hours** before raiding the same crew again unless they raid you first.
+### Days 21–27 · No raid RP required
 
-For example, after 16 days away, two people with a reason can raid an offline crew at 7 pm Saturday. They still have to leave at least half. At 7 pm Tuesday they must wait. Once the crew reaches day 21, the weekend restriction lifts.
+* Raid any time. No reason, contact or warning required.
+* If all defenders are offline, bring **two raiders total at most**, including yourself.
+* Take at most half of what’s in storage. Leave the base standing.
 
-## Day 28 onward
+### Day 28 onward · Abandoned
 
-When the game confirms the four-week stage, the limits above on raiding that base end. You may take everything and dismantle it. This does **not** turn the area into a Kill On Sight zone.
+* Raid any time. No reason, contact or warning required.
+* If all defenders are offline, the **two-raider limit still applies**.
+* You may empty and dismantle the base. Nearby players keep their normal protection. The 48-hour crew wait still applies.
+
+## What counts as RP through day 20?
+
+A debt, theft or feud both sides know about counts. Wanting loot alone does not. Call out at the gate, radio a demand or leave a note. Give online defenders time to respond.
+
+## What if defenders are online?
+
+Through day 27, bring no more raiders than there are online defenders. If there’s only one defender, you may bring two raiders. For example, three online defenders allow up to three raiders.
+
+If the last defender logs off, follow the offline rule for that stage immediately. On days 0–13, stop and leave. If a defender returns, recheck the base and stop if protection returns. Report suspected combat logging to staff.
+
+Through day 27, breach only what you need. Leave owners a way back in and don’t take over their base.
 
 ## During any raid
 

@@ -23,7 +23,7 @@ These rules keep the server fun. If the game lets you do something but a rule he
 | ⚖️ | Rob **or** kill, never both (outside the Kill On Sight zones). | [PvP](pvp.md) |
 | 🔴 | Red zones and the subway are Kill On Sight. | [Zones](zones.md) |
 | 🧱 | Don't block the world with your base. | [Building](building.md) |
-| 💣 | Full RP rules apply through day 13. Days 14–20 require an RP reason. Raid RP ends on day 21. Loot limits end on day 28. | [Raiding](raiding.md) |
+| 💣 | Full RP rules apply through day 13. Days 14–20 require an RP reason. Raid RP ends on day 21. Loot limits end on day 28. Every raid starts a 48-hour wait for the whole attacking crew. | [Raiding](raiding.md) |
 | 🎨 | Decals need a roleplay reason. Up to 3 personal images each. | [Decals](decals.md) |
 | 🔧 | No cheats, no exploits, no duping. | [Cheating](cheating.md) |
 | 🎫 | Problem? Report it. Don't take revenge. | [Reports](reports.md) |
