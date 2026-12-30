@@ -204,16 +204,16 @@ Rockets also damage pieces. You can't plant on your own or your crew's base.
 
 ### When a base can be raided
 
-The clock starts at zero for everyone at launch. When a crew member plays for at least **five minutes**, the normal timer resets. Your totem warns you from day 8. Stocking the upkeep box does not reset the timer.
+The **Base Integrity** clock starts at zero for everyone at launch. When a crew member plays for at least **five minutes**, the normal timer resets. Your totem warns you from day 8. Stocking the upkeep box does not reset the timer.
 
 | Days away | Raid window |
 | --- | --- |
-| 0–13 | Online defenders required. Saturday and Sunday, 6–11 pm US Central. |
-| 14–20 | Same hours. Offline raids allowed. |
-| 21–27 | Any time, even offline. Take at most half. |
-| 28+ | The base can be emptied and dismantled. Bystanders are still protected. |
+| 0–13 | Full RP rules apply. Online defenders required. Saturday and Sunday, 6–11 pm US Central. |
+| 14–20 | RP reason required. Same hours. Offline raids allowed. Warn the crew if possible. |
+| 21–27 | No raid RP or warning required. Any time, even offline. Take at most half. |
+| 28+ | No raid RP required. The base can be emptied and dismantled. Bystanders are still protected. |
 
-Through day 27, leave the base standing and take at most half. A permitted offline raid has a **two-person maximum** and requires a warning if possible. Read the [full raid rules](https://lastlife-2.gitbook.io/lastlife-docs/rules/raiding) before attacking.
+Through day 27, leave the base standing and take at most half. A permitted offline raid has a **two-person maximum**. Read the [full raid rules](https://lastlife-2.gitbook.io/lastlife-docs/rules/raiding) before attacking.
 
 * Use **Check raiding status** on a piece. If you cannot tell whether an offline raid is allowed, ask staff first.
 * **You get a warning** in game when your base is hit, at most once every 25 minutes.

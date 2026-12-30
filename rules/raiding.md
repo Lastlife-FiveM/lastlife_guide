@@ -8,14 +8,14 @@ description: Check the base, the raid window and how many people you can bring.
 
 ## When can I raid?
 
-The clock counts full days since anyone in the owning crew played. For a solo base, it follows the owner. All crews start on **day 0** when the rebalance launches. Earlier absences do not count.
+**Base Integrity** counts full days since anyone in the owning crew played. For a solo base, it follows the owner. All crews start on **day 0** when the rebalance launches. Earlier absences do not count.
 
 | Time away | When you can raid | What you can take |
 | --- | --- | --- |
-| 0–13 days | Saturday or Sunday, 6–11 pm US Central, with a defender online | At most half. Leave the base standing. |
-| 14–20 days | Same weekend hours. Offline raids allowed. | At most half. Leave the base standing. |
-| 21–27 days | Any day, any time, even offline | At most half. Leave the base standing. |
-| 28 days or more | Any day, any time, even offline | You may empty and dismantle the base. |
+| 0–13 days | Full RP rules apply. Saturday or Sunday, 6–11 pm US Central, with a defender online | At most half. Leave the base standing. |
+| 14–20 days | RP reason required. Same weekend hours. Offline raids allowed. | At most half. Leave the base standing. |
+| 21–27 days | No raid RP required. Any day, any time, even offline | At most half. Leave the base standing. |
+| 28 days or more | No raid RP required. Any day, any time, even offline | You may empty and dismantle the base. |
 
 The totem warns the crew from **day 8**. Any one member playing for **five minutes** resets the crew's normal timer. The condition of a wall and the supplies in an upkeep box do not tell you when the owners last played.
 
@@ -23,10 +23,15 @@ The totem warns the crew from **day 8**. Any one member playing for **five minut
 The game can allow damage before you have permission under these rules. If nobody is online and you cannot confirm that offline raids are allowed, check with staff before you breach. Recheck if a defender returns. Stop if protection returns.
 {% endhint %}
 
-## Before day 28
+## Roleplay through day 20
 
 * **Have a roleplay reason.** A debt, a theft or a feud both sides know about counts. Wanting their loot alone does not.
 * **Make contact first.** Call out at the gate, radio a demand or leave a note. Give online defenders a chance to answer, pay up or prepare. If the crew is offline and the base qualifies, leave a warning if possible.
+
+From **day 21**, raid RP rules no longer apply. You can raid without a reason, contact or warning.
+
+## Raid limits through day 27
+
 * **Match online defenders.** Bring no more raiders than defenders online. Against a solo player, you may bring two. For a permitted offline raid, the limit is **two raiders total**, including you.
 * **If the last defender leaves**, stop and leave unless the base qualifies for an offline raid. The two-person limit applies immediately to any permitted offline raid. Report suspected combat logging to staff.
 * **Take at most half of what's in storage.** Breach only what you need. Leave the base standing. Don't block owners from getting back in or take over a base they use.
